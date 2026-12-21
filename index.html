@@ -78,24 +78,6 @@ header.solid{background:rgba(22,18,16,.92);backdrop-filter:blur(12px);border-col
 .ticker span{font-family:Fraunces,serif;font-size:26px;margin:0 22px}
 .ticker i{color:var(--gold);font-style:normal}
 @keyframes tick{to{transform:translateX(-50%)}}
-/* plate */
-.plate-sec .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
-.plate{position:relative;aspect-ratio:1;max-width:520px;width:100%;margin:auto;touch-action:none;cursor:grab;user-select:none}
-.plate:active{cursor:grabbing}
-.plate .disc{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 50% 45%,#2d2622,#120e0c 70%);box-shadow:0 30px 80px rgba(0,0,0,.6),inset 0 0 0 10px #1c1714,inset 0 0 0 12px #3a3029}
-.plate .rot{position:absolute;inset:0;transition:transform .08s linear}
-.gy{position:absolute;width:30%;aspect-ratio:1;left:35%;top:35%;}
-.gy button{width:100%;height:100%;border-radius:50%;display:grid;place-items:center;transition:.25s}
-.gy svg{width:100%;filter:drop-shadow(0 8px 10px rgba(0,0,0,.5))}
-.gy button:hover,.gy button.sel{transform:scale(1.1)}
-.sauce{position:absolute;width:24%;aspect-ratio:1;left:38%;top:38%;border-radius:50%;background:radial-gradient(circle,#7a2b16,#4a1a0d 60%,#2a1d18 62%,#1c1714);box-shadow:inset 0 0 0 4px #2f2520}
-.info{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;min-height:200px}
-.info h3{font-family:Fraunces;font-weight:400;font-size:30px}
-.info .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
-.dots{display:flex;gap:10px;margin:22px 0}
-.dot{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:6px 12px 6px 6px}
-.dot i{width:16px;height:16px;border-radius:50%}
-@media(max-width:900px){.plate-sec .wrap{grid-template-columns:1fr}}
 /* menu */
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:30px 0 14px}
 .tab{padding:12px 20px;border-radius:999px;border:1px solid var(--line);font-weight:700;font-size:14px;color:var(--mute)}
@@ -132,6 +114,27 @@ header.solid{background:rgba(22,18,16,.92);backdrop-filter:blur(12px);border-col
 .add:hover{background:var(--green2)}
 .add.done{background:var(--gold);color:#1b140f}
 .empty{color:var(--mute);padding:40px 0}
+.fav{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 0 18px;scrollbar-width:none}.fav::-webkit-scrollbar{display:none}
+.fv{flex:0 0 190px;scroll-snap-align:start;position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);text-align:left}
+.fv img{width:100%;aspect-ratio:1;object-fit:cover;transition:.4s}.fv:hover img{transform:scale(1.06)}
+.fv span{position:absolute;inset:auto 0 0 0;padding:30px 12px 12px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-weight:700;font-size:14px;line-height:1.25}
+.fv small{display:block;color:var(--gold2);font-weight:600}
+.item img,.item h4{cursor:pointer}
+.modal{position:fixed;inset:0;z-index:65;display:grid;place-items:center;padding:16px;background:rgba(0,0,0,.7);opacity:0;pointer-events:none;transition:.25s}
+.modal.on{opacity:1;pointer-events:auto}
+.mbox{background:var(--bg2);border:1px solid var(--line);border-radius:22px;width:min(860px,100%);max-height:92svh;overflow:auto;display:grid;grid-template-columns:1fr 1fr;transform:translateY(20px);transition:.3s}
+.modal.on .mbox{transform:none}
+.mbox img{width:100%;height:100%;object-fit:cover;aspect-ratio:1}
+.mbody{padding:28px;display:flex;flex-direction:column;gap:12px;position:relative}
+.mbody h3{font-family:Fraunces;font-weight:400;font-size:32px;line-height:1.1;padding-right:30px}
+.mbody p{color:var(--mute)}
+.mbox{position:relative}.mx{position:absolute;top:12px;right:12px;width:42px;height:42px;border-radius:50%;background:rgba(0,0,0,.6);font-size:26px;line-height:1;z-index:2}
+.sizes{display:grid;gap:8px}
+.sz{display:flex;justify-content:space-between;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-weight:600}
+.sz.on{border-color:var(--gold);background:rgba(217,164,65,.08)}
+.mrow{display:flex;gap:10px;align-items:center;margin-top:auto}
+.mrow .btn{flex:1;justify-content:center}
+@media(max-width:700px){.mbox{grid-template-columns:1fr}.mbox img{aspect-ratio:4/3}}
 /* drinks carousel */
 .carousel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 0 20px;scrollbar-width:none}
 .carousel::-webkit-scrollbar{display:none}
@@ -225,8 +228,9 @@ footer li a:hover{color:var(--gold2)}
 .soc a{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center}
 .soc a:hover{border-color:var(--gold)}
 .soc svg{width:18px}
-.map{margin-top:40px;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);height:300px}
-.map iframe{width:100%;height:100%;border:0;filter:grayscale(.6) invert(.9) hue-rotate(180deg)}
+.map{display:flex;align-items:center;margin-top:40px;border-radius:var(--r);border:1px solid var(--line);min-height:220px;padding:30px;background:linear-gradient(90deg,rgba(22,18,16,.95) 30%,rgba(22,18,16,.4)),url(assets/hero-dumplings.webp) right center/cover no-repeat}
+.map b{display:block;font-family:Fraunces;font-weight:400;font-size:clamp(22px,3vw,30px);margin-top:8px;max-width:480px;line-height:1.2}
+.map:hover{border-color:var(--gold)}
 .legal{margin-top:30px;font-size:12px;color:#7d6f62}
 @media(max-width:900px){.fgrid{grid-template-columns:1fr 1fr}}
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
@@ -238,7 +242,7 @@ footer li a:hover{color:var(--gold2)}
 <header id="top"><div class="wrap nav">
   <a href="#home" class="logo">The Dumpling House<small>DUMPLINGS · FUSION · THAI</small></a>
   <nav class="links" id="links">
-    <a href="#home">Home</a><a href="#plate">Order</a><a href="#menu">Menu</a><a href="#drinks">Drinks</a><a href="#diy">DIY</a><a href="#chef">Chef Ju</a><a href="#book">Book</a><a href="#visit">Visit</a>
+    <a href="#home">Home</a><a href="#order">Order</a><a href="#menu">Menu</a><a href="#drinks">Drinks</a><a href="#diy">DIY</a><a href="#chef">Chef Ju</a><a href="#book">Book</a><a href="#visit">Visit</a>
   </nav>
   <a href="#book" class="btn btn-gold" style="padding:11px 18px">Book a table</a>
   <button class="burger" id="burger" aria-label="Menu"><svg width="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
@@ -271,24 +275,13 @@ footer li a:hover{color:var(--gold2)}
 
 <div class="ticker" aria-hidden="true"><div id="tick1"></div></div>
 
-<section class="plate-sec" id="plate"><div class="wrap">
-  <div class="plate reveal" id="plateEl">
-    <div class="disc"></div>
-    <div class="rot" id="rot"><div class="sauce"></div></div>
-  </div>
-  <div class="reveal">
-    <span class="kicker">Spin the plate</span>
-    <h2 class="h">Every colour, <em>a different filling.</em></h2>
-    <p class="lead">Drag the plate to spin it and tap a dumpling to see what is inside. Our gyoza dough is coloured by filling, so you always know which one you are biting into.</p>
-    <div class="dots"><span class="dot"><i style="background:#7fb069"></i>Veggie</span><span class="dot"><i style="background:#f1ece2"></i>Chicken</span><span class="dot"><i style="background:#e07a8a"></i>Spicy</span><span class="dot"><i style="background:#f0c14b"></i>Prawn</span></div>
-    <div class="info" id="info"><span class="kicker">Your plate</span><h3>Tap a dumpling</h3><p class="lead" style="margin-top:8px">Pick a filling, choose Solo, Duo or Platter, and it goes straight to your order.</p></div>
-  </div>
-</div></section>
 
 <section id="menu"><div class="wrap">
   <span class="kicker">One kitchen, three menus</span>
   <h2 class="h">Open the <em>menu.</em></h2>
   <p class="lead">Tap Add on any dish to build your order. When you are ready, send it to our kitchen on WhatsApp in one tap. Prefer paper? <a href="menu.pdf" target="_blank" style="color:var(--gold2);text-decoration:underline">Download the PDF menu</a>.</p>
+  <h3 class="serif" style="font-weight:400;font-size:24px;margin:30px 0 12px">Chef Ju recommends</h3>
+  <div class="fav" id="fav"></div>
   <div class="tabs" id="tabs"></div>
   <div class="tools">
     <input class="search" id="search" type="search" placeholder="Search dumplings, Tom Yum, Pad Thai..." aria-label="Search the menu">
@@ -381,12 +374,13 @@ footer li a:hover{color:var(--gold2)}
     <div><h5>HOURS</h5><ul><li>Dine-in: 10 am to 10 pm</li><li>Takeaway: 9 am to 11 pm</li><li>Uber Eats: 10 am to midnight</li><li>Open every day</li></ul></div>
     <div><h5>VISIT</h5><ul><li>Arpico Supercenter Exit,<br>Galison Mawatha, Negombo, Sri Lanka</li><li><a href="tel:+94715432432">+94 71 543 2432</a></li><li><a href="mailto:info@dumplinghouse.lk">info@dumplinghouse.lk</a></li><li>Takeaway branches in Mount Lavinia and Nugegoda</li></ul></div>
   </div>
-  <div class="map"><iframe title="The Dumpling House on Google Maps" loading="lazy" src="https://maps.google.com/maps?q=The%20Dumpling%20House%2C%20Galison%20Mawatha%2C%20Negombo&z=15&output=embed"></iframe></div>
+  <a class="map" href="https://www.google.com/maps/search/?api=1&query=The+Dumpling+House+Galison+Mawatha+Negombo" target="_blank" rel="noopener"><div><span class="kicker">Find us</span><b>Arpico Supercenter Exit, Galison Mawatha, Negombo</b><span class="btn btn-gold" style="margin-top:14px">Open in Google Maps</span></div></a>
   <p class="legal">© <span id="yr"></span> The Dumpling House. A Stratagem brand.</p>
 </div></footer>
 
 <div class="fab"><button class="bar" id="fabBar">View order</button><a href="https://wa.me/94715432432" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32" fill="#fff" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 10 9.9 5.2 16 5.2S27 10 27 15.9 22.1 26.4 16 26.4zm6-7.8c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.3 1.4 3.6c.2.2 2.4 3.7 5.9 5.1 2.9 1.1 3.5.9 4.1.8.6-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.6-.4z"/></svg></a></div>
 <div class="toast" id="toast"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="mbox"><button class="mx" id="mClose" aria-label="Close">×</button><img id="mImg" alt=""><div class="mbody"><span class="kicker" id="mSec"></span><h3 id="mName"></h3><div id="mTags"></div><p id="mDesc"></p><div class="sizes" id="mSizes"></div><div class="mrow"><div class="stepper"><button type="button" id="mMinus">−</button><span id="mQty">1</span><button type="button" id="mPlus">+</button></div><button class="btn btn-wa" id="mAdd">Add to order</button></div></div></div></div>
 
 <div class="scrim" id="scrim"></div>
 <aside class="drawer" id="drawer" aria-label="Your order">
@@ -418,7 +412,7 @@ const items={};MENU.forEach(s=>s.items.forEach(it=>{it.sec=s;items[it.id]=it;if(
 const TAG={vegan:'VEGAN',vegetarian:'VEGETARIAN',halal:'HALAL'};
 const tagHTML=t=>t.length?`<div class="tags">${t.map(x=>`<span class="tg ${x}">${TAG[x]}</span>`).join('')}</div>`:'';
 const optHTML=it=>`<div class="opts">${it.prices.map(([l,p],i)=>`<div class="opt">${l?`<span class="lab">${l}</span>`:''}<span class="pr">${fmt(p)}</span><button class="add" data-id="${it.id}" data-i="${i}">+ Add</button></div>`).join('')}</div>`;
-const card=it=>`<article class="item" data-tags="${it.tags.join(' ')}" data-q="${(it.name+' '+it.desc).toLowerCase()}"><img src="${it.img}" alt="${it.name}" loading="lazy" width="116" height="116"><div><h4>${it.name}</h4>${tagHTML(it.tags)}<p>${it.desc}</p></div>${optHTML(it)}</article>`;
+const card=it=>`<article class="item" data-open="${it.id}" data-tags="${it.tags.join(' ')}" data-q="${(it.name+' '+it.desc).toLowerCase()}"><img src="${it.img}" alt="${it.name}" loading="lazy" width="116" height="116"><div><h4>${it.name}</h4>${tagHTML(it.tags)}<p>${it.desc}</p></div>${optHTML(it)}</article>`;
 
 /* menu tabs */
 const MENUS=[['fusion','Dumpling & Fusion'],['thai','Authentic Thai'],['drinks','Drinks'],['diy','DIY Dumplings']];
@@ -458,21 +452,22 @@ const slides=$$('.slide'),labels=['Pan Fried Dumplings','Thai Pad Krapow','Seafo
 function go(n){slides[si].classList.remove('on');si=(n+slides.length)%slides.length;slides[si].classList.add('on');$('#slabel b').textContent=labels[si];clearInterval(stimer);stimer=setInterval(()=>go(si+1),5000)}
 $('#prev').onclick=()=>go(si-1);$('#next').onclick=()=>go(si+1);stimer=setInterval(()=>go(si+1),5000);
 
-/* plate */
-const PL=[['veggie-dumplings','#7fb069','#5c8a4a'],['chicken-dumplings','#f1ece2','#cfc6b6'],['spicy-chicken-dumplings','#e07a8a','#b9566a'],['prawn-dumplings','#f0c14b','#c99a2a'],['veggie-dumplings','#7fb069','#5c8a4a'],['chicken-dumplings','#f1ece2','#cfc6b6'],['spicy-chicken-dumplings','#e07a8a','#b9566a'],['prawn-dumplings','#f0c14b','#c99a2a']];
-const gyoza=(c,d)=>`<svg viewBox="0 0 100 100"><path d="M10 62 C10 30 90 30 90 62 C80 72 20 72 10 62Z" fill="${c}"/><path d="M14 60 C30 66 70 66 86 60 C80 70 20 70 14 60Z" fill="#c98a3a"/><path d="M22 44 q4 -8 8 0 q4 -8 8 0 q4 -8 8 0 q4 -8 8 0 q4 -8 8 0 q4 -8 8 0" fill="none" stroke="${d}" stroke-width="3" stroke-linecap="round"/></svg>`;
-const rot=$('#rot');
-PL.forEach(([id,c,d],i)=>{const a=i/PL.length*Math.PI*2,r=34;const el=document.createElement('div');el.className='gy';el.style.left=(35+r*Math.cos(a))+'%';el.style.top=(35+r*Math.sin(a))+'%';el.innerHTML=`<button aria-label="${items[id].name}" data-id="${id}" style="transform:rotate(${a*180/Math.PI+90}deg)">${gyoza(c,d)}</button>`;rot.appendChild(el)});
-let ang=0,drag=null,moved=0;const pe=$('#plateEl');
-const center=()=>{const r=pe.getBoundingClientRect();return[r.left+r.width/2,r.top+r.height/2]};
-pe.addEventListener('pointerdown',e=>{const[cx,cy]=center();drag={a:Math.atan2(e.clientY-cy,e.clientX-cx),s:ang};moved=0;pe.setPointerCapture(e.pointerId)});
-pe.addEventListener('pointermove',e=>{if(!drag)return;const[cx,cy]=center();const a=Math.atan2(e.clientY-cy,e.clientX-cx);const d=(a-drag.a)*180/Math.PI;moved=Math.max(moved,Math.abs(d));ang=drag.s+d;rot.style.transform=`rotate(${ang}deg)`});
-pe.addEventListener('pointerup',e=>{const was=drag;drag=null;if(was&&moved<4){pe.releasePointerCapture(e.pointerId);const el=document.elementFromPoint(e.clientX,e.clientY);const b=el&&el.closest('.gy button');if(b)pick(b)}});
-function pick(b){$$('.gy button').forEach(x=>x.classList.toggle('sel',x.dataset.id==b.dataset.id));const it=items[b.dataset.id];$('#info').innerHTML=`<span class="kicker">Inside this one</span><h3>${it.name}</h3>${tagHTML(it.tags)}<p class="lead" style="margin-top:8px">${it.desc}</p><div class="row">${it.prices.map(([l,p],i)=>`<button class="add" data-id="${it.id}" data-i="${i}">+ ${l} ${fmt(p)}</button>`).join('')}</div>`}
-
+/* favourites */
+const FAV=['mixed-dumpling-platter','prawn-dumplings','chicken-thai-pad-krapow','tom-yum-talay','pad-thai-gai','green-curry-gai','khao-soi-gai','chicken-dumpling-kottu','cha-yen','veggie-dumplings'];
+$('#fav').innerHTML=FAV.filter(id=>items[id]).map(id=>{const it=items[id];return `<button class="fv" data-open="${id}"><img src="${it.img}" alt="${it.name}" loading="lazy"><span>${it.name}<small>from ${fmt(it.prices[0][1])}</small></span></button>`}).join('');
+/* modal */
+let mIt=null,mSize=0,mQ=1;
+function openM(id){mIt=items[id];mSize=0;mQ=1;$('#mImg').src=mIt.img;$('#mImg').alt=mIt.name;$('#mSec').textContent=mIt.sec.title;$('#mName').textContent=mIt.name;$('#mTags').innerHTML=tagHTML(mIt.tags);$('#mDesc').textContent=mIt.desc;drawM();$('#modal').classList.add('on')}
+function drawM(){$('#mSizes').innerHTML=mIt.prices.length>1?mIt.prices.map(([l,p],i)=>`<button class="sz${i==mSize?' on':''}" data-s="${i}"><span>${l}</span><span>${fmt(p)}</span></button>`).join(''):'';$('#mQty').textContent=mQ;$('#mAdd').textContent=`Add to order · ${fmt(mIt.prices[mSize][1]*mQ)}`}
+$('#mSizes').onclick=e=>{const b=e.target.closest('.sz');if(b){mSize=+b.dataset.s;drawM()}};
+$('#mMinus').onclick=()=>{mQ=Math.max(1,mQ-1);drawM()};$('#mPlus').onclick=()=>{mQ++;drawM()};
+const closeM=()=>$('#modal').classList.remove('on');$('#mClose').onclick=closeM;$('#modal').onclick=e=>{if(e.target.id=='modal')closeM()};
+addEventListener('keydown',e=>{if(e.key=='Escape'){closeM();closeC&&closeC()}});
+$('#mAdd').onclick=()=>{for(let k=0;k<mQ;k++)add(mIt.id,mSize,k<mQ-1);closeM()};
+document.addEventListener('click',e=>{if(e.target.closest('.add,.opts'))return;const o=e.target.closest('[data-open]');if(o&&(e.target.closest('img,h4')||o.classList.contains('fv')))openM(o.dataset.open)});
 /* cart */
 function save(){store.set(cart);draw()}
-function add(id,i){const it=items[id];const [l,p]=it.prices[i];const key=id+'|'+i;const ex=cart.find(c=>c.key==key);ex?ex.q++:cart.push({key,id,name:it.name,size:l,price:p,q:1,img:it.img});save();toast(`${it.name}${l?' ('+l+')':''} added`)}
+function add(id,i,quiet){const it=items[id];const [l,p]=it.prices[i];const key=id+'|'+i;const ex=cart.find(c=>c.key==key);ex?ex.q++:cart.push({key,id,name:it.name,size:l,price:p,q:1,img:it.img});save();if(!quiet)toast(`${it.name}${l?' ('+l+')':''} added`)}
 document.addEventListener('click',e=>{const b=e.target.closest('.add');if(!b)return;add(b.dataset.id,+b.dataset.i);b.classList.add('done');const t=b.textContent;b.textContent='✓ Added';setTimeout(()=>{b.classList.remove('done');b.textContent=t},1100)});
 function draw(){
   const n=cart.reduce((a,c)=>a+c.q,0),tot=cart.reduce((a,c)=>a+c.q*c.price,0);
