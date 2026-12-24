@@ -83,7 +83,7 @@ nav{display:flex;align-items:center;gap:32px;font-weight:500}nav a{white-space:n
 .diet{display:flex;gap:8px}.diet button{border:1px solid #4a4138;border-radius:99px;height:52px;padding:0 20px;font-size:15px;white-space:nowrap;color:var(--mute)}.diet .on{border-color:var(--gold);color:var(--gold2)}
 .sec+.sec{margin-top:56px}.sec h3.st{font-size:clamp(27px,2.6vw,38px)}.sec>p{color:var(--mute);margin:12px 0 26px;max-width:44em}
 .row{display:grid;grid-template-columns:128px minmax(0,1fr) auto;gap:4px 28px;padding:14px 28px 14px 14px;background:var(--up);border-radius:var(--r);align-items:center}.row+.row{margin-top:12px}
-.row .ph{width:128px;height:128px;border-radius:14px;overflow:hidden}.row .ph img{width:100%;height:100%;object-fit:cover}
+.row.np{grid-template-columns:minmax(0,1fr) auto;padding:22px 28px}.row .ph{width:128px;height:128px;border-radius:14px;overflow:hidden}.row .ph img{width:100%;height:100%;object-fit:cover}
 .row h4{font:400 21px/1.2 Marcellus,serif}.row h4 small{font:500 14px/1 Figtree,sans-serif;color:var(--gold);margin-left:10px;white-space:nowrap}
 .row p{color:var(--mute);font-size:15.5px;line-height:1.5;margin-top:6px;max-width:34em}
 .opts{display:grid;gap:8px;justify-items:end}
@@ -142,7 +142,7 @@ footer{background:#fff;display:flex;justify-content:center;padding:13px var(--pa
 @media(max-width:820px){.hero .w{grid-template-columns:1fr;padding-block:32px 0;min-height:0}.hero img{width:112%;margin:-8px -6% 0}nav a{display:none}.panel{grid-template-columns:1fr}.chef img{max-width:220px}
  .sig .g{grid-template-columns:1fr 1fr}.dish div+div{display:block}.dish em{display:block;margin-top:5px}
  .row{grid-template-columns:92px minmax(0,1fr);align-items:start;gap:14px 16px;padding:14px}.row .ph{width:92px;height:92px}.opts{grid-column:1/-1;justify-items:stretch}.opt{grid-template-columns:1fr auto 78px}
- .find{width:100%;flex-wrap:wrap}.search{width:100%}.diet{width:100%}.diet button{flex:1;height:44px;padding:0 8px}
+ .row.np{grid-template-columns:1fr;padding:18px 16px}.find{width:100%;flex-wrap:wrap}.search{width:100%}.diet{width:100%}.diet button{flex:1;height:44px;padding:0 8px}
  .mbox{grid-template-columns:1fr}.mbox>img{min-height:0;aspect-ratio:4/3}.mi h3{font-size:29px}}
 @media(max-width:560px){:root{--r:18px}header .w{height:66px}html{scroll-padding-top:78px}.cats{top:66px}.logo{font-size:21px}.bag{padding:0 16px;height:42px;font-size:16px}.acts .btn{flex:1 1 100%}.hero .sub{margin-top:20px}.tabs{gap:26px;margin-right:calc(var(--pad)*-1)}.facts div{grid-template-columns:104px 1fr}form{gap:16px 12px}
  .fill{padding-bottom:18px}.fill h3,.fill span,.fill em{padding:0 14px}.fill h3{font-size:22px;gap:9px}.fill h3 i{width:20px;height:11px}.fill span{font-size:15px;margin-top:6px}.fill em{font-size:16px;margin-top:10px}
@@ -245,7 +245,7 @@ const MENU=[{"menu": "drinks", "id": "hot-beverages", "title": "Hot Beverages", 
 const WA='94715432432',fmt=n=>'LKR '+n.toLocaleString('en-US');
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const store={get(){try{return JSON.parse(localStorage.getItem('dh_cart')||'[]')}catch(e){return[]}},set(v){try{localStorage.setItem('dh_cart',JSON.stringify(v))}catch(e){}}};
-const items={};MENU.forEach(s=>s.items.forEach(it=>{it.sec=s;items[it.id]=it;if(!it.img)it.img=s.hero}));
+const items={};MENU.forEach(s=>s.items.forEach(it=>{it.sec=s;items[it.id]=it;if(!it.img)it.img=''}));
 /* keep only saved lines that still exist, at today's price */
 let cart=store.get().filter(c=>{const p=items[c.id]&&items[c.id].prices[+String(c.key).split('|')[1]];if(!p)return false;c.price=p[1];return true}),otype='Takeaway';
 const TAG={vegan:'Vegan',vegetarian:'Vegetarian',halal:'Halal'},tags=t=>t.map(x=>TAG[x]).join(', ');
@@ -259,7 +259,7 @@ $('#fav').innerHTML=FAV.filter(id=>items[id]).map(id=>{const it=items[id];return
 const MENUS=[['fusion','Dumplings and fusion'],['thai','Authentic Thai'],['drinks','Drinks'],['diy','Cook at home']];
 const first=m=>{const l=MENU.filter(s=>s.menu==m);return (l.find(s=>s.id=='pan-fried-dumplings')||l.find(s=>s.id=='thai-drinks')||l[0]).id};
 let cm='fusion',cs=first('fusion'),q='',filt=new Set();
-const row=it=>`<article class="row"><button class="ph" data-open="${it.id}" aria-label="See ${it.name}"><img src="${it.img}" alt="${it.name}" loading="lazy" width="112" height="112"></button><div><h4>${it.name}${it.tags.length?`<small>${tags(it.tags)}</small>`:''}</h4><p>${nb(it.desc)}</p></div><div class="opts">${it.prices.map(([l,p],i)=>`<div class="opt"><span>${l}</span><em>${fmt(p)}</em><button class="add" data-id="${it.id}" data-i="${i}" aria-label="Add ${it.name} ${l}">Add</button></div>`).join('')}</div></article>`;
+const row=it=>`<article class="row${it.img?'':' np'}">${it.img?`<button class="ph" data-open="${it.id}" aria-label="See ${it.name}"><img src="${it.img}" alt="${it.name}" loading="lazy" width="112" height="112"></button>`:''}<div><h4>${it.name}${it.tags.length?`<small>${tags(it.tags)}</small>`:''}</h4><p>${nb(it.desc)}</p></div><div class="opts">${it.prices.map(([l,p],i)=>`<div class="opt"><span>${l}</span><em>${fmt(p)}</em><button class="add" data-id="${it.id}" data-i="${i}" aria-label="Add ${it.name} ${l}">Add</button></div>`).join('')}</div></article>`;
 const sec=(s,its)=>`<div class="sec"><h3 class="st">${s.title}</h3><p>${s.intro.replace(/ 1 Pick your filling.*$/,'')}</p>${its.map(row).join('')}</div>`;
 const ok=it=>[...filt].every(f=>it.tags.includes(f));
 function draw(){
@@ -295,7 +295,7 @@ function add(id,i,n){const it=items[id],[l,p]=it.prices[i],key=id+'|'+i,ex=cart.
 function save(){store.set(cart);drawC()}
 const sum=()=>cart.reduce((a,c)=>a+c.q*c.price,0);
 function drawC(){const n=cart.reduce((a,c)=>a+c.q,0);$('#cartCount').textContent=n||'';$('#bar').classList.toggle('on',n>0);$('#bar').textContent='View order, '+fmt(sum());$('#total').textContent=fmt(sum());$('#cf').hidden=$('#df').hidden=!n;$('#cf').style.display=$('#df').style.display=n?'':'none';
-  $('#cartList').innerHTML=n?cart.map((c,i)=>`<div class="ci"><img src="${c.img}" alt=""><div><b>${c.name}</b><small>${c.size?c.size+', ':''}${fmt(c.price)}</small></div><div class="q"><button data-k="${i}" data-d="-1" aria-label="One less">−</button><span>${c.q}</span><button data-k="${i}" data-d="1" aria-label="One more">+</button></div></div>`).join(''):'<p class="none">Nothing here yet. Choose a dish from the menu to start your order.</p><a class="btn" href="#menu" id="go">See the menu</a>'}
+  $('#cartList').innerHTML=n?cart.map((c,i)=>`<div class="ci">${c.img?`<img src="${c.img}" alt="">`:'<i></i>'}<div><b>${c.name}</b><small>${c.size?c.size+', ':''}${fmt(c.price)}</small></div><div class="q"><button data-k="${i}" data-d="-1" aria-label="One less">−</button><span>${c.q}</span><button data-k="${i}" data-d="1" aria-label="One more">+</button></div></div>`).join(''):'<p class="none">Nothing here yet. Choose a dish from the menu to start your order.</p><a class="btn" href="#menu" id="go">See the menu</a>'}
 $('#cartList').onclick=e=>{if(e.target.id=='go')return closeC();const b=e.target.closest('button');if(!b)return;const c=cart[+b.dataset.k];c.q+=+b.dataset.d;if(c.q<1)cart.splice(+b.dataset.k,1);save()};
 $('#clear').onclick=()=>{cart=[];save()};
 const openC=()=>{$('#drawer').classList.add('on');$('#scrim').classList.add('on');$('#cartClose').focus()},closeC=()=>{$('#drawer').classList.remove('on');$('#scrim').classList.remove('on')};
