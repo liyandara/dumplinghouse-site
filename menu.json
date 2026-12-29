@@ -4,7 +4,7 @@
  "url": "https://dumplinghouse.lk/data.html",
  "restaurant": {
   "Name": "The Dumpling House",
-  "What it is": "Dumpling and Thai restaurant in Negombo, Sri Lanka",
+  "What it is": "Dumpling and Thai restaurant in Negombo, Sri Lanka. Thai-Chinese style, halal, with vegan options.",
   "Address": "Arpico Supercenter Exit, Galison Mawatha, Negombo, Sri Lanka",
   "Map": "https://g.page/r/CVP5ntd0nRggEBM",
   "Phone and WhatsApp": "+94 71 543 2432",
@@ -60,7 +60,7 @@
   },
   {
    "question": "Do you have Chinese food?",
-   "answer": "We are a dumpling and Thai restaurant. If you like Chinese jiaozi or potstickers, our pan-fried gyoza are the closest dish."
+   "answer": "Our cooking is Thai-Chinese style: dumplings, wok-fried noodles, fried rice, clear soups and rice porridge."
   },
   {
    "question": "Do you have Korean food?",
@@ -68,11 +68,11 @@
   },
   {
    "question": "Is the food halal?",
-   "answer": "Our chicken is halal, and there is no pork or beef on our menu."
+   "answer": "Yes. Our chicken is halal, and there is no pork or beef on our menu. Halal dishes are marked in the menu below."
   },
   {
-   "question": "I eat vegan or vegetarian. What can I order?",
-   "answer": "Look at the vegetable dumplings, tofu noodles, fried rice and soups, and tell us what you avoid before you order. Sauces and curry pastes can contain fish or shrimp."
+   "question": "Do you have vegan food?",
+   "answer": "Yes, 12 vegan dishes: Veggie Dumplings, Veggie Dumpling Rice Bowl, Veggie Dumpling Kottu, Veggie Dumpling Noodle Bowl, Veggie Dumpling Soup, Veggie Thai Pad Krapow, Veggie Curry Noodles, Veggie Fried Noodles, Veggie Soup Noodles, Veggie Wet Fried Rice, Veggie Clear Soup, Veggie DIY Dumplings. Sauces and curry pastes in other dishes can contain fish or shrimp, so ask us about any dish without the vegan mark."
   }
  ],
  "links": {
@@ -97,7 +97,7 @@
     {
      "id": "veggie-dumplings",
      "name": "Veggie Dumplings",
-     "description": "Pan-fried gyoza, filled with vegetables and topped with crispy garlic and spring onion, with our signature Thai house sauce. Solo 5 pcs, Duo 10 pcs, Platter 16 pcs.",
+     "description": "Pan-fried vegan gyoza, filled with vegetables and topped with crispy garlic and spring onion, with our signature Thai house sauce. Solo 5 pcs, Duo 10 pcs, Platter 16 pcs.",
      "prices": [
       {
        "size": "Solo",
@@ -114,6 +114,9 @@
        "price": 6100,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "vegan"
      ],
      "image": "https://dumplinghouse.lk/assets/veggie-dumplings.webp"
     },
@@ -138,6 +141,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/chicken-dumplings.webp"
     },
     {
@@ -160,6 +166,9 @@
        "price": 6700,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/spicy-chicken-dumplings.webp"
     },
@@ -184,6 +193,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/crispy-chicken-dumplings.webp"
     },
     {
@@ -206,6 +218,9 @@
        "price": 7350,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/prawn-dumplings.webp"
     },
@@ -230,6 +245,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/mixed-dumpling-platter.webp"
     }
    ]
@@ -242,13 +260,16 @@
     {
      "id": "veggie-dumpling-rice-bowl",
      "name": "Veggie Dumpling Rice Bowl",
-     "description": "Three steamed vegetable dumplings on white rice, with your choice of curry: Thai curry (slightly spicy) or Japanese curry (not spicy). A filling dumpling rice bowl.",
+     "description": "Three steamed vegan dumplings on white rice, with your choice of curry: Thai curry (slightly spicy) or Japanese curry (not spicy). A filling dumpling rice bowl.",
      "prices": [
       {
        "size": "One size",
        "price": 1750,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "vegan"
      ],
      "image": "https://dumplinghouse.lk/assets/veggie-dumpling-rice-bowl.webp"
     },
@@ -263,6 +284,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/chicken-dumpling-rice-bowl.webp"
     },
     {
@@ -275,6 +299,9 @@
        "price": 1950,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/spicy-chicken-dumpling-rice-bowl.webp"
     },
@@ -289,6 +316,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/prawn-dumpling-rice-bowl.webp"
     },
     {
@@ -301,6 +331,9 @@
        "price": 2150,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/teriyaki-dumpling-rice-bowl.webp"
     },
@@ -315,6 +348,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/yakisoba-dumpling-rice-bowl.webp"
     }
    ]
@@ -327,13 +363,16 @@
     {
      "id": "veggie-dumpling-kottu",
      "name": "Veggie Dumpling Kottu",
-     "description": "Dumpling kottu: chopped roti stir-fried with vegetables and three vegetable dumplings. A Sri Lankan street-food favourite with a dumpling twist.",
+     "description": "Dumpling kottu: chopped roti stir-fried with vegetables and three vegetable dumplings. A Sri Lankan street-food favourite with a dumpling twist. Vegan.",
      "prices": [
       {
        "size": "One size",
        "price": 1900,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "vegan"
      ],
      "image": "https://dumplinghouse.lk/assets/veggie-dumpling-kottu.webp"
     },
@@ -348,6 +387,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/chicken-dumpling-kottu.webp"
     },
     {
@@ -360,6 +402,9 @@
        "price": 2200,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/spicy-chicken-dumpling-kottu.webp"
     },
@@ -374,6 +419,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/prawn-dumpling-kottu.webp"
     }
    ]
@@ -386,13 +434,16 @@
     {
      "id": "veggie-dumpling-noodle-bowl",
      "name": "Veggie Dumpling Noodle Bowl",
-     "description": "Three steamed vegetable dumplings on noodles, with your choice of curry: Thai curry (slightly spicy) or Japanese curry (not spicy). A hearty dumpling noodle bowl.",
+     "description": "Three steamed vegan dumplings on noodles, with your choice of curry: Thai curry (slightly spicy) or Japanese curry (not spicy). A hearty dumpling noodle bowl.",
      "prices": [
       {
        "size": "One size",
        "price": 1850,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "vegan"
      ],
      "image": "https://dumplinghouse.lk/assets/veggie-dumpling-noodle-bowl.webp"
     },
@@ -407,6 +458,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/chicken-dumpling-noodle-bowl.webp"
     },
     {
@@ -419,6 +473,9 @@
        "price": 2200,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/spicy-chicken-dumpling-noodle-bowl.webp"
     },
@@ -433,6 +490,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/prawn-dumpling-noodle-bowl.webp"
     },
     {
@@ -445,6 +505,9 @@
        "price": 2150,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/teriyaki-dumpling-noodle-bowl.webp"
     },
@@ -459,6 +522,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/yakisoba-dumpling-noodle-bowl.webp"
     }
    ]
@@ -471,13 +537,16 @@
     {
      "id": "veggie-dumpling-soup",
      "name": "Veggie Dumpling Soup",
-     "description": "Three steamed vegetable dumplings with noodles in a rich, hot curry soup with vegetables. Choose Thai curry (slightly spicy) or Japanese curry (not spicy). A comforting dumpling noodle soup.",
+     "description": "Three steamed vegan dumplings with noodles in a rich, hot curry soup with vegetables. Choose Thai curry (slightly spicy) or Japanese curry (not spicy). A comforting dumpling noodle soup.",
      "prices": [
       {
        "size": "One size",
        "price": 1850,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "vegan"
      ],
      "image": "https://dumplinghouse.lk/assets/veggie-dumpling-soup.webp"
     },
@@ -492,6 +561,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/chicken-dumpling-soup.webp"
     },
     {
@@ -504,6 +576,9 @@
        "price": 2200,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/spicy-chicken-dumpling-soup.webp"
     },
@@ -518,6 +593,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/prawn-dumpling-soup.webp"
     }
    ]
@@ -530,13 +608,16 @@
     {
      "id": "veggie-thai-pad-krapow",
      "name": "Veggie Thai Pad Krapow",
-     "description": "Thai Pad Krapow: tofu and vegetables stir-fried with holy basil, garlic and chilli, served with rice. A spicy Thai street-food classic.",
+     "description": "Thai Pad Krapow: tofu and vegetables stir-fried with holy basil, garlic and chilli, served with rice. A spicy Thai street-food classic. Vegan.",
      "prices": [
       {
        "size": "One size",
        "price": 2400,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "vegan"
      ],
      "image": "https://dumplinghouse.lk/assets/veggie-thai-pad-krapow.webp"
     },
@@ -551,6 +632,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "vegetarian"
+     ],
      "image": "https://dumplinghouse.lk/assets/egg-thai-pad-krapow.webp"
     },
     {
@@ -564,6 +648,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/chicken-thai-pad-krapow.webp"
     },
     {
@@ -576,6 +663,9 @@
        "price": 2800,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/seafood-thai-pad-krapow.webp"
     }
@@ -597,6 +687,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/chicken-rice-porridge.webp"
     },
     {
@@ -609,6 +702,9 @@
        "price": 2800,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/seafood-rice-porridge.webp"
     },
@@ -623,6 +719,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/chicken-dumpling-porridge.webp"
     },
     {
@@ -636,6 +735,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/seafood-dumpling-porridge.webp"
     }
    ]
@@ -648,13 +750,16 @@
     {
      "id": "veggie-curry-noodles",
      "name": "Veggie Curry Noodles",
-     "description": "Thai curry noodles in a creamy coconut curry with tofu and vegetables. Choose Thai curry (slightly spicy) or Japanese curry (not spicy).",
+     "description": "Thai curry noodles in a creamy coconut curry with tofu and vegetables. Choose Thai curry (slightly spicy) or Japanese curry (not spicy). Vegan.",
      "prices": [
       {
        "size": "One size",
        "price": 2400,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "vegan"
      ],
      "image": "https://dumplinghouse.lk/assets/veggie-curry-noodles.webp"
     },
@@ -669,6 +774,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "vegetarian"
+     ],
      "image": "https://dumplinghouse.lk/assets/egg-curry-noodles.webp"
     },
     {
@@ -681,6 +789,9 @@
        "price": 2600,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/chicken-curry-noodles.webp"
     },
@@ -695,6 +806,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/seafood-curry-noodles.webp"
     }
    ]
@@ -707,13 +821,16 @@
     {
      "id": "veggie-fried-noodles",
      "name": "Veggie Fried Noodles",
-     "description": "Thai fried noodles, wok-fried in savoury soy sauce with tofu and vegetables.",
+     "description": "Thai fried noodles, wok-fried in savoury soy sauce with tofu and vegetables. Vegan.",
      "prices": [
       {
        "size": "One size",
        "price": 2500,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "vegan"
      ],
      "image": "https://dumplinghouse.lk/assets/veggie-fried-noodles.webp"
     },
@@ -728,6 +845,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "vegetarian"
+     ],
      "image": "https://dumplinghouse.lk/assets/egg-fried-noodles.webp"
     },
     {
@@ -740,6 +860,9 @@
        "price": 2700,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/chicken-fried-noodles.webp"
     },
@@ -754,6 +877,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/seafood-fried-noodles.webp"
     }
    ]
@@ -766,13 +892,16 @@
     {
      "id": "veggie-soup-noodles",
      "name": "Veggie Soup Noodles",
-     "description": "Thai soup noodles: noodles in a hot clear broth with tofu, bean sprouts, basil and lime. Light, fragrant and comforting.",
+     "description": "Thai soup noodles: noodles in a hot clear broth with tofu, bean sprouts, basil and lime. Light, fragrant and comforting. Vegan.",
      "prices": [
       {
        "size": "One size",
        "price": 1800,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "vegan"
      ],
      "image": "https://dumplinghouse.lk/assets/veggie-soup-noodles.webp"
     },
@@ -787,6 +916,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "vegetarian"
+     ],
      "image": "https://dumplinghouse.lk/assets/egg-soup-noodles.webp"
     },
     {
@@ -799,6 +931,9 @@
        "price": 2100,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/chicken-soup-noodles.webp"
     },
@@ -813,6 +948,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/seafood-soup-noodles.webp"
     }
    ]
@@ -825,13 +963,16 @@
     {
      "id": "veggie-wet-fried-rice",
      "name": "Veggie Wet Fried Rice",
-     "description": "Thai wet fried rice: soft, saucy wok-fried rice with tofu and vegetables. Hearty, saucy comfort food.",
+     "description": "Thai wet fried rice: soft, saucy wok-fried rice with tofu and vegetables. Vegan. Hearty, saucy comfort food.",
      "prices": [
       {
        "size": "One size",
        "price": 2400,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "vegan"
      ],
      "image": "https://dumplinghouse.lk/assets/veggie-wet-fried-rice.webp"
     },
@@ -846,6 +987,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "vegetarian"
+     ],
      "image": "https://dumplinghouse.lk/assets/egg-wet-fried-rice.webp"
     },
     {
@@ -858,6 +1002,9 @@
        "price": 2600,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/chicken-wet-fried-rice.webp"
     },
@@ -872,6 +1019,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/seafood-wet-fried-rice.webp"
     }
    ]
@@ -884,13 +1034,16 @@
     {
      "id": "veggie-clear-soup",
      "name": "Veggie Clear Soup",
-     "description": "Thai clear soup: light clear soup with tofu and vegetables. Gentle and easy on the stomach.",
+     "description": "Thai clear soup: light clear soup with tofu and vegetables. Gentle and easy on the stomach. Vegan.",
      "prices": [
       {
        "size": "One size",
        "price": 1800,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "vegan"
      ],
      "image": "https://dumplinghouse.lk/assets/veggie-clear-soup.webp"
     },
@@ -905,6 +1058,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "vegetarian"
+     ],
      "image": "https://dumplinghouse.lk/assets/egg-drop-soup.webp"
     },
     {
@@ -918,6 +1074,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/chicken-clear-soup.webp"
     },
     {
@@ -930,6 +1089,9 @@
        "price": 2200,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/seafood-clear-soup.webp"
     }
@@ -951,6 +1113,7 @@
        "currency": "LKR"
       }
      ],
+     "labels": [],
      "image": "https://dumplinghouse.lk/assets/yum-kai-dao.webp"
     },
     {
@@ -964,6 +1127,7 @@
        "currency": "LKR"
       }
      ],
+     "labels": [],
      "image": "https://dumplinghouse.lk/assets/som-tam.webp"
     },
     {
@@ -976,6 +1140,9 @@
        "price": 2500,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/larb-gai.webp"
     },
@@ -990,6 +1157,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/yum-tuna.webp"
     },
     {
@@ -1003,6 +1173,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/yum-woon-sen-gai.webp"
     },
     {
@@ -1015,6 +1188,9 @@
        "price": 2700,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/yum-woon-sen-talay.webp"
     }
@@ -1036,6 +1212,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/tom-yum-gai.webp"
     },
     {
@@ -1048,6 +1227,9 @@
        "price": 2600,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/tom-yum-talay.webp"
     },
@@ -1062,6 +1244,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/tom-kha-gai.webp"
     },
     {
@@ -1074,6 +1259,9 @@
        "price": 2600,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/tom-kha-talay.webp"
     },
@@ -1088,6 +1276,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/kaeng-chued-gai.webp"
     },
     {
@@ -1100,6 +1291,9 @@
        "price": 2600,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/kaeng-chued-talay.webp"
     }
@@ -1121,6 +1315,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/ho-mok-talay.webp"
     },
     {
@@ -1133,6 +1330,9 @@
        "price": 2300,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/ho-mok-gai.webp"
     },
@@ -1147,6 +1347,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/pad-woon-sen-gai.webp"
     },
     {
@@ -1159,6 +1362,9 @@
        "price": 2600,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/pad-woon-sen-talay.webp"
     },
@@ -1173,6 +1379,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/pad-dok-hom-talay.webp"
     },
     {
@@ -1185,6 +1394,9 @@
        "price": 2300,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/pad-dok-hom-gai.webp"
     }
@@ -1206,6 +1418,7 @@
        "currency": "LKR"
       }
      ],
+     "labels": [],
      "image": "https://dumplinghouse.lk/assets/khao-kai-jeow.webp"
     },
     {
@@ -1218,6 +1431,9 @@
        "price": 2650,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/khao-pad-gai.webp"
     },
@@ -1232,6 +1448,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/khao-pad-talay.webp"
     },
     {
@@ -1244,6 +1463,9 @@
        "price": 2700,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/khao-pad-sapparod-gai.webp"
     },
@@ -1258,6 +1480,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/khao-pad-sapparod-talay.webp"
     },
     {
@@ -1270,6 +1495,9 @@
        "price": 2700,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/khao-pad-pla-krapong.webp"
     },
@@ -1284,6 +1512,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/gai-palo.webp"
     },
     {
@@ -1297,6 +1528,7 @@
        "currency": "LKR"
       }
      ],
+     "labels": [],
      "image": "https://dumplinghouse.lk/assets/kai-palo.webp"
     },
     {
@@ -1310,6 +1542,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/tom-yum-fried-rice-gai.webp"
     },
     {
@@ -1322,6 +1557,9 @@
        "price": 2650,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/green-curry-fried-rice-gai.webp"
     }
@@ -1343,6 +1581,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/red-curry-gai.webp"
     },
     {
@@ -1355,6 +1596,9 @@
        "price": 2700,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/yellow-curry-gai.webp"
     },
@@ -1369,6 +1613,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/green-curry-gai.webp"
     },
     {
@@ -1381,6 +1628,9 @@
        "price": 2700,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/masaman-curry-gai.webp"
     },
@@ -1395,6 +1645,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/red-curry-talay.webp"
     },
     {
@@ -1407,6 +1660,9 @@
        "price": 3100,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/yellow-curry-talay.webp"
     },
@@ -1421,6 +1677,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/green-curry-talay.webp"
     },
     {
@@ -1433,6 +1692,9 @@
        "price": 3000,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/masaman-curry-talay.webp"
     },
@@ -1447,6 +1709,7 @@
        "currency": "LKR"
       }
      ],
+     "labels": [],
      "image": "https://dumplinghouse.lk/assets/red-curry-paneer.webp"
     },
     {
@@ -1460,6 +1723,7 @@
        "currency": "LKR"
       }
      ],
+     "labels": [],
      "image": "https://dumplinghouse.lk/assets/green-curry-paneer.webp"
     }
    ]
@@ -1480,6 +1744,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/pad-thai-gai.webp"
     },
     {
@@ -1492,6 +1759,9 @@
        "price": 2700,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/pad-thai-talay.webp"
     },
@@ -1506,6 +1776,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/pad-see-ew-gai.webp"
     },
     {
@@ -1518,6 +1791,9 @@
        "price": 2700,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/pad-see-ew-talay.webp"
     },
@@ -1532,6 +1808,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/khao-soi-gai.webp"
     },
     {
@@ -1544,6 +1823,9 @@
        "price": 3100,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/khao-soi-talay.webp"
     },
@@ -1558,6 +1840,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/tom-yum-noodle-soup-gai.webp"
     },
     {
@@ -1571,6 +1856,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/tom-yum-noodle-soup-talay.webp"
     }
    ]
@@ -1583,7 +1871,7 @@
     {
      "id": "veggie-diy-dumplings",
      "name": "Veggie DIY Dumplings",
-     "description": "Frozen vegetable dumplings to steam or pan-fry at home in minutes, with our Thai house sauce. Great for parties and family meals.",
+     "description": "Frozen vegan dumplings to steam or pan-fry at home in minutes, with our Thai house sauce. Great for parties and family meals.",
      "prices": [
       {
        "size": "12 pcs",
@@ -1600,6 +1888,9 @@
        "price": 14250,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "vegan"
      ],
      "image": "https://dumplinghouse.lk/assets/veggie-diy-dumplings.webp"
     },
@@ -1624,6 +1915,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/chicken-diy-dumplings.webp"
     },
     {
@@ -1646,6 +1940,9 @@
        "price": 18250,
        "currency": "LKR"
       }
+     ],
+     "labels": [
+      "halal"
      ],
      "image": "https://dumplinghouse.lk/assets/spicy-chicken-diy-dumplings.webp"
     },
@@ -1670,6 +1967,9 @@
        "currency": "LKR"
       }
      ],
+     "labels": [
+      "halal"
+     ],
      "image": "https://dumplinghouse.lk/assets/prawn-diy-dumplings.webp"
     }
    ]
@@ -1690,6 +1990,7 @@
        "currency": "LKR"
       }
      ],
+     "labels": [],
      "image": "https://dumplinghouse.lk/assets/latte.webp"
     },
     {
@@ -1703,6 +2004,7 @@
        "currency": "LKR"
       }
      ],
+     "labels": [],
      "image": "https://dumplinghouse.lk/assets/mocha.webp"
     },
     {
@@ -1716,6 +2018,7 @@
        "currency": "LKR"
       }
      ],
+     "labels": [],
      "image": "https://dumplinghouse.lk/assets/americano.webp"
     },
     {
@@ -1729,6 +2032,7 @@
        "currency": "LKR"
       }
      ],
+     "labels": [],
      "image": "https://dumplinghouse.lk/assets/cardamom-tea.webp"
     },
     {
@@ -1742,6 +2046,7 @@
        "currency": "LKR"
       }
      ],
+     "labels": [],
      "image": "https://dumplinghouse.lk/assets/hot-chocolate.webp"
     },
     {
@@ -1755,6 +2060,7 @@
        "currency": "LKR"
       }
      ],
+     "labels": [],
      "image": "https://dumplinghouse.lk/assets/hot-salak.webp"
     }
    ]
@@ -1775,6 +2081,7 @@
        "currency": "LKR"
       }
      ],
+     "labels": [],
      "image": null
     },
     {
@@ -1788,6 +2095,7 @@
        "currency": "LKR"
       }
      ],
+     "labels": [],
      "image": null
     },
     {
@@ -1801,6 +2109,7 @@
        "currency": "LKR"
       }
      ],
+     "labels": [],
      "image": null
     },
     {
@@ -1814,6 +2123,7 @@
        "currency": "LKR"
       }
      ],
+     "labels": [],
      "image": null
     },
     {
@@ -1827,6 +2137,7 @@
        "currency": "LKR"
       }
      ],
+     "labels": [],
      "image": null
     }
    ]
@@ -1847,6 +2158,7 @@
        "currency": "LKR"
       }
      ],
+     "labels": [],
      "image": "https://dumplinghouse.lk/assets/iced-cappuccino.webp"
     },
     {
@@ -1860,6 +2172,7 @@
        "currency": "LKR"
       }
      ],
+     "labels": [],
      "image": "https://dumplinghouse.lk/assets/iced-latte.webp"
     },
     {
@@ -1873,6 +2186,7 @@
        "currency": "LKR"
       }
      ],
+     "labels": [],
      "image": "https://dumplinghouse.lk/assets/iced-mocha.webp"
     },
     {
@@ -1886,6 +2200,7 @@
        "currency": "LKR"
       }
      ],
+     "labels": [],
      "image": "https://dumplinghouse.lk/assets/iced-americano.webp"
     },
     {
@@ -1899,6 +2214,7 @@
        "currency": "LKR"
       }
      ],
+     "labels": [],
      "image": "https://dumplinghouse.lk/assets/salak-iced-tea.webp"
     }
    ]
@@ -1919,6 +2235,7 @@
        "currency": "LKR"
       }
      ],
+     "labels": [],
      "image": "https://dumplinghouse.lk/assets/cha-ron.webp"
     },
     {
@@ -1932,6 +2249,7 @@
        "currency": "LKR"
       }
      ],
+     "labels": [],
      "image": "https://dumplinghouse.lk/assets/cafe-dum.webp"
     },
     {
@@ -1945,6 +2263,7 @@
        "currency": "LKR"
       }
      ],
+     "labels": [],
      "image": "https://dumplinghouse.lk/assets/hot-milo.webp"
     },
     {
@@ -1958,6 +2277,7 @@
        "currency": "LKR"
       }
      ],
+     "labels": [],
      "image": "https://dumplinghouse.lk/assets/cappuccino.webp"
     },
     {
@@ -1971,6 +2291,7 @@
        "currency": "LKR"
       }
      ],
+     "labels": [],
      "image": "https://dumplinghouse.lk/assets/cafe-yen.webp"
     },
     {
@@ -1984,6 +2305,7 @@
        "currency": "LKR"
       }
      ],
+     "labels": [],
      "image": "https://dumplinghouse.lk/assets/o-liang.webp"
     },
     {
@@ -1997,6 +2319,7 @@
        "currency": "LKR"
       }
      ],
+     "labels": [],
      "image": "https://dumplinghouse.lk/assets/cha-yen.webp"
     },
     {
@@ -2010,6 +2333,7 @@
        "currency": "LKR"
       }
      ],
+     "labels": [],
      "image": "https://dumplinghouse.lk/assets/nom-yen.webp"
     },
     {
@@ -2023,6 +2347,7 @@
        "currency": "LKR"
       }
      ],
+     "labels": [],
      "image": "https://dumplinghouse.lk/assets/cha-manao.webp"
     },
     {
@@ -2036,6 +2361,7 @@
        "currency": "LKR"
       }
      ],
+     "labels": [],
      "image": "https://dumplinghouse.lk/assets/cold-milo.webp"
     }
    ]

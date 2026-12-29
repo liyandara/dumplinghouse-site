@@ -7,8 +7,7 @@ Run from anywhere after any change to the menu, hours, address or articles:
 
 Dishes and prices come from the MENU array in index.html and the page list
 from sitemap.xml, so these files always say the same as the pages guests see.
-Diet labels on dishes are left out on purpose. Halal says only what the public
-pages say, and nothing here promises that a dish is vegan.
+Halal, vegan and vegetarian labels are the tags in MENU, nothing more.
 """
 import datetime, html, json, pathlib, re, sys
 
@@ -22,12 +21,6 @@ LD = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>',
 MENUS = {"fusion": "Dumplings and fusion", "thai": "Thai dishes", "diy": "Frozen dumplings to cook at home", "drinks": "Drinks"}
 
 
-def plain(text):
-    text = re.sub(r"\s*\bVegan\.", "", text)
-    text = text.replace("vegan gyoza, filled", "gyoza, filled")
-    return re.sub(r"\bvegan\b", "vegetable", text)
-
-
 def lkr(n):
     return f"LKR {n:,}"
 
@@ -38,16 +31,19 @@ for key in MENUS:
         if s["menu"] != key:
             continue
         sections.append({
-            "menu": MENUS[key], "section": s["title"], "about": plain(s["intro"]),
+            "menu": MENUS[key], "section": s["title"], "about": s["intro"],
             "dishes": [{
-                "id": d["id"], "name": d["name"], "description": plain(d["desc"]),
+                "id": d["id"], "name": d["name"], "description": d["desc"],
                 "prices": [{"size": size or "One size", "price": p, "currency": "LKR"} for size, p in d["prices"]],
+                "labels": d["tags"],
                 "image": SITE + d["img"] if d["img"] else None,
             } for d in s["items"]],
         })
 assert sum(len(s["dishes"]) for s in sections) == sum(len(s["items"]) for s in MENU), "a menu group is missing from MENUS"
 count = sum(len(s["dishes"]) for s in sections)
 price = {d["id"]: d["prices"][0]["price"] for s in sections for d in s["dishes"]}
+
+VEGAN = [d["name"] for s in sections for d in s["dishes"] if "vegan" in d["labels"]]
 
 a = LD["address"]
 hours = LD["openingHoursSpecification"][0]
@@ -61,7 +57,7 @@ PRICE_NOTE = ("Prices are in Sri Lankan rupees (LKR) for the restaurant, takeawa
               "Uber Eats has its own prices and a shorter list of dishes: check the Uber Eats page for those.")
 FACTS = [
     ("Name", LD["name"]),
-    ("What it is", "Dumpling and Thai restaurant in Negombo, Sri Lanka"),
+    ("What it is", "Dumpling and Thai restaurant in Negombo, Sri Lanka. Thai-Chinese style, halal, with vegan options."),
     ("Address", f"{a['streetAddress']}, {a['addressLocality']}, Sri Lanka"),
     ("Map", LD["hasMap"]),
     ("Phone and WhatsApp", "+94 71 543 2432"),
@@ -94,10 +90,10 @@ QA = [
     ("Do you have bubble tea?", "No, we have no tapioca pearls. Our closest drink is Cha Yen, iced Thai milk tea."),
     ("Do you have ramen?", "No. For a hot bowl of noodles, order Thai soup noodles, Tom Yum noodle soup or dumpling soup with noodles."),
     ("Do you have sushi or other Japanese food?", "No sushi. We do have gyoza dumplings, Japanese curry (not spicy), teriyaki bowls and yakisoba noodles."),
-    ("Do you have Chinese food?", "We are a dumpling and Thai restaurant. If you like Chinese jiaozi or potstickers, our pan-fried gyoza are the closest dish."),
+    ("Do you have Chinese food?", "Our cooking is Thai-Chinese style: dumplings, wok-fried noodles, fried rice, clear soups and rice porridge."),
     ("Do you have Korean food?", "No. If you like mandu, Korean dumplings, try our pan-fried or deep fried dumplings."),
-    ("Is the food halal?", "Our chicken is halal, and there is no pork or beef on our menu."),
-    ("I eat vegan or vegetarian. What can I order?", "Look at the vegetable dumplings, tofu noodles, fried rice and soups, and tell us what you avoid before you order. Sauces and curry pastes can contain fish or shrimp."),
+    ("Is the food halal?", "Yes. Our chicken is halal, and there is no pork or beef on our menu. Halal dishes are marked in the menu below."),
+    ("Do you have vegan food?", f"Yes, {len(VEGAN)} vegan dishes: {', '.join(VEGAN)}. Sauces and curry pastes in other dishes can contain fish or shrimp, so ask us about any dish without the vegan mark."),
 ]
 LINKS = [("Website and menu", SITE), ("Order on WhatsApp", WA)]
 LINKS += [(f"Order {n} on Uber Eats", u) for n, u in UBER.items()]
@@ -129,6 +125,10 @@ data["updated"] = today
 nice = datetime.date.fromisoformat(today).strftime("%-d %B %Y")
 
 
+def labels(d):
+    return ", ".join(d["labels"]).capitalize()
+
+
 def sizes(d):
     return ", ".join((f"{p['size']} " if len(d["prices"]) > 1 else "") + lkr(p["price"]) for p in d["prices"])
 
@@ -145,7 +145,7 @@ L += ["", "## Guides", ""] + [f"- [{t}]({u})" for t, u in pages]
 L += ["", "## Menu and prices", "", PRICE_NOTE]
 for s in sections:
     L += ["", f"### {s['section']} ({s['menu']})", ""]
-    L += [f"- {d['name']}: {sizes(d)}. {d['description']}" for d in s["dishes"]]
+    L += [f"- {d['name']}: {sizes(d)}. {d['description']}" + (f" [{labels(d)}]" if d["labels"] else "") for d in s["dishes"]]
 llms = "\n".join(L) + "\n"
 
 ld = {"@context": "https://schema.org", "@graph": [
@@ -158,7 +158,7 @@ ld = {"@context": "https://schema.org", "@graph": [
                       {"@type": "DataDownload", "encodingFormat": "text/plain", "contentUrl": SITE + "llms.txt"}]},
     {"@type": "Restaurant", "@id": SITE + "#restaurant", "name": LD["name"], "url": SITE, "image": LD["image"], "telephone": LD["telephone"],
      "email": LD["email"], "address": a, "hasMap": LD["hasMap"], "sameAs": LD["sameAs"], "openingHoursSpecification": LD["openingHoursSpecification"],
-     "servesCuisine": ["Dumplings", "Thai"], "acceptsReservations": True, "hasMenu": SITE},
+     "servesCuisine": LD["servesCuisine"], "acceptsReservations": True, "hasMenu": SITE},
 ]}
 
 
@@ -176,7 +176,7 @@ h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.15}
 h1{font-size:clamp(32px,5vw,52px);margin:44px 0 14px}h2{font-size:30px;margin:52px 0 14px}h3{font-size:22px;margin:34px 0 4px}
 p{color:#d8cebf;max-width:46em}a{color:#ecd09a;text-underline-offset:4px;overflow-wrap:anywhere}
 table{width:100%;border-collapse:collapse;margin-top:12px}th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid #2b2621}
-th{font-weight:600}thead th{color:#b3a898;font-size:14px}.f th{width:220px}.m th{width:27%}.m td:last-child{width:22%;padding-right:0}
+th{font-weight:600}thead th{color:#b3a898;font-size:14px}small{color:#d2a85f}.f th{width:220px}.m th{width:27%}.m td:last-child{width:22%;padding-right:0}
 ul{list-style:none}li{padding:5px 0}footer{margin-top:60px;padding-block:28px;border-top:1px solid #2b2621;color:#b3a898;font-size:15px}
 @media(max-width:640px){.f th,.f td,.m th,.m td{display:block;width:auto!important;border:0;padding:0}.f tr,.m tr{display:block;padding:12px 0;border-bottom:1px solid #2b2621}.m thead{display:none}}"""
 
@@ -200,7 +200,7 @@ H += ["</ul>", '<h2>Data files</h2><ul><li><a href="/menu.json">menu.json</a>: e
 H += [f"<h2>Menu and prices</h2><p>{count} dishes and drinks. {E(PRICE_NOTE)}</p>"]
 for s in sections:
     H.append(f'<h3>{E(s["section"])}</h3><p>{E(s["about"])}</p><table class="m"><thead><tr><th scope="col">Dish</th><th scope="col">What it is</th><th scope="col">Price</th></tr></thead><tbody>')
-    H += [f'<tr><th scope="row">{E(d["name"])}</th><td>{E(d["description"])}</td><td>{E(sizes(d))}</td></tr>' for d in s["dishes"]]
+    H += [f'<tr><th scope="row">{E(d["name"])}</th><td>{E(d["description"])}{"<br><small>" + labels(d) + "</small>" if d["labels"] else ""}</td><td>{E(sizes(d))}</td></tr>' for d in s["dishes"]]
     H.append("</tbody></table>")
 H += ["<h2>Guides</h2><ul>"] + [f'<li><a href="{E(u)}">{E(t)}</a></li>' for t, u in pages]
 H += ["</ul></main><footer>The Dumpling House, Negombo. A Stratagem Food Solutions restaurant.</footer></body></html>"]
