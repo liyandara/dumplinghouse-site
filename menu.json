@@ -667,7 +667,7 @@
     {
      "id": "chicken-thai-pad-krapow",
      "name": "Thai Basil Chicken with Rice (Pad Krapow Gai)",
-     "description": "Minced chicken fried with basil, garlic and chilli. Served with rice and a fried egg.",
+     "description": "Minced chicken fried with holy basil, garlic and chilli. Served with rice and a fried egg.",
      "prices": [
       {
        "size": "One size",
@@ -683,7 +683,7 @@
     {
      "id": "seafood-thai-pad-krapow",
      "name": "Thai Basil Seafood with Rice (Pad Krapow Talay)",
-     "description": "Prawns and squid fried with basil, garlic and chilli. Served with rice and a fried egg.",
+     "description": "Prawns and squid fried with holy basil, garlic and chilli. Served with rice and a fried egg.",
      "prices": [
       {
        "size": "One size",
@@ -1146,7 +1146,7 @@
     {
      "id": "som-tam",
      "name": "Green Papaya Salad (Som Tam)",
-     "description": "Green papaya salad. Thin strips of raw papaya with tomato, beans, peanuts, lime and chilli.",
+     "description": "Green papaya salad. Thin strips of raw papaya with tomato, long beans, peanuts, lime and chilli.",
      "prices": [
       {
        "size": "One size",
@@ -1595,7 +1595,7 @@
   {
    "menu": "Thai dishes",
    "section": "Curries",
-   "about": "Always served with steamed white rice. Yellow and Masaman are not spicy.",
+   "about": "Always served with steamed white rice. Yellow and Massaman are not spicy.",
    "dishes": [
     {
      "id": "red-curry-gai",
@@ -1712,7 +1712,7 @@
     {
      "id": "masaman-curry-talay",
      "name": "Mild Massaman Curry with Seafood",
-     "description": "Prawns and squid in a mild, slightly sweet curry with potato and peanuts. Served with steamed white rice.",
+     "description": "Prawns and squid in a mild, slightly sweet curry with potato and peanuts. Not spicy. Served with steamed white rice.",
      "prices": [
       {
        "size": "One size",
