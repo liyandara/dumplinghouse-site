@@ -7,7 +7,8 @@ Run from anywhere after any change to the menu, hours, address or articles:
 
 Dishes and prices come from the MENU array in index.html and the page list
 from sitemap.xml, so these files always say the same as the pages guests see.
-Diet labels are left out on purpose; the pages guests read cover those.
+Diet labels on dishes are left out on purpose. Halal says only what the public
+pages say, and nothing here promises that a dish is vegan.
 """
 import datetime, html, json, pathlib, re, sys
 
@@ -83,6 +84,21 @@ FACTS = [
     ("Sister kitchens in Negombo", "The Siam House Kitchen (Thai food) and Fit & Fresh (salads and rice bowls), both on Uber Eats"),
     ("Owner", "Stratagem Food Solutions"),
 ]
+# What people search for, answered honestly. Never list food here that is not on the menu.
+QA = [
+    ("Which dumplings do you have?", f"Pan-fried gyoza with vegetable, chicken, spicy chicken or prawn filling, from {lkr(price['veggie-dumplings'])} for five. Also deep fried chicken dumplings, and dumplings in rice bowls, noodles, soup, kottu and porridge."),
+    ("Which Thai food do you have?", "Pad Thai, Tom Yum, Tom Kha, Khao Soi, Pad Krapow, Som Tam, Thai fried rice, and green, red, yellow and Masaman curries. Chef Ju is from Thailand and cooks them to order."),
+    ("Which soups do you have?", f"Tom Yum and Tom Kha with chicken or seafood from {lkr(price['tom-yum-gai'])}, mild clear soups, and dumpling soup with noodles in a Thai or Japanese curry broth from {lkr(price['veggie-dumpling-soup'])}."),
+    ("Which noodles do you have?", f"Pad Thai, Pad See Ew, Khao Soi, Thai fried noodles, curry noodles and soup noodles, from {lkr(price['veggie-soup-noodles'])}."),
+    ("Do you have Thai tea?", f"Yes. Cha Yen is iced Thai milk tea and Cha-Ron is the hot one, {lkr(price['cha-yen'])} each. Cha Manao is iced Thai lemon tea."),
+    ("Do you have bubble tea?", "No, we have no tapioca pearls. Our closest drink is Cha Yen, iced Thai milk tea."),
+    ("Do you have ramen?", "No. For a hot bowl of noodles, order Thai soup noodles, Tom Yum noodle soup or dumpling soup with noodles."),
+    ("Do you have sushi or other Japanese food?", "No sushi. We do have gyoza dumplings, Japanese curry (not spicy), teriyaki bowls and yakisoba noodles."),
+    ("Do you have Chinese food?", "We are a dumpling and Thai restaurant. If you like Chinese jiaozi or potstickers, our pan-fried gyoza are the closest dish."),
+    ("Do you have Korean food?", "No. If you like mandu, Korean dumplings, try our pan-fried or deep fried dumplings."),
+    ("Is the food halal?", "Our chicken is halal, and there is no pork or beef on our menu."),
+    ("I eat vegan or vegetarian. What can I order?", "Look at the vegetable dumplings, tofu noodles, fried rice and soups, and tell us what you avoid before you order. Sauces and curry pastes can contain fish or shrimp."),
+]
 LINKS = [("Website and menu", SITE), ("Order on WhatsApp", WA)]
 LINKS += [(f"Order {n} on Uber Eats", u) for n, u in UBER.items()]
 LINKS += [("Common questions", SITE + "questions.html"), ("Menu as PDF", SITE + "menu.pdf"),
@@ -100,7 +116,7 @@ for loc in re.findall(r"<loc>(.*?)</loc>", (ROOT / "sitemap.xml").read_text()):
 # Keep the old date when nothing else changed, so --check is stable.
 data = {
     "name": "The Dumpling House menu", "updated": None, "url": SITE + "data.html",
-    "restaurant": {k: v for k, v in FACTS}, "links": {k: v for k, v in LINKS},
+    "restaurant": {k: v for k, v in FACTS}, "questions": [{"question": k, "answer": v} for k, v in QA], "links": {k: v for k, v in LINKS},
     "priceNote": PRICE_NOTE, "dishCount": count, "sections": sections,
 }
 today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5, minutes=30))).date().isoformat()
@@ -122,6 +138,7 @@ L = ["# The Dumpling House, Negombo, Sri Lanka", "",
      "> Dumpling and Thai restaurant near Colombo Airport. Gyoza dumplings, dumpling kottu, dumpling porridge and Thai food by Chef Ju from Thailand.", "",
      f"Updated {nice}. This file says the same as the public pages of {SITE}", "", "## Facts", ""]
 L += [f"- {k}: {v}" for k, v in FACTS]
+L += ["", "## Questions people ask", ""] + [f"- {k} {v}" for k, v in QA]
 L += ["", "## Order and contact", ""] + [f"- [{k}]({v})" for k, v in LINKS]
 L += ["", "## Data", "", f"- [All facts and the full menu on one page]({SITE}data.html)", f"- [Menu as JSON]({SITE}menu.json): {count} dishes with sizes, prices and photos"]
 L += ["", "## Guides", ""] + [f"- [{t}]({u})" for t, u in pages]
@@ -177,7 +194,8 @@ H = [f"""<!DOCTYPE html>
 <p>Everything about The Dumpling House, Negombo, on one plain page, for search engines, maps, AI assistants and anyone who wants the details. Updated {nice}. The menu with photos is on the <a href="/">main page</a>.</p>
 <h2>The restaurant</h2><table class="f"><tbody>"""]
 H += [f"<tr><th scope=\"row\">{E(k)}</th><td>{cell(v)}</td></tr>" for k, v in FACTS]
-H += ["</tbody></table>", "<h2>Order and contact</h2><ul>"] + [f'<li><a href="{E(u)}">{E(t)}</a></li>' for t, u in LINKS]
+H += ["</tbody></table>", "<h2>Questions people ask</h2>"] + [f"<h3>{E(k)}</h3><p>{E(v)}</p>" for k, v in QA]
+H += ["<h2>Order and contact</h2><ul>"] + [f'<li><a href="{E(u)}">{E(t)}</a></li>' for t, u in LINKS]
 H += ["</ul>", '<h2>Data files</h2><ul><li><a href="/menu.json">menu.json</a>: every dish with sizes, prices and photo links</li><li><a href="/llms.txt">llms.txt</a>: the same facts as plain text</li></ul>']
 H += [f"<h2>Menu and prices</h2><p>{count} dishes and drinks. {E(PRICE_NOTE)}</p>"]
 for s in sections:

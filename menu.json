@@ -25,6 +25,56 @@
   "Sister kitchens in Negombo": "The Siam House Kitchen (Thai food) and Fit & Fresh (salads and rice bowls), both on Uber Eats",
   "Owner": "Stratagem Food Solutions"
  },
+ "questions": [
+  {
+   "question": "Which dumplings do you have?",
+   "answer": "Pan-fried gyoza with vegetable, chicken, spicy chicken or prawn filling, from LKR 1,900 for five. Also deep fried chicken dumplings, and dumplings in rice bowls, noodles, soup, kottu and porridge."
+  },
+  {
+   "question": "Which Thai food do you have?",
+   "answer": "Pad Thai, Tom Yum, Tom Kha, Khao Soi, Pad Krapow, Som Tam, Thai fried rice, and green, red, yellow and Masaman curries. Chef Ju is from Thailand and cooks them to order."
+  },
+  {
+   "question": "Which soups do you have?",
+   "answer": "Tom Yum and Tom Kha with chicken or seafood from LKR 2,300, mild clear soups, and dumpling soup with noodles in a Thai or Japanese curry broth from LKR 1,850."
+  },
+  {
+   "question": "Which noodles do you have?",
+   "answer": "Pad Thai, Pad See Ew, Khao Soi, Thai fried noodles, curry noodles and soup noodles, from LKR 1,800."
+  },
+  {
+   "question": "Do you have Thai tea?",
+   "answer": "Yes. Cha Yen is iced Thai milk tea and Cha-Ron is the hot one, LKR 1,100 each. Cha Manao is iced Thai lemon tea."
+  },
+  {
+   "question": "Do you have bubble tea?",
+   "answer": "No, we have no tapioca pearls. Our closest drink is Cha Yen, iced Thai milk tea."
+  },
+  {
+   "question": "Do you have ramen?",
+   "answer": "No. For a hot bowl of noodles, order Thai soup noodles, Tom Yum noodle soup or dumpling soup with noodles."
+  },
+  {
+   "question": "Do you have sushi or other Japanese food?",
+   "answer": "No sushi. We do have gyoza dumplings, Japanese curry (not spicy), teriyaki bowls and yakisoba noodles."
+  },
+  {
+   "question": "Do you have Chinese food?",
+   "answer": "We are a dumpling and Thai restaurant. If you like Chinese jiaozi or potstickers, our pan-fried gyoza are the closest dish."
+  },
+  {
+   "question": "Do you have Korean food?",
+   "answer": "No. If you like mandu, Korean dumplings, try our pan-fried or deep fried dumplings."
+  },
+  {
+   "question": "Is the food halal?",
+   "answer": "Our chicken is halal, and there is no pork or beef on our menu."
+  },
+  {
+   "question": "I eat vegan or vegetarian. What can I order?",
+   "answer": "Look at the vegetable dumplings, tofu noodles, fried rice and soups, and tell us what you avoid before you order. Sauces and curry pastes can contain fish or shrimp."
+  }
+ ],
  "links": {
   "Website and menu": "https://dumplinghouse.lk/",
   "Order on WhatsApp": "https://wa.me/94715432432",
