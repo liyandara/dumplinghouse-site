@@ -82,7 +82,7 @@ FACTS = [
 # What people search for, answered honestly. Never list food here that is not on the menu.
 QA = [
     ("Which dumplings do you have?", f"Pan-fried gyoza with vegetable, chicken, spicy chicken or prawn filling, from {lkr(price['veggie-dumplings'])} for five. Also deep fried chicken dumplings, and dumplings in rice bowls, noodles, soup, kottu and porridge."),
-    ("Which Thai food do you have?", "Pad Thai, Tom Yum, Tom Kha, Khao Soi, Pad Krapow, Som Tam, Thai fried rice, and green, red, yellow and Masaman curries. Chef Ju is from Thailand and cooks them to order."),
+    ("Which Thai food do you have?", "Pad Thai, Tom Yum, Tom Kha, Khao Soi, Pad Krapow, Som Tam, Thai fried rice, and green, red, yellow and Massaman curries. Chef Ju is from Thailand and cooks them to order."),
     ("Which soups do you have?", f"Tom Yum and Tom Kha with chicken or seafood from {lkr(price['tom-yum-gai'])}, mild clear soups, and dumpling soup with noodles in a Thai or Japanese curry broth from {lkr(price['veggie-dumpling-soup'])}."),
     ("Which noodles do you have?", f"Pad Thai, Pad See Ew, Khao Soi, Thai fried noodles, curry noodles and soup noodles, from {lkr(price['veggie-soup-noodles'])}."),
     ("Do you have Thai tea?", f"Yes. Cha Yen is iced Thai milk tea and Cha-Ron is the hot one, {lkr(price['cha-yen'])} each. Cha Manao is iced Thai lemon tea."),
@@ -115,8 +115,8 @@ SISTERS = {
         ("Phone", "+94 71 543 2432"),
         ("Hours", "Every day, 09:00 to 23:00"),
         ("Chef", "Chef Ju (Wikanda Maisaprow), from Thailand"),
-        ("Known for", "Pad Thai, Pad See Ew, Khao Soi, Tom Yum, Tom Kha, Pad Krapow, Thai fried rice, Kanom Jeeb dumplings, and green, red, yellow and Masaman curries"),
-        ("Mild and hot", "Pad See Ew is not spicy. Yellow and Masaman curries are mild. Pad Krapow is hot. Masaman contains peanuts"),
+        ("Known for", "Pad Thai, Pad See Ew, Khao Soi, Tom Yum, Tom Kha, Pad Krapow, Thai fried rice, Kanom Jeeb dumplings, and green, red, yellow and Massaman curries"),
+        ("Mild and hot", "Pad See Ew is not spicy. Yellow and Massaman curries are mild. Pad Krapow is hot. Massaman contains peanuts"),
         ("Halal", "Yes, the food is halal"),
         ("Delivery", "Free in Negombo on WhatsApp, hotels included. On Uber Eats, the app shows coverage and cost"),
         ("Order", UBER["The Siam House Kitchen"]),
