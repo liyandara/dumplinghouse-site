@@ -167,8 +167,8 @@ Prices are in Sri Lankan rupees (LKR) for the restaurant, takeaway and WhatsApp 
 
 - Veggie Thai Pad Krapow: LKR 2,400. Thai Pad Krapow: tofu and vegetables stir-fried with holy basil, garlic and chilli, served with rice. A spicy Thai street-food classic. Vegan. [Vegan]
 - Egg Thai Pad Krapow: LKR 2,500. Thai Pad Krapow: egg stir-fried with holy basil, garlic and chilli, served with rice and a crispy fried egg. A spicy Thai street-food classic. [Vegetarian]
-- Thai Basil Chicken with Rice (Pad Krapow Gai): LKR 2,600. Minced chicken fried with basil, garlic and chilli. Served with rice and a fried egg. [Halal]
-- Thai Basil Seafood with Rice (Pad Krapow Talay): LKR 2,800. Prawns and squid fried with basil, garlic and chilli. Served with rice and a fried egg. [Halal]
+- Thai Basil Chicken with Rice (Pad Krapow Gai): LKR 2,600. Minced chicken fried with holy basil, garlic and chilli. Served with rice and a fried egg. [Halal]
+- Thai Basil Seafood with Rice (Pad Krapow Talay): LKR 2,800. Prawns and squid fried with holy basil, garlic and chilli. Served with rice and a fried egg. [Halal]
 
 ### Thai Jok (Dumplings and fusion)
 
@@ -215,7 +215,7 @@ Prices are in Sri Lankan rupees (LKR) for the restaurant, takeaway and WhatsApp 
 ### Salads (Thai dishes)
 
 - Thai Fried Egg Salad (Yum Kai Dao): LKR 2,400. Fried egg salad. Crispy fried egg mixed with tomato, onion, chilli and lime juice.
-- Green Papaya Salad (Som Tam): LKR 2,300. Green papaya salad. Thin strips of raw papaya with tomato, beans, peanuts, lime and chilli.
+- Green Papaya Salad (Som Tam): LKR 2,300. Green papaya salad. Thin strips of raw papaya with tomato, long beans, peanuts, lime and chilli.
 - Thai Minced Chicken Salad (Larb Gai): LKR 2,500. Minced chicken salad with lime juice, chilli and mint. Served with fresh cabbage. [Halal]
 - Spicy Thai Tuna Salad (Yum Tuna): LKR 2,700. Tuna salad with lemongrass, onion, chilli and lime juice. Served with lettuce. [Halal]
 - Thai Noodle Salad with Chicken (Yum Woon Sen): LKR 2,500. Glass noodle salad with minced chicken, tomato, onion, chilli and lime juice. [Halal]
@@ -224,7 +224,7 @@ Prices are in Sri Lankan rupees (LKR) for the restaurant, takeaway and WhatsApp 
 ### Soups (Thai dishes)
 
 - Tom Yum Soup with Chicken (Tom Yum Gai): LKR 2,300. Hot and sour Thai soup with chicken, mushrooms, tomato, lemongrass and lime. Spicy and fragrant. [Halal]
-- Tom Yum Soup with Seafood (Tom Yum Talay): LKR 2,600. Hot and sour Thai soup with prawns and squid. [Halal]
+- Tom Yum Soup with Seafood (Tom Yum Talay): LKR 2,600. Hot and sour Thai soup with prawns, squid, mushrooms, lemongrass and lime. Spicy, sour and fragrant. [Halal]
 - Coconut Soup with Chicken (Tom Kha Gai): LKR 2,300. Creamy coconut milk soup with chicken and mushrooms. Rich, gentle and a little sour. [Halal]
 - Coconut Soup with Seafood (Tom Kha Talay): LKR 2,600. Coconut milk soup with prawns and squid. Creamy and a little sour. [Halal]
 - Clear Thai Soup with Chicken and Tofu (Kaeng Chued): LKR 2,300. Mild clear soup with chicken, soft tofu, cabbage and carrot. Not spicy. [Halal]
@@ -261,7 +261,7 @@ Prices are in Sri Lankan rupees (LKR) for the restaurant, takeaway and WhatsApp 
 - Red Curry with Seafood: LKR 3,250. Prawns and squid in a spicy red coconut curry with vegetables and basil. Served with steamed white rice. [Halal]
 - Mild Yellow Curry with Seafood: LKR 3,100. Prawns and squid in a mild yellow coconut curry with potato and carrot. Served with steamed white rice. [Halal]
 - Green Curry with Seafood: LKR 3,250. Prawns and squid in a spicy green coconut curry with vegetables and basil. Served with steamed white rice. [Halal]
-- Mild Massaman Curry with Seafood: LKR 3,000. Prawns and squid in a mild, slightly sweet curry with potato and peanuts. Served with steamed white rice. [Halal]
+- Mild Massaman Curry with Seafood: LKR 3,000. Prawns and squid in a mild, slightly sweet curry with potato and peanuts. Not spicy. Served with steamed white rice. [Halal]
 - Red Curry with Paneer: LKR 2,900. Paneer (soft cheese) in a spicy red coconut curry with eggplant and vegetables. Served with steamed white rice.
 - Green Curry with Paneer: LKR 2,900. Paneer (soft cheese) in a spicy green coconut curry with vegetables and basil. Served with steamed white rice.
 
