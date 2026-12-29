@@ -1,0 +1,1994 @@
+{
+ "name": "The Dumpling House menu",
+ "updated": "2026-12-29",
+ "url": "https://dumplinghouse.lk/data.html",
+ "restaurant": {
+  "Name": "The Dumpling House",
+  "What it is": "Dumpling and Thai restaurant in Negombo, Sri Lanka",
+  "Address": "Arpico Supercenter Exit, Galison Mawatha, Negombo, Sri Lanka",
+  "Map": "https://g.page/r/CVP5ntd0nRggEBM",
+  "Phone and WhatsApp": "+94 71 543 2432",
+  "Email": "info@dumplinghouse.lk",
+  "Tables open": "Every day, 10:00 to 23:00 (Sri Lanka time, UTC+05:30)",
+  "Takeaway and Uber Eats": "Every day, 09:00 to 23:00",
+  "Closed": "Tuesday 29 December 2026",
+  "From Colombo Airport": "About 10 km by road, around 20 minutes when the road is clear",
+  "Chef": "Chef Ju (Wikanda Maisaprow), from Thailand",
+  "Known for": "Pan-fried gyoza dumplings, dumpling kottu, dumpling porridge and Thai food cooked to order. As far as we know, it is the only place in Sri Lanka that serves dumpling kottu and dumpling porridge.",
+  "Dumpling fillings": "Vegetable, chicken, spicy chicken and prawn",
+  "Example prices": "Five vegetable dumplings LKR 1,900, five chicken dumplings LKR 2,000, chicken dumpling kottu LKR 2,000, Pad Thai with chicken LKR 2,500",
+  "Delivery": "On WhatsApp, free in Negombo and from LKR 250 outside it. On Uber Eats, the app shows coverage and cost.",
+  "Paying": "WhatsApp orders: LankaQR or bank transfer. Uber Eats: in the app.",
+  "Booking": "Tables and groups can be booked on the website or on WhatsApp",
+  "Parking and Wi-Fi": "Both free",
+  "Allergies": "Guests must tell the restaurant before ordering. Woks, oil and boards may be shared, so traces are always possible.",
+  "Sister kitchens in Negombo": "The Siam House Kitchen (Thai food) and Fit & Fresh (salads and rice bowls), both on Uber Eats",
+  "Owner": "Stratagem Food Solutions"
+ },
+ "links": {
+  "Website and menu": "https://dumplinghouse.lk/",
+  "Order on WhatsApp": "https://wa.me/94715432432",
+  "Order The Dumpling House on Uber Eats": "https://www.ubereats.com/lk/store/the-dumpling-house/BqI_yfz-XkWLgKq6MUrasQ",
+  "Order The Siam House Kitchen on Uber Eats": "https://www.ubereats.com/lk/store/the-siam-house-kitchen/c-G3DZWLUhu96xFD3Stu_w",
+  "Order Fit & Fresh on Uber Eats": "https://www.ubereats.com/lk/store/fit-%26-fresh/HFvqa334XmuA2mfU6DrL_g",
+  "Common questions": "https://dumplinghouse.lk/questions.html",
+  "Menu as PDF": "https://dumplinghouse.lk/menu.pdf",
+  "Instagram": "https://www.instagram.com/dumplinghouse.lk/",
+  "Facebook": "https://www.facebook.com/dumplinghouse.lk/"
+ },
+ "priceNote": "Prices are in Sri Lankan rupees (LKR) for the restaurant, takeaway and WhatsApp orders. Uber Eats has its own prices and a shorter list of dishes: check the Uber Eats page for those.",
+ "dishCount": 130,
+ "sections": [
+  {
+   "menu": "Dumplings and fusion",
+   "section": "Pan Fried Dumplings",
+   "about": "Our own colourful gyoza, pan-fried until golden, with our house sauce. Solo 5 pcs, Duo 10 pcs, Platter 16 pcs.",
+   "dishes": [
+    {
+     "id": "veggie-dumplings",
+     "name": "Veggie Dumplings",
+     "description": "Pan-fried gyoza, filled with vegetables and topped with crispy garlic and spring onion, with our signature Thai house sauce. Solo 5 pcs, Duo 10 pcs, Platter 16 pcs.",
+     "prices": [
+      {
+       "size": "Solo",
+       "price": 1900,
+       "currency": "LKR"
+      },
+      {
+       "size": "Duo",
+       "price": 3800,
+       "currency": "LKR"
+      },
+      {
+       "size": "Platter",
+       "price": 6100,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/veggie-dumplings.webp"
+    },
+    {
+     "id": "chicken-dumplings",
+     "name": "Chicken Dumplings",
+     "description": "Juicy pan-fried chicken gyoza, topped with crispy garlic and spring onion, with our signature Thai house sauce. Solo 5 pcs, Duo 10 pcs, Platter 16 pcs.",
+     "prices": [
+      {
+       "size": "Solo",
+       "price": 2000,
+       "currency": "LKR"
+      },
+      {
+       "size": "Duo",
+       "price": 4000,
+       "currency": "LKR"
+      },
+      {
+       "size": "Platter",
+       "price": 6400,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/chicken-dumplings.webp"
+    },
+    {
+     "id": "spicy-chicken-dumplings",
+     "name": "Spicy Chicken Dumplings",
+     "description": "Pan-fried spicy chicken dumplings with a chilli kick and our signature Thai house sauce. Solo 5, Duo 10 or Platter 16 pcs.",
+     "prices": [
+      {
+       "size": "Solo",
+       "price": 2100,
+       "currency": "LKR"
+      },
+      {
+       "size": "Duo",
+       "price": 4200,
+       "currency": "LKR"
+      },
+      {
+       "size": "Platter",
+       "price": 6700,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/spicy-chicken-dumplings.webp"
+    },
+    {
+     "id": "crispy-chicken-dumplings",
+     "name": "Crispy Chicken Dumplings",
+     "description": "Golden fried chicken dumplings, crunchy outside and juicy inside, with dipping sauce. Solo 5, Duo 10 or Platter 16 pcs.",
+     "prices": [
+      {
+       "size": "Solo",
+       "price": 2200,
+       "currency": "LKR"
+      },
+      {
+       "size": "Duo",
+       "price": 4400,
+       "currency": "LKR"
+      },
+      {
+       "size": "Platter",
+       "price": 7050,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/crispy-chicken-dumplings.webp"
+    },
+    {
+     "id": "prawn-dumplings",
+     "name": "Prawn Dumplings",
+     "description": "Pan-fried prawn dumplings packed with prawn, topped with crispy garlic and spring onion, with our signature Thai house sauce. Solo 5 pcs, Duo 10 pcs, Platter 16 pcs.",
+     "prices": [
+      {
+       "size": "Solo",
+       "price": 2300,
+       "currency": "LKR"
+      },
+      {
+       "size": "Duo",
+       "price": 4600,
+       "currency": "LKR"
+      },
+      {
+       "size": "Platter",
+       "price": 7350,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/prawn-dumplings.webp"
+    },
+    {
+     "id": "mixed-dumpling-platter",
+     "name": "Mixed Dumpling Platter",
+     "description": "Can't decide? Veggie, chicken, spicy chicken and prawn pan-fried dumplings to share. Solo 5, Duo 10 or Platter 16 pcs.",
+     "prices": [
+      {
+       "size": "Solo",
+       "price": 2400,
+       "currency": "LKR"
+      },
+      {
+       "size": "Duo",
+       "price": 4800,
+       "currency": "LKR"
+      },
+      {
+       "size": "Platter",
+       "price": 7700,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/mixed-dumpling-platter.webp"
+    }
+   ]
+  },
+  {
+   "menu": "Dumplings and fusion",
+   "section": "Dumpling Rice Bowl",
+   "about": "Dumplings on steamed rice with Thai curry (slightly spicy), Japanese curry (not spicy), teriyaki or yakisoba. One size, 3 dumplings. Made by Chef Ju in Negombo.",
+   "dishes": [
+    {
+     "id": "veggie-dumpling-rice-bowl",
+     "name": "Veggie Dumpling Rice Bowl",
+     "description": "Three steamed vegetable dumplings on white rice, with your choice of curry: Thai curry (slightly spicy) or Japanese curry (not spicy). A filling dumpling rice bowl.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 1750,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/veggie-dumpling-rice-bowl.webp"
+    },
+    {
+     "id": "chicken-dumpling-rice-bowl",
+     "name": "Chicken Dumpling Rice Bowl",
+     "description": "Three juicy steamed chicken dumplings on white rice, with your choice of curry: Thai curry (slightly spicy) or Japanese curry (not spicy). A filling dumpling rice bowl.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 1850,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/chicken-dumpling-rice-bowl.webp"
+    },
+    {
+     "id": "spicy-chicken-dumpling-rice-bowl",
+     "name": "Spicy Chicken Dumpling Rice Bowl",
+     "description": "Three steamed spicy chicken dumplings on white rice, with your choice of curry: Thai curry (slightly spicy) or Japanese curry (not spicy). A filling dumpling rice bowl.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 1950,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/spicy-chicken-dumpling-rice-bowl.webp"
+    },
+    {
+     "id": "prawn-dumpling-rice-bowl",
+     "name": "Prawn Dumpling Rice Bowl",
+     "description": "Three steamed prawn dumplings on white rice, with your choice of curry: Thai curry (slightly spicy) or Japanese curry (not spicy). A filling dumpling rice bowl.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2250,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/prawn-dumpling-rice-bowl.webp"
+    },
+    {
+     "id": "teriyaki-dumpling-rice-bowl",
+     "name": "Teriyaki Dumpling Rice Bowl",
+     "description": "Three chicken dumplings glazed in sweet teriyaki sauce on white rice with sesame and vegetables. A Japanese-style dumpling rice bowl.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2150,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/teriyaki-dumpling-rice-bowl.webp"
+    },
+    {
+     "id": "yakisoba-dumpling-rice-bowl",
+     "name": "Yakisoba Dumpling Rice Bowl",
+     "description": "Three chicken dumplings in savoury yakisoba sauce on white rice with stir-fried vegetables. A Japanese-style dumpling rice bowl.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2150,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/yakisoba-dumpling-rice-bowl.webp"
+    }
+   ]
+  },
+  {
+   "menu": "Dumplings and fusion",
+   "section": "Dumpling Kottu",
+   "about": "Chopped roti stir-fried with vegetables and dumplings, with egg in the chicken, spicy chicken and prawn kottu. A Sri Lankan favourite. One size, 3 dumplings. As far as we know, only here in Sri Lanka.",
+   "dishes": [
+    {
+     "id": "veggie-dumpling-kottu",
+     "name": "Veggie Dumpling Kottu",
+     "description": "Dumpling kottu: chopped roti stir-fried with vegetables and three vegetable dumplings. A Sri Lankan street-food favourite with a dumpling twist.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 1900,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/veggie-dumpling-kottu.webp"
+    },
+    {
+     "id": "chicken-dumpling-kottu",
+     "name": "Chicken Dumpling Kottu",
+     "description": "Dumpling kottu: chopped roti stir-fried with egg, vegetables and three chicken dumplings. A Sri Lankan street-food favourite with a dumpling twist.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2000,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/chicken-dumpling-kottu.webp"
+    },
+    {
+     "id": "spicy-chicken-dumpling-kottu",
+     "name": "Spicy Chicken Dumpling Kottu",
+     "description": "Dumpling kottu: chopped roti stir-fried with egg, vegetables and three spicy chicken dumplings. A Sri Lankan street-food favourite with a dumpling twist.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2200,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/spicy-chicken-dumpling-kottu.webp"
+    },
+    {
+     "id": "prawn-dumpling-kottu",
+     "name": "Prawn Dumpling Kottu",
+     "description": "Dumpling kottu: chopped roti stir-fried with egg, vegetables and three prawn dumplings. A Sri Lankan street-food favourite with a dumpling twist.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2500,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/prawn-dumpling-kottu.webp"
+    }
+   ]
+  },
+  {
+   "menu": "Dumplings and fusion",
+   "section": "Dumpling Noodle Bowl",
+   "about": "Dumplings on noodles with Thai curry (slightly spicy), Japanese curry (not spicy), teriyaki or yakisoba. One size, 3 dumplings. Made by Chef Ju in Negombo.",
+   "dishes": [
+    {
+     "id": "veggie-dumpling-noodle-bowl",
+     "name": "Veggie Dumpling Noodle Bowl",
+     "description": "Three steamed vegetable dumplings on noodles, with your choice of curry: Thai curry (slightly spicy) or Japanese curry (not spicy). A hearty dumpling noodle bowl.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 1850,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/veggie-dumpling-noodle-bowl.webp"
+    },
+    {
+     "id": "chicken-dumpling-noodle-bowl",
+     "name": "Chicken Dumpling Noodle Bowl",
+     "description": "Three juicy steamed chicken dumplings on noodles, with your choice of curry: Thai curry (slightly spicy) or Japanese curry (not spicy). A hearty dumpling noodle bowl.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2100,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/chicken-dumpling-noodle-bowl.webp"
+    },
+    {
+     "id": "spicy-chicken-dumpling-noodle-bowl",
+     "name": "Spicy Chicken Dumpling Noodle Bowl",
+     "description": "Three steamed spicy chicken dumplings on noodles, with your choice of curry: Thai curry (slightly spicy) or Japanese curry (not spicy). A hearty dumpling noodle bowl.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2200,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/spicy-chicken-dumpling-noodle-bowl.webp"
+    },
+    {
+     "id": "prawn-dumpling-noodle-bowl",
+     "name": "Prawn Dumpling Noodle Bowl",
+     "description": "Three steamed prawn dumplings on noodles, with your choice of curry: Thai curry (slightly spicy) or Japanese curry (not spicy). A hearty dumpling noodle bowl.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2450,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/prawn-dumpling-noodle-bowl.webp"
+    },
+    {
+     "id": "teriyaki-dumpling-noodle-bowl",
+     "name": "Teriyaki Dumpling Noodle Bowl",
+     "description": "Noodles tossed in sweet teriyaki sauce with three chicken dumplings, sesame and vegetables. A Japanese-style dumpling noodle bowl.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2150,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/teriyaki-dumpling-noodle-bowl.webp"
+    },
+    {
+     "id": "yakisoba-dumpling-noodle-bowl",
+     "name": "Yakisoba Dumpling Noodle Bowl",
+     "description": "Wok-fried noodles with vegetables, topped with three chicken dumplings. A Japanese-style dumpling noodle bowl.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2150,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/yakisoba-dumpling-noodle-bowl.webp"
+    }
+   ]
+  },
+  {
+   "menu": "Dumplings and fusion",
+   "section": "Dumpling Soup Bowl",
+   "about": "Dumplings and noodles in a hot curry soup. Warm and filling. One size, 3 dumplings. Made by Chef Ju in Negombo.",
+   "dishes": [
+    {
+     "id": "veggie-dumpling-soup",
+     "name": "Veggie Dumpling Soup",
+     "description": "Three steamed vegetable dumplings with noodles in a rich, hot curry soup with vegetables. Choose Thai curry (slightly spicy) or Japanese curry (not spicy). A comforting dumpling noodle soup.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 1850,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/veggie-dumpling-soup.webp"
+    },
+    {
+     "id": "chicken-dumpling-soup",
+     "name": "Chicken Dumpling Soup",
+     "description": "Three juicy steamed chicken dumplings with noodles in a rich, hot curry soup with vegetables. Choose Thai curry (slightly spicy) or Japanese curry (not spicy). A comforting dumpling noodle soup.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2100,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/chicken-dumpling-soup.webp"
+    },
+    {
+     "id": "spicy-chicken-dumpling-soup",
+     "name": "Spicy Chicken Dumpling Soup",
+     "description": "Three steamed spicy chicken dumplings with noodles in a rich, hot curry soup with vegetables. Choose Thai curry (slightly spicy) or Japanese curry (not spicy). A comforting dumpling noodle soup.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2200,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/spicy-chicken-dumpling-soup.webp"
+    },
+    {
+     "id": "prawn-dumpling-soup",
+     "name": "Prawn Dumpling Soup",
+     "description": "Three steamed prawn dumplings with noodles in a rich, hot curry soup with vegetables. Choose Thai curry (slightly spicy) or Japanese curry (not spicy). A comforting dumpling noodle soup.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2450,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/prawn-dumpling-soup.webp"
+    }
+   ]
+  },
+  {
+   "menu": "Dumplings and fusion",
+   "section": "Thai Pad Krapow",
+   "about": "Holy basil stir-fry with garlic and chilli, served with steamed rice. Egg, chicken and seafood come with a crispy fried egg on top.",
+   "dishes": [
+    {
+     "id": "veggie-thai-pad-krapow",
+     "name": "Veggie Thai Pad Krapow",
+     "description": "Thai Pad Krapow: tofu and vegetables stir-fried with holy basil, garlic and chilli, served with rice. A spicy Thai street-food classic.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2400,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/veggie-thai-pad-krapow.webp"
+    },
+    {
+     "id": "egg-thai-pad-krapow",
+     "name": "Egg Thai Pad Krapow",
+     "description": "Thai Pad Krapow: egg stir-fried with holy basil, garlic and chilli, served with rice and a crispy fried egg. A spicy Thai street-food classic.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2500,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/egg-thai-pad-krapow.webp"
+    },
+    {
+     "id": "chicken-thai-pad-krapow",
+     "name": "Chicken Thai Pad Krapow",
+     "description": "Thai Pad Krapow: minced chicken stir-fried with holy basil, garlic and chilli, served with rice and a crispy fried egg. A spicy Thai street-food classic.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2600,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/chicken-thai-pad-krapow.webp"
+    },
+    {
+     "id": "seafood-thai-pad-krapow",
+     "name": "Seafood Thai Pad Krapow",
+     "description": "Thai Pad Krapow: prawns and squid stir-fried with holy basil, garlic and chilli, served with rice and a crispy fried egg. A spicy Thai street-food classic.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2800,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/seafood-thai-pad-krapow.webp"
+    }
+   ]
+  },
+  {
+   "menu": "Dumplings and fusion",
+   "section": "Thai Jok",
+   "about": "Soft Thai rice porridge with ginger and spring onion. Warming and filling. As far as we know, dumpling porridge is only here in Sri Lanka.",
+   "dishes": [
+    {
+     "id": "chicken-rice-porridge",
+     "name": "Chicken Rice Porridge",
+     "description": "Thai jok (rice porridge): soft, comforting rice porridge with chicken, ginger and spring onion. Warming and filling.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2600,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/chicken-rice-porridge.webp"
+    },
+    {
+     "id": "seafood-rice-porridge",
+     "name": "Seafood Rice Porridge",
+     "description": "Thai jok (rice porridge): soft, comforting rice porridge with prawns, squid, ginger and spring onion. Warming and filling.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2800,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/seafood-rice-porridge.webp"
+    },
+    {
+     "id": "chicken-dumpling-porridge",
+     "name": "Chicken Dumpling Porridge",
+     "description": "Thai jok (rice porridge) with three chicken dumplings, ginger and spring onion. Soft, warming and filling.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2600,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/chicken-dumpling-porridge.webp"
+    },
+    {
+     "id": "seafood-dumpling-porridge",
+     "name": "Seafood Dumpling Porridge",
+     "description": "Thai jok (rice porridge) with three prawn dumplings, ginger and spring onion. Soft, warming and filling.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2800,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/seafood-dumpling-porridge.webp"
+    }
+   ]
+  },
+  {
+   "menu": "Dumplings and fusion",
+   "section": "Thai Curry Noodles",
+   "about": "Noodles in a creamy coconut curry, Thai (slightly spicy) or Japanese (not spicy).",
+   "dishes": [
+    {
+     "id": "veggie-curry-noodles",
+     "name": "Veggie Curry Noodles",
+     "description": "Thai curry noodles in a creamy coconut curry with tofu and vegetables. Choose Thai curry (slightly spicy) or Japanese curry (not spicy).",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2400,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/veggie-curry-noodles.webp"
+    },
+    {
+     "id": "egg-curry-noodles",
+     "name": "Egg Curry Noodles",
+     "description": "Thai curry noodles in a creamy coconut curry with egg and vegetables. Choose Thai curry (slightly spicy) or Japanese curry (not spicy).",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2500,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/egg-curry-noodles.webp"
+    },
+    {
+     "id": "chicken-curry-noodles",
+     "name": "Chicken Curry Noodles",
+     "description": "Thai curry noodles in a creamy coconut curry with chicken and vegetables. Choose Thai curry (slightly spicy) or Japanese curry (not spicy).",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2600,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/chicken-curry-noodles.webp"
+    },
+    {
+     "id": "seafood-curry-noodles",
+     "name": "Seafood Curry Noodles",
+     "description": "Thai curry noodles in a creamy coconut curry with prawns, squid and vegetables. Choose Thai curry (slightly spicy) or Japanese curry (not spicy).",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2800,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/seafood-curry-noodles.webp"
+    }
+   ]
+  },
+  {
+   "menu": "Dumplings and fusion",
+   "section": "Thai Fried Noodles",
+   "about": "Noodles wok-fried in soy sauce, with tofu, egg, chicken or seafood.",
+   "dishes": [
+    {
+     "id": "veggie-fried-noodles",
+     "name": "Veggie Fried Noodles",
+     "description": "Thai fried noodles, wok-fried in savoury soy sauce with tofu and vegetables.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2500,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/veggie-fried-noodles.webp"
+    },
+    {
+     "id": "egg-fried-noodles",
+     "name": "Egg Fried Noodles",
+     "description": "Thai fried noodles, wok-fried in savoury soy sauce with egg and vegetables.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2600,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/egg-fried-noodles.webp"
+    },
+    {
+     "id": "chicken-fried-noodles",
+     "name": "Chicken Fried Noodles",
+     "description": "Thai fried noodles, wok-fried in soy and oyster sauce with chicken and vegetables.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2700,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/chicken-fried-noodles.webp"
+    },
+    {
+     "id": "seafood-fried-noodles",
+     "name": "Seafood Fried Noodles",
+     "description": "Thai fried noodles, wok-fried in soy and oyster sauce with prawns, squid and vegetables.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2900,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/seafood-fried-noodles.webp"
+    }
+   ]
+  },
+  {
+   "menu": "Dumplings and fusion",
+   "section": "Thai Soup Noodles",
+   "about": "Noodles in a hot clear broth with bean sprouts, basil and lime.",
+   "dishes": [
+    {
+     "id": "veggie-soup-noodles",
+     "name": "Veggie Soup Noodles",
+     "description": "Thai soup noodles: noodles in a hot clear broth with tofu, bean sprouts, basil and lime. Light, fragrant and comforting.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 1800,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/veggie-soup-noodles.webp"
+    },
+    {
+     "id": "egg-soup-noodles",
+     "name": "Egg Soup Noodles",
+     "description": "Thai soup noodles: noodles in a hot clear broth with egg, bean sprouts, basil and lime. Light, fragrant and comforting.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 1900,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/egg-soup-noodles.webp"
+    },
+    {
+     "id": "chicken-soup-noodles",
+     "name": "Chicken Soup Noodles",
+     "description": "Thai soup noodles: noodles in a hot clear broth with chicken, bean sprouts, basil and lime. Light, fragrant and comforting.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2100,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/chicken-soup-noodles.webp"
+    },
+    {
+     "id": "seafood-soup-noodles",
+     "name": "Seafood Soup Noodles",
+     "description": "Thai soup noodles: noodles in a hot clear broth with prawns and squid, bean sprouts, basil and lime. Light, fragrant and comforting.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2400,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/seafood-soup-noodles.webp"
+    }
+   ]
+  },
+  {
+   "menu": "Dumplings and fusion",
+   "section": "Thai Wet Fried Rice",
+   "about": "Soft, saucy fried rice cooked in the wok. Hearty comfort food.",
+   "dishes": [
+    {
+     "id": "veggie-wet-fried-rice",
+     "name": "Veggie Wet Fried Rice",
+     "description": "Thai wet fried rice: soft, saucy wok-fried rice with tofu and vegetables. Hearty, saucy comfort food.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2400,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/veggie-wet-fried-rice.webp"
+    },
+    {
+     "id": "egg-wet-fried-rice",
+     "name": "Egg Wet Fried Rice",
+     "description": "Thai wet fried rice: soft, saucy wok-fried rice with egg and vegetables. Hearty, saucy comfort food.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2500,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/egg-wet-fried-rice.webp"
+    },
+    {
+     "id": "chicken-wet-fried-rice",
+     "name": "Chicken Wet Fried Rice",
+     "description": "Thai wet fried rice: soft, saucy wok-fried rice with chicken, egg and vegetables. Hearty, saucy comfort food.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2600,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/chicken-wet-fried-rice.webp"
+    },
+    {
+     "id": "seafood-wet-fried-rice",
+     "name": "Seafood Wet Fried Rice",
+     "description": "Thai wet fried rice: soft, saucy wok-fried rice with prawns, squid, egg and vegetables. Hearty, saucy comfort food.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2800,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/seafood-wet-fried-rice.webp"
+    }
+   ]
+  },
+  {
+   "menu": "Dumplings and fusion",
+   "section": "Thai Clear Soup",
+   "about": "Light, clear Thai soups. Gentle and easy on the stomach.",
+   "dishes": [
+    {
+     "id": "veggie-clear-soup",
+     "name": "Veggie Clear Soup",
+     "description": "Thai clear soup: light clear soup with tofu and vegetables. Gentle and easy on the stomach.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 1800,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/veggie-clear-soup.webp"
+    },
+    {
+     "id": "egg-drop-soup",
+     "name": "Egg Drop Soup",
+     "description": "Thai egg drop soup: light clear soup with silky egg ribbons and vegetables. Light and comforting.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 1900,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/egg-drop-soup.webp"
+    },
+    {
+     "id": "chicken-clear-soup",
+     "name": "Chicken Clear Soup",
+     "description": "Thai clear soup: light clear soup with chicken and vegetables. Light and comforting.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2000,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/chicken-clear-soup.webp"
+    },
+    {
+     "id": "seafood-clear-soup",
+     "name": "Seafood Clear Soup",
+     "description": "Thai clear soup: light clear soup with prawns, squid and vegetables. Light and comforting.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2200,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/seafood-clear-soup.webp"
+    }
+   ]
+  },
+  {
+   "menu": "Thai dishes",
+   "section": "Salads",
+   "about": "Fresh Thai salads with lime, chilli and herbs. Sour, bright and spicy.",
+   "dishes": [
+    {
+     "id": "yum-kai-dao",
+     "name": "Yum Kai Dao",
+     "description": "Yum Kai Dao: Thai fried egg salad. Crispy fried egg tossed with tomato, onion, chilli and lime juice. Sour, spicy and fresh.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2400,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/yum-kai-dao.webp"
+    },
+    {
+     "id": "som-tam",
+     "name": "Som Tam",
+     "description": "Som Tam: green papaya salad. Shredded raw papaya with tomato, long beans, peanuts, lime and chilli. Bright, sour and spicy.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2300,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/som-tam.webp"
+    },
+    {
+     "id": "larb-gai",
+     "name": "Larb Gai",
+     "description": "Larb Gai: minced chicken salad with lime juice, chilli and fresh mint, served with crisp cabbage. A zesty Thai classic.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2500,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/larb-gai.webp"
+    },
+    {
+     "id": "yum-tuna",
+     "name": "Yum Tuna",
+     "description": "Yum Tuna: tuna salad with lemongrass, onion, chilli and lime juice, served on lettuce. Light, sour and spicy.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2700,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/yum-tuna.webp"
+    },
+    {
+     "id": "yum-woon-sen-gai",
+     "name": "Yum Woon Sen Gai",
+     "description": "Yum Woon Sen Gai: noodle salad with minced chicken, tomato, onion, chilli and lime juice. Light, sour and spicy.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2500,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/yum-woon-sen-gai.webp"
+    },
+    {
+     "id": "yum-woon-sen-talay",
+     "name": "Yum Woon Sen Talay",
+     "description": "Yum Woon Sen Talay: noodle salad with prawns, squid, tomato, onion, chilli and lime juice. Light, sour and spicy.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2700,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/yum-woon-sen-talay.webp"
+    }
+   ]
+  },
+  {
+   "menu": "Thai dishes",
+   "section": "Soups",
+   "about": "Tom Yum is hot and sour. Tom Kha is creamy coconut. Kaeng Chued is mild and clear.",
+   "dishes": [
+    {
+     "id": "tom-yum-gai",
+     "name": "Tom Yum Gai",
+     "description": "Tom Yum Gai: Thailand's famous hot and sour soup with chicken, mushrooms, tomato, lemongrass and lime. Spicy, sour and fragrant.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2300,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/tom-yum-gai.webp"
+    },
+    {
+     "id": "tom-yum-talay",
+     "name": "Tom Yum Talay",
+     "description": "Tom Yum Talay: hot and sour Thai soup with prawns, squid, mushrooms, lemongrass and lime. Spicy, sour and fragrant.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2600,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/tom-yum-talay.webp"
+    },
+    {
+     "id": "tom-kha-gai",
+     "name": "Tom Kha Gai",
+     "description": "Tom Kha Gai: creamy coconut milk soup with chicken and mushrooms. Rich, gentle and a little sour.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2300,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/tom-kha-gai.webp"
+    },
+    {
+     "id": "tom-kha-talay",
+     "name": "Tom Kha Talay",
+     "description": "Tom Kha Talay: creamy coconut milk soup with prawns and squid. Rich, gentle and a little sour.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2600,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/tom-kha-talay.webp"
+    },
+    {
+     "id": "kaeng-chued-gai",
+     "name": "Kaeng Chued Gai",
+     "description": "Kaeng Chued Gai: mild clear Thai soup with chicken, soft tofu, cabbage and carrot. Light and comforting. Not spicy.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2300,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/kaeng-chued-gai.webp"
+    },
+    {
+     "id": "kaeng-chued-talay",
+     "name": "Kaeng Chued Talay",
+     "description": "Kaeng Chued Talay: mild clear Thai soup with prawns, squid, soft tofu and vegetables. Light and comforting. Not spicy.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2600,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/kaeng-chued-talay.webp"
+    }
+   ]
+  },
+  {
+   "menu": "Thai dishes",
+   "section": "Comfort Food",
+   "about": "Home-style Thai food: steamed curry, noodles and garlic stir-fries.",
+   "dishes": [
+    {
+     "id": "ho-mok-talay",
+     "name": "Ho Mok Talay",
+     "description": "Ho Mok Talay: prawns and squid in a soft steamed coconut curry, served on rice. A home-style Thai favourite.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2500,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/ho-mok-talay.webp"
+    },
+    {
+     "id": "ho-mok-gai",
+     "name": "Ho Mok Gai",
+     "description": "Ho Mok Gai: chicken in a soft steamed coconut curry, served on rice. A home-style Thai favourite.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2300,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/ho-mok-gai.webp"
+    },
+    {
+     "id": "pad-woon-sen-gai",
+     "name": "Pad Woon Sen Gai",
+     "description": "Pad Woon Sen Gai: noodles stir-fried with chicken, egg and vegetables. Light, savoury Thai comfort food.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2300,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/pad-woon-sen-gai.webp"
+    },
+    {
+     "id": "pad-woon-sen-talay",
+     "name": "Pad Woon Sen Talay",
+     "description": "Pad Woon Sen Talay: noodles stir-fried with prawns, squid, egg and vegetables. Light, savoury Thai comfort food.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2600,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/pad-woon-sen-talay.webp"
+    },
+    {
+     "id": "pad-dok-hom-talay",
+     "name": "Pad Dok Hom Talay",
+     "description": "Pad Dok Hom Talay: prawns stir-fried with garlic and crunchy green onion stems, served with rice. Simple and savoury.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2500,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/pad-dok-hom-talay.webp"
+    },
+    {
+     "id": "pad-dok-hom-gai",
+     "name": "Pad Dok Hom Gai",
+     "description": "Pad Dok Hom Gai: chicken stir-fried with garlic and crunchy green onion stems, served with rice. Simple and savoury.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2300,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/pad-dok-hom-gai.webp"
+    }
+   ]
+  },
+  {
+   "menu": "Thai dishes",
+   "section": "Rice Dishes",
+   "about": "Wok-fried rice, and dishes served with steamed jasmine rice.",
+   "dishes": [
+    {
+     "id": "khao-kai-jeow",
+     "name": "Khao Kai Jeow",
+     "description": "Khao Kai Jeow: fluffy Thai omelette on steamed rice with cucumber and chilli sauce. A simple Thai comfort meal. Not spicy.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 1900,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/khao-kai-jeow.webp"
+    },
+    {
+     "id": "khao-pad-gai",
+     "name": "Khao Pad Gai",
+     "description": "Khao Pad Gai: Thai chicken fried rice with egg, served with cucumber and lime. An everyday Thai favourite.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2650,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/khao-pad-gai.webp"
+    },
+    {
+     "id": "khao-pad-talay",
+     "name": "Khao Pad Talay",
+     "description": "Khao Pad Talay: Thai fried rice with prawns, squid and egg, served with cucumber and lime.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2800,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/khao-pad-talay.webp"
+    },
+    {
+     "id": "khao-pad-sapparod-gai",
+     "name": "Khao Pad Sapparod Gai",
+     "description": "Khao Pad Sapparod Gai: pineapple fried rice with chicken, cashew nuts and raisins. Sweet and salty.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2700,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/khao-pad-sapparod-gai.webp"
+    },
+    {
+     "id": "khao-pad-sapparod-talay",
+     "name": "Khao Pad Sapparod Talay",
+     "description": "Khao Pad Sapparod Talay: pineapple fried rice with prawns, squid, cashew nuts and raisins. Sweet and salty.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2900,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/khao-pad-sapparod-talay.webp"
+    },
+    {
+     "id": "khao-pad-pla-krapong",
+     "name": "Khao Pad Pla Krapong",
+     "description": "Khao Pad Pla Krapong: Thai fried rice with mackerel and egg, served with cucumber and lime.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2700,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/khao-pad-pla-krapong.webp"
+    },
+    {
+     "id": "gai-palo",
+     "name": "Gai Palo",
+     "description": "Gai Palo: chicken slow-cooked in a sweet soy sauce gravy with cinnamon, served with rice. Mild and comforting.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2500,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/gai-palo.webp"
+    },
+    {
+     "id": "kai-palo",
+     "name": "Kai Palo",
+     "description": "Kai Palo: boiled eggs slow-cooked in a sweet soy sauce gravy with cinnamon, served with rice. Mild and comforting.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2300,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/kai-palo.webp"
+    },
+    {
+     "id": "tom-yum-fried-rice-gai",
+     "name": "Tom Yum Fried Rice Gai",
+     "description": "Tom Yum Fried Rice Gai: fried rice with chicken, Tom Yum paste, lemongrass and lime leaves. Hot, sour and fragrant.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2650,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/tom-yum-fried-rice-gai.webp"
+    },
+    {
+     "id": "green-curry-fried-rice-gai",
+     "name": "Green Curry Fried Rice Gai",
+     "description": "Green Curry Fried Rice Gai: fried rice with chicken, green curry paste, Thai basil and eggplant. Spicy and aromatic.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2650,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/green-curry-fried-rice-gai.webp"
+    }
+   ]
+  },
+  {
+   "menu": "Thai dishes",
+   "section": "Curries",
+   "about": "Always served with steamed white rice. Yellow and Masaman are not spicy.",
+   "dishes": [
+    {
+     "id": "red-curry-gai",
+     "name": "Red Curry Gai",
+     "description": "Red Curry Gai: chicken in a spicy red coconut curry with Thai eggplant and basil. Served with steamed white rice.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2700,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/red-curry-gai.webp"
+    },
+    {
+     "id": "yellow-curry-gai",
+     "name": "Yellow Curry Gai",
+     "description": "Yellow Curry Gai: chicken in a mild yellow coconut curry with potato and carrot. Good if you are new to Thai food. Served with steamed white rice.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2700,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/yellow-curry-gai.webp"
+    },
+    {
+     "id": "green-curry-gai",
+     "name": "Green Curry Gai",
+     "description": "Green Curry Gai: chicken in a spicy green coconut curry with vegetables and basil. Served with steamed white rice.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2700,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/green-curry-gai.webp"
+    },
+    {
+     "id": "masaman-curry-gai",
+     "name": "Masaman Curry Gai",
+     "description": "Masaman Curry Gai: chicken in a mild, slightly sweet curry with potato, onion and peanuts. Not spicy. Served with steamed white rice.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2700,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/masaman-curry-gai.webp"
+    },
+    {
+     "id": "red-curry-talay",
+     "name": "Red Curry Talay",
+     "description": "Red Curry Talay: prawns and squid in a spicy red coconut curry with vegetables and basil. Served with steamed white rice.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 3250,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/red-curry-talay.webp"
+    },
+    {
+     "id": "yellow-curry-talay",
+     "name": "Yellow Curry Talay",
+     "description": "Yellow Curry Talay: prawns and squid in a mild yellow coconut curry with potato and carrot. Served with steamed white rice.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 3100,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/yellow-curry-talay.webp"
+    },
+    {
+     "id": "green-curry-talay",
+     "name": "Green Curry Talay",
+     "description": "Green Curry Talay: prawns and squid in a spicy green coconut curry with vegetables and basil. Served with steamed white rice.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 3250,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/green-curry-talay.webp"
+    },
+    {
+     "id": "masaman-curry-talay",
+     "name": "Masaman Curry Talay",
+     "description": "Masaman Curry Talay: prawns and squid in a mild, slightly sweet curry with potato and peanuts. Not spicy. Served with steamed white rice.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 3000,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/masaman-curry-talay.webp"
+    },
+    {
+     "id": "red-curry-paneer",
+     "name": "Red Curry Paneer",
+     "description": "Red Curry Paneer: paneer (soft cheese) in a spicy red coconut curry with eggplant and vegetables. Served with steamed white rice.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2900,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/red-curry-paneer.webp"
+    },
+    {
+     "id": "green-curry-paneer",
+     "name": "Green Curry Paneer",
+     "description": "Green Curry Paneer: paneer (soft cheese) in a spicy green coconut curry with vegetables and basil. Served with steamed white rice.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2900,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/green-curry-paneer.webp"
+    }
+   ]
+  },
+  {
+   "menu": "Thai dishes",
+   "section": "Noodles",
+   "about": "Fried noodles and noodle soups, from Pad Thai to northern Khao Soi.",
+   "dishes": [
+    {
+     "id": "pad-thai-gai",
+     "name": "Pad Thai Gai",
+     "description": "Pad Thai Gai: Thailand's most famous noodles, with chicken, egg, peanuts and a sweet and sour sauce.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2500,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/pad-thai-gai.webp"
+    },
+    {
+     "id": "pad-thai-talay",
+     "name": "Pad Thai Talay",
+     "description": "Pad Thai Talay: Thailand's most famous noodles, with prawns, squid, egg, peanuts and a sweet and sour sauce.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2700,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/pad-thai-talay.webp"
+    },
+    {
+     "id": "pad-see-ew-gai",
+     "name": "Pad See Ew Gai",
+     "description": "Pad See Ew Gai: noodles fried in sweet soy sauce with chicken, egg and green vegetables. Savoury and not spicy.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2500,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/pad-see-ew-gai.webp"
+    },
+    {
+     "id": "pad-see-ew-talay",
+     "name": "Pad See Ew Talay",
+     "description": "Pad See Ew Talay: noodles fried in sweet soy sauce with prawns, squid, egg and green vegetables. Savoury and mild.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2700,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/pad-see-ew-talay.webp"
+    },
+    {
+     "id": "khao-soi-gai",
+     "name": "Khao Soi Gai",
+     "description": "Khao Soi Gai: northern Thai noodles in a coconut curry soup with chicken, topped with crispy noodles. Rich and warming.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2900,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/khao-soi-gai.webp"
+    },
+    {
+     "id": "khao-soi-talay",
+     "name": "Khao Soi Talay",
+     "description": "Khao Soi Talay: northern Thai noodles in a coconut curry soup with prawns and squid, topped with crispy noodles. Rich and warming.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 3100,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/khao-soi-talay.webp"
+    },
+    {
+     "id": "tom-yum-noodle-soup-gai",
+     "name": "Tom Yum Noodle Soup Gai",
+     "description": "Tom Yum Noodle Soup Gai: noodles in hot and sour Tom Yum soup with chicken and mushrooms. Spicy, sour and fragrant.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2700,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/tom-yum-noodle-soup-gai.webp"
+    },
+    {
+     "id": "tom-yum-noodle-soup-talay",
+     "name": "Tom Yum Noodle Soup Talay",
+     "description": "Tom Yum Noodle Soup Talay: noodles in hot and sour Tom Yum soup with prawns, squid and mushrooms. Spicy, sour and fragrant.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 2900,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/tom-yum-noodle-soup-talay.webp"
+    }
+   ]
+  },
+  {
+   "menu": "Frozen dumplings to cook at home",
+   "section": "DIY Dumplings",
+   "about": "Fresh from our kitchen, frozen for you. Steam or pan-fry them at home in minutes and dip them in our Thai house sauce. 1 Pick your filling 2 Choose 12, 25 or 50 pieces 3 Steam or pan-fry at home",
+   "dishes": [
+    {
+     "id": "veggie-diy-dumplings",
+     "name": "Veggie DIY Dumplings",
+     "description": "Frozen vegetable dumplings to steam or pan-fry at home in minutes, with our Thai house sauce. Great for parties and family meals.",
+     "prices": [
+      {
+       "size": "12 pcs",
+       "price": 3750,
+       "currency": "LKR"
+      },
+      {
+       "size": "25 pcs",
+       "price": 7250,
+       "currency": "LKR"
+      },
+      {
+       "size": "50 pcs",
+       "price": 14250,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/veggie-diy-dumplings.webp"
+    },
+    {
+     "id": "chicken-diy-dumplings",
+     "name": "Chicken DIY Dumplings",
+     "description": "Frozen chicken dumplings to steam or pan-fry at home in minutes, with our Thai house sauce. Great for parties and family meals.",
+     "prices": [
+      {
+       "size": "12 pcs",
+       "price": 4500,
+       "currency": "LKR"
+      },
+      {
+       "size": "25 pcs",
+       "price": 8750,
+       "currency": "LKR"
+      },
+      {
+       "size": "50 pcs",
+       "price": 17250,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/chicken-diy-dumplings.webp"
+    },
+    {
+     "id": "spicy-chicken-diy-dumplings",
+     "name": "Spicy Chicken DIY Dumplings",
+     "description": "Frozen spicy chicken dumplings to steam or pan-fry at home in minutes, with our Thai house sauce. Great for parties and family meals.",
+     "prices": [
+      {
+       "size": "12 pcs",
+       "price": 4750,
+       "currency": "LKR"
+      },
+      {
+       "size": "25 pcs",
+       "price": 9250,
+       "currency": "LKR"
+      },
+      {
+       "size": "50 pcs",
+       "price": 18250,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/spicy-chicken-diy-dumplings.webp"
+    },
+    {
+     "id": "prawn-diy-dumplings",
+     "name": "Prawn DIY Dumplings",
+     "description": "Frozen prawn dumplings to steam or pan-fry at home in minutes, with our Thai house sauce. Great for parties and family meals.",
+     "prices": [
+      {
+       "size": "12 pcs",
+       "price": 5000,
+       "currency": "LKR"
+      },
+      {
+       "size": "25 pcs",
+       "price": 9750,
+       "currency": "LKR"
+      },
+      {
+       "size": "50 pcs",
+       "price": 19250,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/prawn-diy-dumplings.webp"
+    }
+   ]
+  },
+  {
+   "menu": "Drinks",
+   "section": "Hot Beverages",
+   "about": "Coffee, tea, chocolate and Salak, served hot (250 ml).",
+   "dishes": [
+    {
+     "id": "latte",
+     "name": "Latte",
+     "description": "Hot espresso with plenty of steamed milk. Smooth and mild.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 900,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/latte.webp"
+    },
+    {
+     "id": "mocha",
+     "name": "Mocha",
+     "description": "Hot espresso with chocolate and steamed milk.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 900,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/mocha.webp"
+    },
+    {
+     "id": "americano",
+     "name": "Americano",
+     "description": "Espresso topped up with hot water.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 900,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/americano.webp"
+    },
+    {
+     "id": "cardamom-tea",
+     "name": "Cardamom Tea",
+     "description": "Ceylon milk tea with cardamom.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 900,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/cardamom-tea.webp"
+    },
+    {
+     "id": "hot-chocolate",
+     "name": "Hot Chocolate",
+     "description": "Rich hot chocolate made with milk.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 900,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/hot-chocolate.webp"
+    },
+    {
+     "id": "hot-salak",
+     "name": "Hot Salak",
+     "description": "Hot drink made with sweet Salak syrup.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 900,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/hot-salak.webp"
+    }
+   ]
+  },
+  {
+   "menu": "Drinks",
+   "section": "Water & Soft Drinks",
+   "about": "Aquafina water, Pepsi, 7Up, Mirinda and a fruity fizzy drink from Thailand.",
+   "dishes": [
+    {
+     "id": "aquafina-water",
+     "name": "Aquafina Water",
+     "description": "Aquafina bottled drinking water, served chilled.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 100,
+       "currency": "LKR"
+      }
+     ],
+     "image": null
+    },
+    {
+     "id": "pepsi",
+     "name": "Pepsi",
+     "description": "Chilled Pepsi, small bottle.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 200,
+       "currency": "LKR"
+      }
+     ],
+     "image": null
+    },
+    {
+     "id": "7up",
+     "name": "7Up",
+     "description": "Chilled 7Up, small bottle.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 200,
+       "currency": "LKR"
+      }
+     ],
+     "image": null
+    },
+    {
+     "id": "mirinda",
+     "name": "Mirinda",
+     "description": "Chilled Mirinda, small bottle.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 200,
+       "currency": "LKR"
+      }
+     ],
+     "image": null
+    },
+    {
+     "id": "thai-fruity-fizzy-drink",
+     "name": "Thai Fruity Fizzy Drink",
+     "description": "Fruit flavoured sparkling drink from Thailand, served chilled.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 500,
+       "currency": "LKR"
+      }
+     ],
+     "image": null
+    }
+   ]
+  },
+  {
+   "menu": "Drinks",
+   "section": "Chilled Beverages",
+   "about": "Iced coffee and tea, served over ice.",
+   "dishes": [
+    {
+     "id": "iced-cappuccino",
+     "name": "Iced Cappuccino",
+     "description": "Espresso and milk over ice.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 1100,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/iced-cappuccino.webp"
+    },
+    {
+     "id": "iced-latte",
+     "name": "Iced Latte",
+     "description": "Espresso and cold milk over ice.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 1100,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/iced-latte.webp"
+    },
+    {
+     "id": "iced-mocha",
+     "name": "Iced Mocha",
+     "description": "Espresso, chocolate and milk over ice.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 1100,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/iced-mocha.webp"
+    },
+    {
+     "id": "iced-americano",
+     "name": "Iced Americano",
+     "description": "Espresso and cold water over ice.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 1100,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/iced-americano.webp"
+    },
+    {
+     "id": "salak-iced-tea",
+     "name": "Salak Iced Tea",
+     "description": "Iced tea with sweet Salak syrup.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 1100,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/salak-iced-tea.webp"
+    }
+   ]
+  },
+  {
+   "menu": "Drinks",
+   "section": "Thai Drinks",
+   "about": "Thai tea and coffee, Milo and cappuccino, hot or iced, and a fresh lemon tea. All LKR 1,100.",
+   "dishes": [
+    {
+     "id": "cha-ron",
+     "name": "Cha-Ron",
+     "description": "Hot Thai milk tea. Sweet and creamy.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 1100,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/cha-ron.webp"
+    },
+    {
+     "id": "cafe-dum",
+     "name": "Cafe Dum",
+     "description": "Hot Thai black coffee.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 1100,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/cafe-dum.webp"
+    },
+    {
+     "id": "hot-milo",
+     "name": "Hot Milo",
+     "description": "Hot Milo made with fresh milk. Rich, chocolatey and comforting.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 1100,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/hot-milo.webp"
+    },
+    {
+     "id": "cappuccino",
+     "name": "Cappuccino",
+     "description": "Espresso with steamed milk and a thick milk foam.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 1100,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/cappuccino.webp"
+    },
+    {
+     "id": "cafe-yen",
+     "name": "Cafe Yen",
+     "description": "Cold Thai milk coffee with ice.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 1100,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/cafe-yen.webp"
+    },
+    {
+     "id": "o-liang",
+     "name": "O-liang",
+     "description": "Cold Thai black coffee with ice.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 1100,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/o-liang.webp"
+    },
+    {
+     "id": "cha-yen",
+     "name": "Cha Yen",
+     "description": "Cold Thai milk tea with ice. Sweet and creamy.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 1100,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/cha-yen.webp"
+    },
+    {
+     "id": "nom-yen",
+     "name": "Nom Yen",
+     "description": "Cold pink milk with ice. Sweet and creamy. Kids love it.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 1100,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/nom-yen.webp"
+    },
+    {
+     "id": "cha-manao",
+     "name": "Cha Manao",
+     "description": "Cold Thai lemon tea with ice. Sweet, sour and refreshing.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 1100,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/cha-manao.webp"
+    },
+    {
+     "id": "cold-milo",
+     "name": "Cold Milo",
+     "description": "Iced Milo with fresh milk, topped with crunchy Milo powder.",
+     "prices": [
+      {
+       "size": "One size",
+       "price": 1100,
+       "currency": "LKR"
+      }
+     ],
+     "image": "https://dumplinghouse.lk/assets/cold-milo.webp"
+    }
+   ]
+  }
+ ]
+}
