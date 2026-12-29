@@ -203,7 +203,7 @@ for s in sections:
     H += [f'<tr><th scope="row">{E(d["name"])}</th><td>{E(d["description"])}{"<br><small>" + labels(d) + "</small>" if d["labels"] else ""}</td><td>{E(sizes(d))}</td></tr>' for d in s["dishes"]]
     H.append("</tbody></table>")
 H += ["<h2>Guides</h2><ul>"] + [f'<li><a href="{E(u)}">{E(t)}</a></li>' for t, u in pages]
-H += ["</ul></main><footer>The Dumpling House, Negombo. A Stratagem Food Solutions restaurant.</footer></body></html>"]
+H += ["</ul></main><footer><a class='sg' href='https://www.stratagem.lk/' style='display:block;margin:0 0 16px'><img src='/assets/stratagem-the-dumpling-house-dark.svg' alt='STRATAGEM The Dumpling House' width='406' height='28' loading='lazy' style='display:block;width:406px;max-width:100%;height:auto'></a>The Dumpling House, Negombo. A Stratagem Food Solutions restaurant.</footer></body></html>"]
 
 out = {"menu.json": json.dumps(data, ensure_ascii=False, indent=1) + "\n", "llms.txt": llms, "data.html": "\n".join(H) + "\n"}
 stale = [n for n, t in out.items() if not (ROOT / n).exists() or (ROOT / n).read_text() != t]
