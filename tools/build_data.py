@@ -64,7 +64,6 @@ FACTS = [
     ("Email", LD["email"]),
     ("Tables open", f"Every day, {hours['opens']} to {hours['closes']} (Sri Lanka time, UTC+05:30)"),
     ("Takeaway and Uber Eats", f"Every day, 09:00 to {hours['closes']}"),
-    ("Closed", "Tuesday 29 December 2026"),
     ("From Colombo Airport", "About 10 km by road, around 20 minutes when the road is clear"),
     ("Chef", "Chef Ju (Wikanda Maisaprow), from Thailand"),
     ("Known for", "Pan-fried gyoza dumplings, dumpling kottu, dumpling porridge and Thai food cooked to order. "
