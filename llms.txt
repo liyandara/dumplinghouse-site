@@ -167,8 +167,8 @@ Prices are in Sri Lankan rupees (LKR) for the restaurant, takeaway and WhatsApp 
 
 - Veggie Thai Pad Krapow: LKR 2,400. Thai Pad Krapow: tofu and vegetables stir-fried with holy basil, garlic and chilli, served with rice. A spicy Thai street-food classic. Vegan. [Vegan]
 - Egg Thai Pad Krapow: LKR 2,500. Thai Pad Krapow: egg stir-fried with holy basil, garlic and chilli, served with rice and a crispy fried egg. A spicy Thai street-food classic. [Vegetarian]
-- Chicken Thai Pad Krapow: LKR 2,600. Thai Pad Krapow: minced chicken stir-fried with holy basil, garlic and chilli, served with rice and a crispy fried egg. A spicy Thai street-food classic. [Halal]
-- Seafood Thai Pad Krapow: LKR 2,800. Thai Pad Krapow: prawns and squid stir-fried with holy basil, garlic and chilli, served with rice and a crispy fried egg. A spicy Thai street-food classic. [Halal]
+- Thai Basil Chicken with Rice (Pad Krapow Gai): LKR 2,600. Minced chicken fried with basil, garlic and chilli. Served with rice and a fried egg. [Halal]
+- Thai Basil Seafood with Rice (Pad Krapow Talay): LKR 2,800. Prawns and squid fried with basil, garlic and chilli. Served with rice and a fried egg. [Halal]
 
 ### Thai Jok (Dumplings and fusion)
 
@@ -214,56 +214,56 @@ Prices are in Sri Lankan rupees (LKR) for the restaurant, takeaway and WhatsApp 
 
 ### Salads (Thai dishes)
 
-- Yum Kai Dao: LKR 2,400. Yum Kai Dao: Thai fried egg salad. Crispy fried egg tossed with tomato, onion, chilli and lime juice. Sour, spicy and fresh.
-- Som Tam: LKR 2,300. Som Tam: green papaya salad. Shredded raw papaya with tomato, long beans, peanuts, lime and chilli. Bright, sour and spicy.
-- Larb Gai: LKR 2,500. Larb Gai: minced chicken salad with lime juice, chilli and fresh mint, served with crisp cabbage. A zesty Thai classic. [Halal]
-- Yum Tuna: LKR 2,700. Yum Tuna: tuna salad with lemongrass, onion, chilli and lime juice, served on lettuce. Light, sour and spicy. [Halal]
-- Yum Woon Sen Gai: LKR 2,500. Yum Woon Sen Gai: noodle salad with minced chicken, tomato, onion, chilli and lime juice. Light, sour and spicy. [Halal]
-- Yum Woon Sen Talay: LKR 2,700. Yum Woon Sen Talay: noodle salad with prawns, squid, tomato, onion, chilli and lime juice. Light, sour and spicy. [Halal]
+- Thai Fried Egg Salad (Yum Kai Dao): LKR 2,400. Fried egg salad. Crispy fried egg mixed with tomato, onion, chilli and lime juice.
+- Green Papaya Salad (Som Tam): LKR 2,300. Green papaya salad. Thin strips of raw papaya with tomato, beans, peanuts, lime and chilli.
+- Thai Minced Chicken Salad (Larb Gai): LKR 2,500. Minced chicken salad with lime juice, chilli and mint. Served with fresh cabbage. [Halal]
+- Spicy Thai Tuna Salad (Yum Tuna): LKR 2,700. Tuna salad with lemongrass, onion, chilli and lime juice. Served with lettuce. [Halal]
+- Thai Noodle Salad with Chicken (Yum Woon Sen): LKR 2,500. Glass noodle salad with minced chicken, tomato, onion, chilli and lime juice. [Halal]
+- Thai Noodle Salad with Seafood (Yum Woon Sen): LKR 2,700. Glass noodle salad with prawns, squid, tomato, onion, chilli and lime juice. [Halal]
 
 ### Soups (Thai dishes)
 
-- Tom Yum Gai: LKR 2,300. Tom Yum Gai: Thailand's famous hot and sour soup with chicken, mushrooms, tomato, lemongrass and lime. Spicy, sour and fragrant. [Halal]
-- Tom Yum Talay: LKR 2,600. Tom Yum Talay: hot and sour Thai soup with prawns, squid, mushrooms, lemongrass and lime. Spicy, sour and fragrant. [Halal]
-- Tom Kha Gai: LKR 2,300. Tom Kha Gai: creamy coconut milk soup with chicken and mushrooms. Rich, gentle and a little sour. [Halal]
-- Tom Kha Talay: LKR 2,600. Tom Kha Talay: creamy coconut milk soup with prawns and squid. Rich, gentle and a little sour. [Halal]
-- Kaeng Chued Gai: LKR 2,300. Kaeng Chued Gai: mild clear Thai soup with chicken, soft tofu, cabbage and carrot. Light and comforting. Not spicy. [Halal]
-- Kaeng Chued Talay: LKR 2,600. Kaeng Chued Talay: mild clear Thai soup with prawns, squid, soft tofu and vegetables. Light and comforting. Not spicy. [Halal]
+- Tom Yum Soup with Chicken (Tom Yum Gai): LKR 2,300. Hot and sour Thai soup with chicken, mushrooms, tomato, lemongrass and lime. Spicy and fragrant. [Halal]
+- Tom Yum Soup with Seafood (Tom Yum Talay): LKR 2,600. Hot and sour Thai soup with prawns and squid. [Halal]
+- Coconut Soup with Chicken (Tom Kha Gai): LKR 2,300. Creamy coconut milk soup with chicken and mushrooms. Rich, gentle and a little sour. [Halal]
+- Coconut Soup with Seafood (Tom Kha Talay): LKR 2,600. Coconut milk soup with prawns and squid. Creamy and a little sour. [Halal]
+- Clear Thai Soup with Chicken and Tofu (Kaeng Chued): LKR 2,300. Mild clear soup with chicken, soft tofu, cabbage and carrot. Not spicy. [Halal]
+- Clear Thai Soup with Seafood and Tofu (Kaeng Chued): LKR 2,600. Mild clear soup with prawns, squid, soft tofu and vegetables. Not spicy. [Halal]
 
 ### Comfort Food (Thai dishes)
 
-- Ho Mok Talay: LKR 2,500. Ho Mok Talay: prawns and squid in a soft steamed coconut curry, served on rice. A home-style Thai favourite. [Halal]
-- Ho Mok Gai: LKR 2,300. Ho Mok Gai: chicken in a soft steamed coconut curry, served on rice. A home-style Thai favourite. [Halal]
-- Pad Woon Sen Gai: LKR 2,300. Pad Woon Sen Gai: noodles stir-fried with chicken, egg and vegetables. Light, savoury Thai comfort food. [Halal]
-- Pad Woon Sen Talay: LKR 2,600. Pad Woon Sen Talay: noodles stir-fried with prawns, squid, egg and vegetables. Light, savoury Thai comfort food. [Halal]
-- Pad Dok Hom Talay: LKR 2,500. Pad Dok Hom Talay: prawns stir-fried with garlic and crunchy green onion stems, served with rice. Simple and savoury. [Halal]
-- Pad Dok Hom Gai: LKR 2,300. Pad Dok Hom Gai: chicken stir-fried with garlic and crunchy green onion stems, served with rice. Simple and savoury. [Halal]
+- Steamed Seafood Curry with Rice (Ho Mok): LKR 2,500. Prawns and squid in a soft steamed curry made with coconut milk. Served on rice. [Halal]
+- Steamed Chicken Curry with Rice (Ho Mok): LKR 2,300. Chicken in a soft steamed curry made with coconut milk. Served on rice. [Halal]
+- Stir-fried Noodles with Chicken and Egg (Pad Woon Sen): LKR 2,300. Glass noodles (thin clear noodles) fried with chicken, egg and vegetables. [Halal]
+- Stir-fried Noodles with Seafood and Egg (Pad Woon Sen): LKR 2,600. Glass noodles fried with prawns, squid, egg and vegetables. [Halal]
+- Garlic Prawns with Rice (Pad Dok Hom): LKR 2,500. Prawns fried with garlic and crunchy green onion stems. Served with rice. [Halal]
+- Garlic Chicken with Rice (Pad Dok Hom): LKR 2,300. Chicken fried with garlic and crunchy green onion stems. Served with rice. [Halal]
 
 ### Rice Dishes (Thai dishes)
 
-- Khao Kai Jeow: LKR 1,900. Khao Kai Jeow: fluffy Thai omelette on steamed rice with cucumber and chilli sauce. A simple Thai comfort meal. Not spicy.
+- Thai Omelette with Rice (Khao Kai Jeow): LKR 1,900. Fluffy Thai omelette on steamed rice, with cucumber and chilli sauce. Not spicy.
 - Khao Pad Gai: LKR 2,650. Khao Pad Gai: Thai chicken fried rice with egg, served with cucumber and lime. An everyday Thai favourite. [Halal]
 - Khao Pad Talay: LKR 2,800. Khao Pad Talay: Thai fried rice with prawns, squid and egg, served with cucumber and lime. [Halal]
 - Khao Pad Sapparod Gai: LKR 2,700. Khao Pad Sapparod Gai: pineapple fried rice with chicken, cashew nuts and raisins. Sweet and salty. [Halal]
 - Khao Pad Sapparod Talay: LKR 2,900. Khao Pad Sapparod Talay: pineapple fried rice with prawns, squid, cashew nuts and raisins. Sweet and salty. [Halal]
 - Khao Pad Pla Krapong: LKR 2,700. Khao Pad Pla Krapong: Thai fried rice with mackerel and egg, served with cucumber and lime. [Halal]
-- Gai Palo: LKR 2,500. Gai Palo: chicken slow-cooked in a sweet soy sauce gravy with cinnamon, served with rice. Mild and comforting. [Halal]
-- Kai Palo: LKR 2,300. Kai Palo: boiled eggs slow-cooked in a sweet soy sauce gravy with cinnamon, served with rice. Mild and comforting.
+- Chicken in Sweet Soy Gravy with Rice (Gai Palo): LKR 2,500. Chicken cooked slowly in a sweet soy sauce gravy with cinnamon. Served with rice. [Halal]
+- Eggs in Sweet Soy Gravy with Rice (Kai Palo): LKR 2,300. Boiled eggs cooked in a sweet soy sauce gravy with cinnamon. Served with rice.
 - Tom Yum Fried Rice Gai: LKR 2,650. Tom Yum Fried Rice Gai: fried rice with chicken, Tom Yum paste, lemongrass and lime leaves. Hot, sour and fragrant. [Halal]
 - Green Curry Fried Rice Gai: LKR 2,650. Green Curry Fried Rice Gai: fried rice with chicken, green curry paste, Thai basil and eggplant. Spicy and aromatic. [Halal]
 
 ### Curries (Thai dishes)
 
-- Red Curry Gai: LKR 2,700. Red Curry Gai: chicken in a spicy red coconut curry with Thai eggplant and basil. Served with steamed white rice. [Halal]
-- Yellow Curry Gai: LKR 2,700. Yellow Curry Gai: chicken in a mild yellow coconut curry with potato and carrot. Good if you are new to Thai food. Served with steamed white rice. [Halal]
-- Green Curry Gai: LKR 2,700. Green Curry Gai: chicken in a spicy green coconut curry with vegetables and basil. Served with steamed white rice. [Halal]
-- Masaman Curry Gai: LKR 2,700. Masaman Curry Gai: chicken in a mild, slightly sweet curry with potato, onion and peanuts. Not spicy. Served with steamed white rice. [Halal]
-- Red Curry Talay: LKR 3,250. Red Curry Talay: prawns and squid in a spicy red coconut curry with vegetables and basil. Served with steamed white rice. [Halal]
-- Yellow Curry Talay: LKR 3,100. Yellow Curry Talay: prawns and squid in a mild yellow coconut curry with potato and carrot. Served with steamed white rice. [Halal]
-- Green Curry Talay: LKR 3,250. Green Curry Talay: prawns and squid in a spicy green coconut curry with vegetables and basil. Served with steamed white rice. [Halal]
-- Masaman Curry Talay: LKR 3,000. Masaman Curry Talay: prawns and squid in a mild, slightly sweet curry with potato and peanuts. Not spicy. Served with steamed white rice. [Halal]
-- Red Curry Paneer: LKR 2,900. Red Curry Paneer: paneer (soft cheese) in a spicy red coconut curry with eggplant and vegetables. Served with steamed white rice.
-- Green Curry Paneer: LKR 2,900. Green Curry Paneer: paneer (soft cheese) in a spicy green coconut curry with vegetables and basil. Served with steamed white rice.
+- Red Curry with Chicken (Red Curry Gai): LKR 2,700. Chicken in a spicy red coconut curry with Thai eggplant and basil. For a milder plate, choose the Massaman curry. Served with steamed white rice. [Halal]
+- Mild Yellow Curry with Chicken: LKR 2,700. Chicken in a mild yellow coconut curry with potato and carrot. Good if you are new to Thai food. Served with steamed white rice. [Halal]
+- Green Curry with Chicken (Green Curry Gai): LKR 2,700. Chicken in a spicy green coconut curry with vegetables and basil. Creamy and fragrant. Served with steamed white rice. [Halal]
+- Mild Massaman Curry with Chicken: LKR 2,700. Chicken in a mild, slightly sweet coconut curry with potato, onion and peanuts. Not spicy. Served with steamed white rice. [Halal]
+- Red Curry with Seafood: LKR 3,250. Prawns and squid in a spicy red coconut curry with vegetables and basil. Served with steamed white rice. [Halal]
+- Mild Yellow Curry with Seafood: LKR 3,100. Prawns and squid in a mild yellow coconut curry with potato and carrot. Served with steamed white rice. [Halal]
+- Green Curry with Seafood: LKR 3,250. Prawns and squid in a spicy green coconut curry with vegetables and basil. Served with steamed white rice. [Halal]
+- Mild Massaman Curry with Seafood: LKR 3,000. Prawns and squid in a mild, slightly sweet curry with potato and peanuts. Served with steamed white rice. [Halal]
+- Red Curry with Paneer: LKR 2,900. Paneer (soft cheese) in a spicy red coconut curry with eggplant and vegetables. Served with steamed white rice.
+- Green Curry with Paneer: LKR 2,900. Paneer (soft cheese) in a spicy green coconut curry with vegetables and basil. Served with steamed white rice.
 
 ### Noodles (Thai dishes)
 
@@ -294,11 +294,11 @@ Prices are in Sri Lankan rupees (LKR) for the restaurant, takeaway and WhatsApp 
 
 ### Water & Soft Drinks (Drinks)
 
-- Aquafina Water: LKR 100. Aquafina bottled drinking water, served chilled.
+- Aquafina Bottled Water: LKR 100. Aquafina bottled drinking water, served chilled.
 - Pepsi: LKR 200. Chilled Pepsi, small bottle.
 - 7Up: LKR 200. Chilled 7Up, small bottle.
 - Mirinda: LKR 200. Chilled Mirinda, small bottle.
-- Thai Fruity Fizzy Drink: LKR 500. Fruit flavoured sparkling drink from Thailand, served chilled.
+- Thai Fruit Soda: LKR 500. Fruit flavoured sparkling drink from Thailand, served chilled.
 
 ### Chilled Beverages (Drinks)
 
@@ -310,13 +310,13 @@ Prices are in Sri Lankan rupees (LKR) for the restaurant, takeaway and WhatsApp 
 
 ### Thai Drinks (Drinks)
 
-- Cha-Ron: LKR 1,100. Hot Thai milk tea. Sweet and creamy.
-- Cafe Dum: LKR 1,100. Hot Thai black coffee.
-- Hot Milo: LKR 1,100. Hot Milo made with fresh milk. Rich, chocolatey and comforting.
+- Hot Thai Milk Tea (Cha-Ron): LKR 1,100. Hot Thai milk tea. Sweet and creamy.
+- Hot Thai Black Coffee (Cafe Dum): LKR 1,100. Hot Thai black coffee.
+- Hot Milo with Fresh Milk: LKR 1,100. Hot Milo made with fresh milk. Rich, chocolatey and comforting.
 - Hot Cappuccino: LKR 1,100. Espresso with steamed milk and a thick milk foam.
-- Cafe Yen: LKR 1,100. Cold Thai milk coffee with ice.
-- O-liang: LKR 1,100. Cold Thai black coffee with ice.
-- Cha Yen: LKR 1,100. Cold Thai milk tea with ice. Sweet and creamy.
-- Nom Yen: LKR 1,100. Cold pink milk with ice. Sweet and creamy. Kids love it.
-- Cha Manao: LKR 1,100. Cold Thai lemon tea with ice. Sweet, sour and refreshing.
-- Cold Milo: LKR 1,100. Iced Milo with fresh milk, topped with crunchy Milo powder.
+- Thai Iced Coffee with Milk (Cafe Yen): LKR 1,100. Cold Thai milk coffee with ice.
+- Thai Iced Black Coffee (O-liang): LKR 1,100. Cold Thai black coffee with ice.
+- Thai Iced Milk Tea (Cha Yen): LKR 1,100. Cold Thai milk tea with ice. Sweet and creamy.
+- Thai Iced Pink Milk (Nom Yen): LKR 1,100. Cold pink milk with ice. Sweet and creamy. Kids love it.
+- Thai Iced Lemon Tea (Cha Manao): LKR 1,100. Cold Thai lemon tea with ice. Sweet, sour and refreshing.
+- Iced Milo with Fresh Milk: LKR 1,100. Iced Milo with fresh milk, topped with crunchy Milo powder.

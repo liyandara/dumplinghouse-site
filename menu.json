@@ -666,8 +666,8 @@
     },
     {
      "id": "chicken-thai-pad-krapow",
-     "name": "Chicken Thai Pad Krapow",
-     "description": "Thai Pad Krapow: minced chicken stir-fried with holy basil, garlic and chilli, served with rice and a crispy fried egg. A spicy Thai street-food classic.",
+     "name": "Thai Basil Chicken with Rice (Pad Krapow Gai)",
+     "description": "Minced chicken fried with basil, garlic and chilli. Served with rice and a fried egg.",
      "prices": [
       {
        "size": "One size",
@@ -682,8 +682,8 @@
     },
     {
      "id": "seafood-thai-pad-krapow",
-     "name": "Seafood Thai Pad Krapow",
-     "description": "Thai Pad Krapow: prawns and squid stir-fried with holy basil, garlic and chilli, served with rice and a crispy fried egg. A spicy Thai street-food classic.",
+     "name": "Thai Basil Seafood with Rice (Pad Krapow Talay)",
+     "description": "Prawns and squid fried with basil, garlic and chilli. Served with rice and a fried egg.",
      "prices": [
       {
        "size": "One size",
@@ -1131,8 +1131,8 @@
    "dishes": [
     {
      "id": "yum-kai-dao",
-     "name": "Yum Kai Dao",
-     "description": "Yum Kai Dao: Thai fried egg salad. Crispy fried egg tossed with tomato, onion, chilli and lime juice. Sour, spicy and fresh.",
+     "name": "Thai Fried Egg Salad (Yum Kai Dao)",
+     "description": "Fried egg salad. Crispy fried egg mixed with tomato, onion, chilli and lime juice.",
      "prices": [
       {
        "size": "One size",
@@ -1145,8 +1145,8 @@
     },
     {
      "id": "som-tam",
-     "name": "Som Tam",
-     "description": "Som Tam: green papaya salad. Shredded raw papaya with tomato, long beans, peanuts, lime and chilli. Bright, sour and spicy.",
+     "name": "Green Papaya Salad (Som Tam)",
+     "description": "Green papaya salad. Thin strips of raw papaya with tomato, beans, peanuts, lime and chilli.",
      "prices": [
       {
        "size": "One size",
@@ -1159,8 +1159,8 @@
     },
     {
      "id": "larb-gai",
-     "name": "Larb Gai",
-     "description": "Larb Gai: minced chicken salad with lime juice, chilli and fresh mint, served with crisp cabbage. A zesty Thai classic.",
+     "name": "Thai Minced Chicken Salad (Larb Gai)",
+     "description": "Minced chicken salad with lime juice, chilli and mint. Served with fresh cabbage.",
      "prices": [
       {
        "size": "One size",
@@ -1175,8 +1175,8 @@
     },
     {
      "id": "yum-tuna",
-     "name": "Yum Tuna",
-     "description": "Yum Tuna: tuna salad with lemongrass, onion, chilli and lime juice, served on lettuce. Light, sour and spicy.",
+     "name": "Spicy Thai Tuna Salad (Yum Tuna)",
+     "description": "Tuna salad with lemongrass, onion, chilli and lime juice. Served with lettuce.",
      "prices": [
       {
        "size": "One size",
@@ -1191,8 +1191,8 @@
     },
     {
      "id": "yum-woon-sen-gai",
-     "name": "Yum Woon Sen Gai",
-     "description": "Yum Woon Sen Gai: noodle salad with minced chicken, tomato, onion, chilli and lime juice. Light, sour and spicy.",
+     "name": "Thai Noodle Salad with Chicken (Yum Woon Sen)",
+     "description": "Glass noodle salad with minced chicken, tomato, onion, chilli and lime juice.",
      "prices": [
       {
        "size": "One size",
@@ -1207,8 +1207,8 @@
     },
     {
      "id": "yum-woon-sen-talay",
-     "name": "Yum Woon Sen Talay",
-     "description": "Yum Woon Sen Talay: noodle salad with prawns, squid, tomato, onion, chilli and lime juice. Light, sour and spicy.",
+     "name": "Thai Noodle Salad with Seafood (Yum Woon Sen)",
+     "description": "Glass noodle salad with prawns, squid, tomato, onion, chilli and lime juice.",
      "prices": [
       {
        "size": "One size",
@@ -1230,8 +1230,8 @@
    "dishes": [
     {
      "id": "tom-yum-gai",
-     "name": "Tom Yum Gai",
-     "description": "Tom Yum Gai: Thailand's famous hot and sour soup with chicken, mushrooms, tomato, lemongrass and lime. Spicy, sour and fragrant.",
+     "name": "Tom Yum Soup with Chicken (Tom Yum Gai)",
+     "description": "Hot and sour Thai soup with chicken, mushrooms, tomato, lemongrass and lime. Spicy and fragrant.",
      "prices": [
       {
        "size": "One size",
@@ -1246,8 +1246,8 @@
     },
     {
      "id": "tom-yum-talay",
-     "name": "Tom Yum Talay",
-     "description": "Tom Yum Talay: hot and sour Thai soup with prawns, squid, mushrooms, lemongrass and lime. Spicy, sour and fragrant.",
+     "name": "Tom Yum Soup with Seafood (Tom Yum Talay)",
+     "description": "Hot and sour Thai soup with prawns and squid.",
      "prices": [
       {
        "size": "One size",
@@ -1262,8 +1262,8 @@
     },
     {
      "id": "tom-kha-gai",
-     "name": "Tom Kha Gai",
-     "description": "Tom Kha Gai: creamy coconut milk soup with chicken and mushrooms. Rich, gentle and a little sour.",
+     "name": "Coconut Soup with Chicken (Tom Kha Gai)",
+     "description": "Creamy coconut milk soup with chicken and mushrooms. Rich, gentle and a little sour.",
      "prices": [
       {
        "size": "One size",
@@ -1278,8 +1278,8 @@
     },
     {
      "id": "tom-kha-talay",
-     "name": "Tom Kha Talay",
-     "description": "Tom Kha Talay: creamy coconut milk soup with prawns and squid. Rich, gentle and a little sour.",
+     "name": "Coconut Soup with Seafood (Tom Kha Talay)",
+     "description": "Coconut milk soup with prawns and squid. Creamy and a little sour.",
      "prices": [
       {
        "size": "One size",
@@ -1294,8 +1294,8 @@
     },
     {
      "id": "kaeng-chued-gai",
-     "name": "Kaeng Chued Gai",
-     "description": "Kaeng Chued Gai: mild clear Thai soup with chicken, soft tofu, cabbage and carrot. Light and comforting. Not spicy.",
+     "name": "Clear Thai Soup with Chicken and Tofu (Kaeng Chued)",
+     "description": "Mild clear soup with chicken, soft tofu, cabbage and carrot. Not spicy.",
      "prices": [
       {
        "size": "One size",
@@ -1310,8 +1310,8 @@
     },
     {
      "id": "kaeng-chued-talay",
-     "name": "Kaeng Chued Talay",
-     "description": "Kaeng Chued Talay: mild clear Thai soup with prawns, squid, soft tofu and vegetables. Light and comforting. Not spicy.",
+     "name": "Clear Thai Soup with Seafood and Tofu (Kaeng Chued)",
+     "description": "Mild clear soup with prawns, squid, soft tofu and vegetables. Not spicy.",
      "prices": [
       {
        "size": "One size",
@@ -1333,8 +1333,8 @@
    "dishes": [
     {
      "id": "ho-mok-talay",
-     "name": "Ho Mok Talay",
-     "description": "Ho Mok Talay: prawns and squid in a soft steamed coconut curry, served on rice. A home-style Thai favourite.",
+     "name": "Steamed Seafood Curry with Rice (Ho Mok)",
+     "description": "Prawns and squid in a soft steamed curry made with coconut milk. Served on rice.",
      "prices": [
       {
        "size": "One size",
@@ -1349,8 +1349,8 @@
     },
     {
      "id": "ho-mok-gai",
-     "name": "Ho Mok Gai",
-     "description": "Ho Mok Gai: chicken in a soft steamed coconut curry, served on rice. A home-style Thai favourite.",
+     "name": "Steamed Chicken Curry with Rice (Ho Mok)",
+     "description": "Chicken in a soft steamed curry made with coconut milk. Served on rice.",
      "prices": [
       {
        "size": "One size",
@@ -1365,8 +1365,8 @@
     },
     {
      "id": "pad-woon-sen-gai",
-     "name": "Pad Woon Sen Gai",
-     "description": "Pad Woon Sen Gai: noodles stir-fried with chicken, egg and vegetables. Light, savoury Thai comfort food.",
+     "name": "Stir-fried Noodles with Chicken and Egg (Pad Woon Sen)",
+     "description": "Glass noodles (thin clear noodles) fried with chicken, egg and vegetables.",
      "prices": [
       {
        "size": "One size",
@@ -1381,8 +1381,8 @@
     },
     {
      "id": "pad-woon-sen-talay",
-     "name": "Pad Woon Sen Talay",
-     "description": "Pad Woon Sen Talay: noodles stir-fried with prawns, squid, egg and vegetables. Light, savoury Thai comfort food.",
+     "name": "Stir-fried Noodles with Seafood and Egg (Pad Woon Sen)",
+     "description": "Glass noodles fried with prawns, squid, egg and vegetables.",
      "prices": [
       {
        "size": "One size",
@@ -1397,8 +1397,8 @@
     },
     {
      "id": "pad-dok-hom-talay",
-     "name": "Pad Dok Hom Talay",
-     "description": "Pad Dok Hom Talay: prawns stir-fried with garlic and crunchy green onion stems, served with rice. Simple and savoury.",
+     "name": "Garlic Prawns with Rice (Pad Dok Hom)",
+     "description": "Prawns fried with garlic and crunchy green onion stems. Served with rice.",
      "prices": [
       {
        "size": "One size",
@@ -1413,8 +1413,8 @@
     },
     {
      "id": "pad-dok-hom-gai",
-     "name": "Pad Dok Hom Gai",
-     "description": "Pad Dok Hom Gai: chicken stir-fried with garlic and crunchy green onion stems, served with rice. Simple and savoury.",
+     "name": "Garlic Chicken with Rice (Pad Dok Hom)",
+     "description": "Chicken fried with garlic and crunchy green onion stems. Served with rice.",
      "prices": [
       {
        "size": "One size",
@@ -1436,8 +1436,8 @@
    "dishes": [
     {
      "id": "khao-kai-jeow",
-     "name": "Khao Kai Jeow",
-     "description": "Khao Kai Jeow: fluffy Thai omelette on steamed rice with cucumber and chilli sauce. A simple Thai comfort meal. Not spicy.",
+     "name": "Thai Omelette with Rice (Khao Kai Jeow)",
+     "description": "Fluffy Thai omelette on steamed rice, with cucumber and chilli sauce. Not spicy.",
      "prices": [
       {
        "size": "One size",
@@ -1530,8 +1530,8 @@
     },
     {
      "id": "gai-palo",
-     "name": "Gai Palo",
-     "description": "Gai Palo: chicken slow-cooked in a sweet soy sauce gravy with cinnamon, served with rice. Mild and comforting.",
+     "name": "Chicken in Sweet Soy Gravy with Rice (Gai Palo)",
+     "description": "Chicken cooked slowly in a sweet soy sauce gravy with cinnamon. Served with rice.",
      "prices": [
       {
        "size": "One size",
@@ -1546,8 +1546,8 @@
     },
     {
      "id": "kai-palo",
-     "name": "Kai Palo",
-     "description": "Kai Palo: boiled eggs slow-cooked in a sweet soy sauce gravy with cinnamon, served with rice. Mild and comforting.",
+     "name": "Eggs in Sweet Soy Gravy with Rice (Kai Palo)",
+     "description": "Boiled eggs cooked in a sweet soy sauce gravy with cinnamon. Served with rice.",
      "prices": [
       {
        "size": "One size",
@@ -1599,8 +1599,8 @@
    "dishes": [
     {
      "id": "red-curry-gai",
-     "name": "Red Curry Gai",
-     "description": "Red Curry Gai: chicken in a spicy red coconut curry with Thai eggplant and basil. Served with steamed white rice.",
+     "name": "Red Curry with Chicken (Red Curry Gai)",
+     "description": "Chicken in a spicy red coconut curry with Thai eggplant and basil. For a milder plate, choose the Massaman curry. Served with steamed white rice.",
      "prices": [
       {
        "size": "One size",
@@ -1615,8 +1615,8 @@
     },
     {
      "id": "yellow-curry-gai",
-     "name": "Yellow Curry Gai",
-     "description": "Yellow Curry Gai: chicken in a mild yellow coconut curry with potato and carrot. Good if you are new to Thai food. Served with steamed white rice.",
+     "name": "Mild Yellow Curry with Chicken",
+     "description": "Chicken in a mild yellow coconut curry with potato and carrot. Good if you are new to Thai food. Served with steamed white rice.",
      "prices": [
       {
        "size": "One size",
@@ -1631,8 +1631,8 @@
     },
     {
      "id": "green-curry-gai",
-     "name": "Green Curry Gai",
-     "description": "Green Curry Gai: chicken in a spicy green coconut curry with vegetables and basil. Served with steamed white rice.",
+     "name": "Green Curry with Chicken (Green Curry Gai)",
+     "description": "Chicken in a spicy green coconut curry with vegetables and basil. Creamy and fragrant. Served with steamed white rice.",
      "prices": [
       {
        "size": "One size",
@@ -1647,8 +1647,8 @@
     },
     {
      "id": "masaman-curry-gai",
-     "name": "Masaman Curry Gai",
-     "description": "Masaman Curry Gai: chicken in a mild, slightly sweet curry with potato, onion and peanuts. Not spicy. Served with steamed white rice.",
+     "name": "Mild Massaman Curry with Chicken",
+     "description": "Chicken in a mild, slightly sweet coconut curry with potato, onion and peanuts. Not spicy. Served with steamed white rice.",
      "prices": [
       {
        "size": "One size",
@@ -1663,8 +1663,8 @@
     },
     {
      "id": "red-curry-talay",
-     "name": "Red Curry Talay",
-     "description": "Red Curry Talay: prawns and squid in a spicy red coconut curry with vegetables and basil. Served with steamed white rice.",
+     "name": "Red Curry with Seafood",
+     "description": "Prawns and squid in a spicy red coconut curry with vegetables and basil. Served with steamed white rice.",
      "prices": [
       {
        "size": "One size",
@@ -1679,8 +1679,8 @@
     },
     {
      "id": "yellow-curry-talay",
-     "name": "Yellow Curry Talay",
-     "description": "Yellow Curry Talay: prawns and squid in a mild yellow coconut curry with potato and carrot. Served with steamed white rice.",
+     "name": "Mild Yellow Curry with Seafood",
+     "description": "Prawns and squid in a mild yellow coconut curry with potato and carrot. Served with steamed white rice.",
      "prices": [
       {
        "size": "One size",
@@ -1695,8 +1695,8 @@
     },
     {
      "id": "green-curry-talay",
-     "name": "Green Curry Talay",
-     "description": "Green Curry Talay: prawns and squid in a spicy green coconut curry with vegetables and basil. Served with steamed white rice.",
+     "name": "Green Curry with Seafood",
+     "description": "Prawns and squid in a spicy green coconut curry with vegetables and basil. Served with steamed white rice.",
      "prices": [
       {
        "size": "One size",
@@ -1711,8 +1711,8 @@
     },
     {
      "id": "masaman-curry-talay",
-     "name": "Masaman Curry Talay",
-     "description": "Masaman Curry Talay: prawns and squid in a mild, slightly sweet curry with potato and peanuts. Not spicy. Served with steamed white rice.",
+     "name": "Mild Massaman Curry with Seafood",
+     "description": "Prawns and squid in a mild, slightly sweet curry with potato and peanuts. Served with steamed white rice.",
      "prices": [
       {
        "size": "One size",
@@ -1727,8 +1727,8 @@
     },
     {
      "id": "red-curry-paneer",
-     "name": "Red Curry Paneer",
-     "description": "Red Curry Paneer: paneer (soft cheese) in a spicy red coconut curry with eggplant and vegetables. Served with steamed white rice.",
+     "name": "Red Curry with Paneer",
+     "description": "Paneer (soft cheese) in a spicy red coconut curry with eggplant and vegetables. Served with steamed white rice.",
      "prices": [
       {
        "size": "One size",
@@ -1741,8 +1741,8 @@
     },
     {
      "id": "green-curry-paneer",
-     "name": "Green Curry Paneer",
-     "description": "Green Curry Paneer: paneer (soft cheese) in a spicy green coconut curry with vegetables and basil. Served with steamed white rice.",
+     "name": "Green Curry with Paneer",
+     "description": "Paneer (soft cheese) in a spicy green coconut curry with vegetables and basil. Served with steamed white rice.",
      "prices": [
       {
        "size": "One size",
@@ -2099,7 +2099,7 @@
    "dishes": [
     {
      "id": "aquafina-water",
-     "name": "Aquafina Water",
+     "name": "Aquafina Bottled Water",
      "description": "Aquafina bottled drinking water, served chilled.",
      "prices": [
       {
@@ -2155,7 +2155,7 @@
     },
     {
      "id": "thai-fruity-fizzy-drink",
-     "name": "Thai Fruity Fizzy Drink",
+     "name": "Thai Fruit Soda",
      "description": "Fruit flavoured sparkling drink from Thailand, served chilled.",
      "prices": [
       {
@@ -2253,7 +2253,7 @@
    "dishes": [
     {
      "id": "cha-ron",
-     "name": "Cha-Ron",
+     "name": "Hot Thai Milk Tea (Cha-Ron)",
      "description": "Hot Thai milk tea. Sweet and creamy.",
      "prices": [
       {
@@ -2267,7 +2267,7 @@
     },
     {
      "id": "cafe-dum",
-     "name": "Cafe Dum",
+     "name": "Hot Thai Black Coffee (Cafe Dum)",
      "description": "Hot Thai black coffee.",
      "prices": [
       {
@@ -2281,7 +2281,7 @@
     },
     {
      "id": "hot-milo",
-     "name": "Hot Milo",
+     "name": "Hot Milo with Fresh Milk",
      "description": "Hot Milo made with fresh milk. Rich, chocolatey and comforting.",
      "prices": [
       {
@@ -2309,7 +2309,7 @@
     },
     {
      "id": "cafe-yen",
-     "name": "Cafe Yen",
+     "name": "Thai Iced Coffee with Milk (Cafe Yen)",
      "description": "Cold Thai milk coffee with ice.",
      "prices": [
       {
@@ -2323,7 +2323,7 @@
     },
     {
      "id": "o-liang",
-     "name": "O-liang",
+     "name": "Thai Iced Black Coffee (O-liang)",
      "description": "Cold Thai black coffee with ice.",
      "prices": [
       {
@@ -2337,7 +2337,7 @@
     },
     {
      "id": "cha-yen",
-     "name": "Cha Yen",
+     "name": "Thai Iced Milk Tea (Cha Yen)",
      "description": "Cold Thai milk tea with ice. Sweet and creamy.",
      "prices": [
       {
@@ -2351,7 +2351,7 @@
     },
     {
      "id": "nom-yen",
-     "name": "Nom Yen",
+     "name": "Thai Iced Pink Milk (Nom Yen)",
      "description": "Cold pink milk with ice. Sweet and creamy. Kids love it.",
      "prices": [
       {
@@ -2365,7 +2365,7 @@
     },
     {
      "id": "cha-manao",
-     "name": "Cha Manao",
+     "name": "Thai Iced Lemon Tea (Cha Manao)",
      "description": "Cold Thai lemon tea with ice. Sweet, sour and refreshing.",
      "prices": [
       {
@@ -2379,7 +2379,7 @@
     },
     {
      "id": "cold-milo",
-     "name": "Cold Milo",
+     "name": "Iced Milo with Fresh Milk",
      "description": "Iced Milo with fresh milk, topped with crunchy Milo powder.",
      "prices": [
       {
