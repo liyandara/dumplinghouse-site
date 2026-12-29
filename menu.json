@@ -71,7 +71,7 @@
   },
   {
    "question": "Do you have vegan food?",
-   "answer": "Yes, 12 vegan dishes: Veggie Dumplings, Veggie Dumpling Rice Bowl, Veggie Dumpling Kottu, Veggie Dumpling Noodle Bowl, Veggie Dumpling Soup, Veggie Thai Pad Krapow, Veggie Curry Noodles, Veggie Fried Noodles, Veggie Soup Noodles, Veggie Wet Fried Rice, Veggie Clear Soup, Veggie DIY Dumplings. Sauces and curry pastes in other dishes can contain fish or shrimp, so ask us about any dish without the vegan mark."
+   "answer": "Yes, 12 vegan dishes: Veggie Dumplings, Veggie Dumpling Rice Bowl, Kottu with Vegetable Dumplings, Veggie Dumpling Noodle Bowl, Veggie Dumpling Soup, Veggie Thai Pad Krapow, Veggie Curry Noodles, Vegetable Fried Noodles, Thai style, Veggie Soup Noodles, Saucy Fried Rice with Vegetables and Tofu, Clear Vegetable Soup with Tofu, Veggie DIY Dumplings. Sauces and curry pastes in other dishes can contain fish or shrimp, so ask us about any dish without the vegan mark."
   }
  ],
  "links": {
@@ -124,7 +124,7 @@
     {
      "id": "veggie-dumplings",
      "name": "Veggie Dumplings",
-     "description": "Pan-fried vegan gyoza, filled with vegetables and topped with crispy garlic and spring onion, with our signature Thai house sauce. Solo 5 pcs, Duo 10 pcs, Platter 16 pcs.",
+     "description": "Pan-fried vegetable gyoza, topped with crispy garlic and spring onion, with our signature Thai house sauce. Solo 5 pcs, Duo 10 pcs, Platter 16 pcs.",
      "prices": [
       {
        "size": "Solo",
@@ -149,8 +149,8 @@
     },
     {
      "id": "chicken-dumplings",
-     "name": "Chicken Dumplings",
-     "description": "Juicy pan-fried chicken gyoza, topped with crispy garlic and spring onion, with our signature Thai house sauce. Solo 5 pcs, Duo 10 pcs, Platter 16 pcs.",
+     "name": "Chicken Dumplings (Gyoza)",
+     "description": "Juicy chicken gyoza, pan-fried when you order. Topped with crispy garlic and spring onion, with our Thai house sauce on the side. Choose 5, 10 or 16 dumplings.",
      "prices": [
       {
        "size": "Solo",
@@ -175,8 +175,8 @@
     },
     {
      "id": "spicy-chicken-dumplings",
-     "name": "Spicy Chicken Dumplings",
-     "description": "Pan-fried spicy chicken dumplings with a chilli kick and our signature Thai house sauce. Solo 5, Duo 10 or Platter 16 pcs.",
+     "name": "Spicy Chicken Dumplings (Gyoza)",
+     "description": "Chicken gyoza with a chilli kick, in red wrappers. Pan-fried when you order, with crispy garlic, spring onion and our Thai house sauce. Choose 5, 10 or 16 dumplings.",
      "prices": [
       {
        "size": "Solo",
@@ -201,8 +201,8 @@
     },
     {
      "id": "crispy-chicken-dumplings",
-     "name": "Crispy Chicken Dumplings",
-     "description": "Golden fried chicken dumplings, crunchy outside and juicy inside, with dipping sauce. Solo 5, Duo 10 or Platter 16 pcs.",
+     "name": "Crispy Fried Chicken Dumplings",
+     "description": "Chicken dumplings, golden fried. Crunchy outside and juicy inside, with dipping sauce. Easy to share. Choose 5, 10 or 16 dumplings.",
      "prices": [
       {
        "size": "Solo",
@@ -227,8 +227,8 @@
     },
     {
      "id": "prawn-dumplings",
-     "name": "Prawn Dumplings",
-     "description": "Pan-fried prawn dumplings packed with prawn, topped with crispy garlic and spring onion, with our signature Thai house sauce. Solo 5 pcs, Duo 10 pcs, Platter 16 pcs.",
+     "name": "Prawn Dumplings (Gyoza)",
+     "description": "Gyoza packed with prawn, in yellow wrappers. Pan-fried when you order, with crispy garlic, spring onion and our Thai house sauce. Choose 5, 10 or 16 dumplings.",
      "prices": [
       {
        "size": "Solo",
@@ -253,8 +253,8 @@
     },
     {
      "id": "mixed-dumpling-platter",
-     "name": "Mixed Dumpling Platter",
-     "description": "Can't decide? Veggie, chicken, spicy chicken and prawn pan-fried dumplings to share. Solo 5, Duo 10 or Platter 16 pcs.",
+     "name": "Mixed Dumplings: vegetable, chicken, spicy chicken, prawn",
+     "description": "Try four fillings on one plate: vegetable, chicken, spicy chicken and prawn. Pan-fried gyoza with crispy garlic, spring onion and our Thai house sauce. Choose 5, 10 or 16 dumplings.",
      "prices": [
       {
        "size": "Solo",
@@ -287,7 +287,7 @@
     {
      "id": "veggie-dumpling-rice-bowl",
      "name": "Veggie Dumpling Rice Bowl",
-     "description": "Three steamed vegan dumplings on white rice, with your choice of curry: Thai curry (slightly spicy) or Japanese curry (not spicy). A filling dumpling rice bowl.",
+     "description": "Three steamed vegetable dumplings on white rice, with your choice of curry: Thai curry (slightly spicy) or Japanese curry (not spicy). A filling dumpling rice bowl.",
      "prices": [
       {
        "size": "One size",
@@ -350,8 +350,8 @@
     },
     {
      "id": "teriyaki-dumpling-rice-bowl",
-     "name": "Teriyaki Dumpling Rice Bowl",
-     "description": "Three chicken dumplings glazed in sweet teriyaki sauce on white rice with sesame and vegetables. A Japanese-style dumpling rice bowl.",
+     "name": "Teriyaki Chicken Dumpling Rice Bowl",
+     "description": "Three chicken dumplings in sweet teriyaki sauce on white rice, with vegetables and sesame.",
      "prices": [
       {
        "size": "One size",
@@ -389,8 +389,8 @@
    "dishes": [
     {
      "id": "veggie-dumpling-kottu",
-     "name": "Veggie Dumpling Kottu",
-     "description": "Dumpling kottu: chopped roti stir-fried with vegetables and three vegetable dumplings. A Sri Lankan street-food favourite with a dumpling twist. Vegan.",
+     "name": "Kottu with Vegetable Dumplings",
+     "description": "Dumpling kottu: chopped roti stir-fried with vegetables and three vegetable dumplings. A Sri Lankan street-food favourite with a dumpling twist.",
      "prices": [
       {
        "size": "One size",
@@ -405,8 +405,8 @@
     },
     {
      "id": "chicken-dumpling-kottu",
-     "name": "Chicken Dumpling Kottu",
-     "description": "Dumpling kottu: chopped roti stir-fried with egg, vegetables and three chicken dumplings. A Sri Lankan street-food favourite with a dumpling twist.",
+     "name": "Kottu with Chicken Dumplings",
+     "description": "Kottu with a twist. Chopped roti stir-fried with egg and vegetables, topped with three chicken dumplings. A Sri Lankan street favourite, cooked in our wok when you order.",
      "prices": [
       {
        "size": "One size",
@@ -421,7 +421,7 @@
     },
     {
      "id": "spicy-chicken-dumpling-kottu",
-     "name": "Spicy Chicken Dumpling Kottu",
+     "name": "Kottu with Spicy Chicken Dumplings",
      "description": "Dumpling kottu: chopped roti stir-fried with egg, vegetables and three spicy chicken dumplings. A Sri Lankan street-food favourite with a dumpling twist.",
      "prices": [
       {
@@ -437,7 +437,7 @@
     },
     {
      "id": "prawn-dumpling-kottu",
-     "name": "Prawn Dumpling Kottu",
+     "name": "Kottu with Prawn Dumplings",
      "description": "Dumpling kottu: chopped roti stir-fried with egg, vegetables and three prawn dumplings. A Sri Lankan street-food favourite with a dumpling twist.",
      "prices": [
       {
@@ -461,7 +461,7 @@
     {
      "id": "veggie-dumpling-noodle-bowl",
      "name": "Veggie Dumpling Noodle Bowl",
-     "description": "Three steamed vegan dumplings on noodles, with your choice of curry: Thai curry (slightly spicy) or Japanese curry (not spicy). A hearty dumpling noodle bowl.",
+     "description": "Three steamed vegetable dumplings on noodles, with your choice of curry: Thai curry (slightly spicy) or Japanese curry (not spicy). A hearty dumpling noodle bowl.",
      "prices": [
       {
        "size": "One size",
@@ -564,7 +564,7 @@
     {
      "id": "veggie-dumpling-soup",
      "name": "Veggie Dumpling Soup",
-     "description": "Three steamed vegan dumplings with noodles in a rich, hot curry soup with vegetables. Choose Thai curry (slightly spicy) or Japanese curry (not spicy). A comforting dumpling noodle soup.",
+     "description": "Three steamed vegetable dumplings with noodles in a rich, hot curry soup with vegetables. Choose Thai curry (slightly spicy) or Japanese curry (not spicy). A comforting dumpling noodle soup.",
      "prices": [
       {
        "size": "One size",
@@ -777,7 +777,7 @@
     {
      "id": "veggie-curry-noodles",
      "name": "Veggie Curry Noodles",
-     "description": "Thai curry noodles in a creamy coconut curry with tofu and vegetables. Choose Thai curry (slightly spicy) or Japanese curry (not spicy). Vegan.",
+     "description": "Thai curry noodles in a creamy coconut curry with tofu and vegetables. Choose Thai curry (slightly spicy) or Japanese curry (not spicy).",
      "prices": [
       {
        "size": "One size",
@@ -847,8 +847,8 @@
    "dishes": [
     {
      "id": "veggie-fried-noodles",
-     "name": "Veggie Fried Noodles",
-     "description": "Thai fried noodles, wok-fried in savoury soy sauce with tofu and vegetables. Vegan.",
+     "name": "Vegetable Fried Noodles, Thai style",
+     "description": "Thai fried noodles, wok-fried in savoury soy sauce with tofu and vegetables. Dry noodles from the wok. No soup, no curry.",
      "prices": [
       {
        "size": "One size",
@@ -863,8 +863,8 @@
     },
     {
      "id": "egg-fried-noodles",
-     "name": "Egg Fried Noodles",
-     "description": "Thai fried noodles, wok-fried in savoury soy sauce with egg and vegetables.",
+     "name": "Egg Fried Noodles, Thai style",
+     "description": "Thai fried noodles, wok-fried in savoury soy sauce with egg and vegetables. Dry noodles from the wok. No soup, no curry.",
      "prices": [
       {
        "size": "One size",
@@ -879,8 +879,8 @@
     },
     {
      "id": "chicken-fried-noodles",
-     "name": "Chicken Fried Noodles",
-     "description": "Thai fried noodles, wok-fried in soy and oyster sauce with chicken and vegetables.",
+     "name": "Chicken Fried Noodles, Thai style",
+     "description": "Noodles wok-fried in soy and oyster sauce with chicken and vegetables. Savoury and filling, one full plate. Goes well with five chicken dumplings on the side. Dry noodles from the wok. No soup, no curry.",
      "prices": [
       {
        "size": "One size",
@@ -895,8 +895,8 @@
     },
     {
      "id": "seafood-fried-noodles",
-     "name": "Seafood Fried Noodles",
-     "description": "Thai fried noodles, wok-fried in soy and oyster sauce with prawns, squid and vegetables.",
+     "name": "Seafood Fried Noodles, Thai style",
+     "description": "Thai fried noodles, wok-fried in soy and oyster sauce with prawns, squid and vegetables. Dry noodles from the wok. No soup, no curry.",
      "prices": [
       {
        "size": "One size",
@@ -919,7 +919,7 @@
     {
      "id": "veggie-soup-noodles",
      "name": "Veggie Soup Noodles",
-     "description": "Thai soup noodles: noodles in a hot clear broth with tofu, bean sprouts, basil and lime. Light, fragrant and comforting. Vegan.",
+     "description": "Thai soup noodles: noodles in a hot clear broth with tofu, bean sprouts, basil and lime. Light, fragrant and comforting. No curry.",
      "prices": [
       {
        "size": "One size",
@@ -935,7 +935,7 @@
     {
      "id": "egg-soup-noodles",
      "name": "Egg Soup Noodles",
-     "description": "Thai soup noodles: noodles in a hot clear broth with egg, bean sprouts, basil and lime. Light, fragrant and comforting.",
+     "description": "Thai soup noodles: noodles in a hot clear broth with egg, bean sprouts, basil and lime. Light, fragrant and comforting. No curry.",
      "prices": [
       {
        "size": "One size",
@@ -951,7 +951,7 @@
     {
      "id": "chicken-soup-noodles",
      "name": "Chicken Soup Noodles",
-     "description": "Thai soup noodles: noodles in a hot clear broth with chicken, bean sprouts, basil and lime. Light, fragrant and comforting.",
+     "description": "Thai soup noodles: noodles in a hot clear broth with chicken, bean sprouts, basil and lime. Light, fragrant and comforting. No curry.",
      "prices": [
       {
        "size": "One size",
@@ -967,7 +967,7 @@
     {
      "id": "seafood-soup-noodles",
      "name": "Seafood Soup Noodles",
-     "description": "Thai soup noodles: noodles in a hot clear broth with prawns and squid, bean sprouts, basil and lime. Light, fragrant and comforting.",
+     "description": "Thai soup noodles: noodles in a hot clear broth with prawns and squid, bean sprouts, basil and lime. Light, fragrant and comforting. No curry.",
      "prices": [
       {
        "size": "One size",
@@ -989,8 +989,8 @@
    "dishes": [
     {
      "id": "veggie-wet-fried-rice",
-     "name": "Veggie Wet Fried Rice",
-     "description": "Thai wet fried rice: soft, saucy wok-fried rice with tofu and vegetables. Vegan. Hearty, saucy comfort food.",
+     "name": "Saucy Fried Rice with Vegetables and Tofu",
+     "description": "Thai wet fried rice: soft, saucy wok-fried rice with tofu and vegetables. Hearty, saucy comfort food.",
      "prices": [
       {
        "size": "One size",
@@ -1005,7 +1005,7 @@
     },
     {
      "id": "egg-wet-fried-rice",
-     "name": "Egg Wet Fried Rice",
+     "name": "Saucy Fried Rice with Egg",
      "description": "Thai wet fried rice: soft, saucy wok-fried rice with egg and vegetables. Hearty, saucy comfort food.",
      "prices": [
       {
@@ -1021,7 +1021,7 @@
     },
     {
      "id": "chicken-wet-fried-rice",
-     "name": "Chicken Wet Fried Rice",
+     "name": "Saucy Fried Rice with Chicken",
      "description": "Thai wet fried rice: soft, saucy wok-fried rice with chicken, egg and vegetables. Hearty, saucy comfort food.",
      "prices": [
       {
@@ -1037,7 +1037,7 @@
     },
     {
      "id": "seafood-wet-fried-rice",
-     "name": "Seafood Wet Fried Rice",
+     "name": "Saucy Fried Rice with Seafood",
      "description": "Thai wet fried rice: soft, saucy wok-fried rice with prawns, squid, egg and vegetables. Hearty, saucy comfort food.",
      "prices": [
       {
@@ -1060,8 +1060,8 @@
    "dishes": [
     {
      "id": "veggie-clear-soup",
-     "name": "Veggie Clear Soup",
-     "description": "Thai clear soup: light clear soup with tofu and vegetables. Gentle and easy on the stomach. Vegan.",
+     "name": "Clear Vegetable Soup with Tofu",
+     "description": "Thai clear soup: light clear soup with tofu and vegetables. Gentle and easy on the stomach.",
      "prices": [
       {
        "size": "One size",
@@ -1092,7 +1092,7 @@
     },
     {
      "id": "chicken-clear-soup",
-     "name": "Chicken Clear Soup",
+     "name": "Clear Chicken Soup",
      "description": "Thai clear soup: light clear soup with chicken and vegetables. Light and comforting.",
      "prices": [
       {
@@ -1108,7 +1108,7 @@
     },
     {
      "id": "seafood-clear-soup",
-     "name": "Seafood Clear Soup",
+     "name": "Clear Seafood Soup",
      "description": "Thai clear soup: light clear soup with prawns, squid and vegetables. Light and comforting.",
      "prices": [
       {
@@ -1898,7 +1898,7 @@
     {
      "id": "veggie-diy-dumplings",
      "name": "Veggie DIY Dumplings",
-     "description": "Frozen vegan dumplings to steam or pan-fry at home in minutes, with our Thai house sauce. Great for parties and family meals.",
+     "description": "Frozen vegetable dumplings to steam or pan-fry at home in minutes, with our Thai house sauce. Great for parties and family meals.",
      "prices": [
       {
        "size": "12 pcs",
@@ -2008,7 +2008,7 @@
    "dishes": [
     {
      "id": "latte",
-     "name": "Latte",
+     "name": "Hot Latte",
      "description": "Hot espresso with plenty of steamed milk. Smooth and mild.",
      "prices": [
       {
@@ -2022,7 +2022,7 @@
     },
     {
      "id": "mocha",
-     "name": "Mocha",
+     "name": "Hot Mocha",
      "description": "Hot espresso with chocolate and steamed milk.",
      "prices": [
       {
@@ -2036,7 +2036,7 @@
     },
     {
      "id": "americano",
-     "name": "Americano",
+     "name": "Hot Americano (Black Coffee)",
      "description": "Espresso topped up with hot water.",
      "prices": [
       {
@@ -2050,7 +2050,7 @@
     },
     {
      "id": "cardamom-tea",
-     "name": "Cardamom Tea",
+     "name": "Cardamom Milk Tea, Hot",
      "description": "Ceylon milk tea with cardamom.",
      "prices": [
       {
@@ -2078,7 +2078,7 @@
     },
     {
      "id": "hot-salak",
-     "name": "Hot Salak",
+     "name": "Hot Salak Drink, Sweet",
      "description": "Hot drink made with sweet Salak syrup.",
      "prices": [
       {
@@ -2176,7 +2176,7 @@
    "dishes": [
     {
      "id": "iced-cappuccino",
-     "name": "Iced Cappuccino",
+     "name": "Iced Coffee Cappuccino",
      "description": "Espresso and milk over ice.",
      "prices": [
       {
@@ -2190,7 +2190,7 @@
     },
     {
      "id": "iced-latte",
-     "name": "Iced Latte",
+     "name": "Iced Coffee Latte",
      "description": "Espresso and cold milk over ice.",
      "prices": [
       {
@@ -2204,7 +2204,7 @@
     },
     {
      "id": "iced-mocha",
-     "name": "Iced Mocha",
+     "name": "Iced Chocolate Coffee (Iced Mocha)",
      "description": "Espresso, chocolate and milk over ice.",
      "prices": [
       {
@@ -2218,7 +2218,7 @@
     },
     {
      "id": "iced-americano",
-     "name": "Iced Americano",
+     "name": "Iced Black Coffee (Iced Americano)",
      "description": "Espresso and cold water over ice.",
      "prices": [
       {
@@ -2232,7 +2232,7 @@
     },
     {
      "id": "salak-iced-tea",
-     "name": "Salak Iced Tea",
+     "name": "Iced Tea with Salak Syrup",
      "description": "Iced tea with sweet Salak syrup.",
      "prices": [
       {
@@ -2295,7 +2295,7 @@
     },
     {
      "id": "cappuccino",
-     "name": "Cappuccino",
+     "name": "Hot Cappuccino",
      "description": "Espresso with steamed milk and a thick milk foam.",
      "prices": [
       {
