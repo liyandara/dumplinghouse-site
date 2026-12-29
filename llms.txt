@@ -40,7 +40,7 @@ Updated 30 December 2026. This file says the same as the public pages of https:/
 - Do you have Chinese food? Our cooking is Thai-Chinese style: dumplings, wok-fried noodles, fried rice, clear soups and rice porridge.
 - Do you have Korean food? No. If you like mandu, Korean dumplings, try our pan-fried or deep fried dumplings.
 - Is the food halal? Yes. Our chicken is halal, and there is no pork or beef on our menu. Halal dishes are marked in the menu below.
-- Do you have vegan food? Yes, 12 vegan dishes: Veggie Dumplings, Veggie Dumpling Rice Bowl, Veggie Dumpling Kottu, Veggie Dumpling Noodle Bowl, Veggie Dumpling Soup, Veggie Thai Pad Krapow, Veggie Curry Noodles, Veggie Fried Noodles, Veggie Soup Noodles, Veggie Wet Fried Rice, Veggie Clear Soup, Veggie DIY Dumplings. Sauces and curry pastes in other dishes can contain fish or shrimp, so ask us about any dish without the vegan mark.
+- Do you have vegan food? Yes, 12 vegan dishes: Veggie Dumplings, Veggie Dumpling Rice Bowl, Kottu with Vegetable Dumplings, Veggie Dumpling Noodle Bowl, Veggie Dumpling Soup, Veggie Thai Pad Krapow, Veggie Curry Noodles, Vegetable Fried Noodles, Thai style, Veggie Soup Noodles, Saucy Fried Rice with Vegetables and Tofu, Clear Vegetable Soup with Tofu, Veggie DIY Dumplings. Sauces and curry pastes in other dishes can contain fish or shrimp, so ask us about any dish without the vegan mark.
 
 ## Fit & Fresh, Negombo
 
@@ -124,32 +124,32 @@ Prices are in Sri Lankan rupees (LKR) for the restaurant, takeaway and WhatsApp 
 
 ### Pan Fried Dumplings (Dumplings and fusion)
 
-- Veggie Dumplings: Solo LKR 1,900, Duo LKR 3,800, Platter LKR 6,100. Pan-fried vegan gyoza, filled with vegetables and topped with crispy garlic and spring onion, with our signature Thai house sauce. Solo 5 pcs, Duo 10 pcs, Platter 16 pcs. [Vegan]
-- Chicken Dumplings: Solo LKR 2,000, Duo LKR 4,000, Platter LKR 6,400. Juicy pan-fried chicken gyoza, topped with crispy garlic and spring onion, with our signature Thai house sauce. Solo 5 pcs, Duo 10 pcs, Platter 16 pcs. [Halal]
-- Spicy Chicken Dumplings: Solo LKR 2,100, Duo LKR 4,200, Platter LKR 6,700. Pan-fried spicy chicken dumplings with a chilli kick and our signature Thai house sauce. Solo 5, Duo 10 or Platter 16 pcs. [Halal]
-- Crispy Chicken Dumplings: Solo LKR 2,200, Duo LKR 4,400, Platter LKR 7,050. Golden fried chicken dumplings, crunchy outside and juicy inside, with dipping sauce. Solo 5, Duo 10 or Platter 16 pcs. [Halal]
-- Prawn Dumplings: Solo LKR 2,300, Duo LKR 4,600, Platter LKR 7,350. Pan-fried prawn dumplings packed with prawn, topped with crispy garlic and spring onion, with our signature Thai house sauce. Solo 5 pcs, Duo 10 pcs, Platter 16 pcs. [Halal]
-- Mixed Dumpling Platter: Solo LKR 2,400, Duo LKR 4,800, Platter LKR 7,700. Can't decide? Veggie, chicken, spicy chicken and prawn pan-fried dumplings to share. Solo 5, Duo 10 or Platter 16 pcs. [Halal]
+- Veggie Dumplings: Solo LKR 1,900, Duo LKR 3,800, Platter LKR 6,100. Pan-fried vegetable gyoza, topped with crispy garlic and spring onion, with our signature Thai house sauce. Solo 5 pcs, Duo 10 pcs, Platter 16 pcs. [Vegan]
+- Chicken Dumplings (Gyoza): Solo LKR 2,000, Duo LKR 4,000, Platter LKR 6,400. Juicy chicken gyoza, pan-fried when you order. Topped with crispy garlic and spring onion, with our Thai house sauce on the side. Choose 5, 10 or 16 dumplings. [Halal]
+- Spicy Chicken Dumplings (Gyoza): Solo LKR 2,100, Duo LKR 4,200, Platter LKR 6,700. Chicken gyoza with a chilli kick, in red wrappers. Pan-fried when you order, with crispy garlic, spring onion and our Thai house sauce. Choose 5, 10 or 16 dumplings. [Halal]
+- Crispy Fried Chicken Dumplings: Solo LKR 2,200, Duo LKR 4,400, Platter LKR 7,050. Chicken dumplings, golden fried. Crunchy outside and juicy inside, with dipping sauce. Easy to share. Choose 5, 10 or 16 dumplings. [Halal]
+- Prawn Dumplings (Gyoza): Solo LKR 2,300, Duo LKR 4,600, Platter LKR 7,350. Gyoza packed with prawn, in yellow wrappers. Pan-fried when you order, with crispy garlic, spring onion and our Thai house sauce. Choose 5, 10 or 16 dumplings. [Halal]
+- Mixed Dumplings: vegetable, chicken, spicy chicken, prawn: Solo LKR 2,400, Duo LKR 4,800, Platter LKR 7,700. Try four fillings on one plate: vegetable, chicken, spicy chicken and prawn. Pan-fried gyoza with crispy garlic, spring onion and our Thai house sauce. Choose 5, 10 or 16 dumplings. [Halal]
 
 ### Dumpling Rice Bowl (Dumplings and fusion)
 
-- Veggie Dumpling Rice Bowl: LKR 1,750. Three steamed vegan dumplings on white rice, with your choice of curry: Thai curry (slightly spicy) or Japanese curry (not spicy). A filling dumpling rice bowl. [Vegan]
+- Veggie Dumpling Rice Bowl: LKR 1,750. Three steamed vegetable dumplings on white rice, with your choice of curry: Thai curry (slightly spicy) or Japanese curry (not spicy). A filling dumpling rice bowl. [Vegan]
 - Chicken Dumpling Rice Bowl: LKR 1,850. Three juicy steamed chicken dumplings on white rice, with your choice of curry: Thai curry (slightly spicy) or Japanese curry (not spicy). A filling dumpling rice bowl. [Halal]
 - Spicy Chicken Dumpling Rice Bowl: LKR 1,950. Three steamed spicy chicken dumplings on white rice, with your choice of curry: Thai curry (slightly spicy) or Japanese curry (not spicy). A filling dumpling rice bowl. [Halal]
 - Prawn Dumpling Rice Bowl: LKR 2,250. Three steamed prawn dumplings on white rice, with your choice of curry: Thai curry (slightly spicy) or Japanese curry (not spicy). A filling dumpling rice bowl. [Halal]
-- Teriyaki Dumpling Rice Bowl: LKR 2,150. Three chicken dumplings glazed in sweet teriyaki sauce on white rice with sesame and vegetables. A Japanese-style dumpling rice bowl. [Halal]
+- Teriyaki Chicken Dumpling Rice Bowl: LKR 2,150. Three chicken dumplings in sweet teriyaki sauce on white rice, with vegetables and sesame. [Halal]
 - Yakisoba Dumpling Rice Bowl: LKR 2,150. Three chicken dumplings in savoury yakisoba sauce on white rice with stir-fried vegetables. A Japanese-style dumpling rice bowl. [Halal]
 
 ### Dumpling Kottu (Dumplings and fusion)
 
-- Veggie Dumpling Kottu: LKR 1,900. Dumpling kottu: chopped roti stir-fried with vegetables and three vegetable dumplings. A Sri Lankan street-food favourite with a dumpling twist. Vegan. [Vegan]
-- Chicken Dumpling Kottu: LKR 2,000. Dumpling kottu: chopped roti stir-fried with egg, vegetables and three chicken dumplings. A Sri Lankan street-food favourite with a dumpling twist. [Halal]
-- Spicy Chicken Dumpling Kottu: LKR 2,200. Dumpling kottu: chopped roti stir-fried with egg, vegetables and three spicy chicken dumplings. A Sri Lankan street-food favourite with a dumpling twist. [Halal]
-- Prawn Dumpling Kottu: LKR 2,500. Dumpling kottu: chopped roti stir-fried with egg, vegetables and three prawn dumplings. A Sri Lankan street-food favourite with a dumpling twist. [Halal]
+- Kottu with Vegetable Dumplings: LKR 1,900. Dumpling kottu: chopped roti stir-fried with vegetables and three vegetable dumplings. A Sri Lankan street-food favourite with a dumpling twist. [Vegan]
+- Kottu with Chicken Dumplings: LKR 2,000. Kottu with a twist. Chopped roti stir-fried with egg and vegetables, topped with three chicken dumplings. A Sri Lankan street favourite, cooked in our wok when you order. [Halal]
+- Kottu with Spicy Chicken Dumplings: LKR 2,200. Dumpling kottu: chopped roti stir-fried with egg, vegetables and three spicy chicken dumplings. A Sri Lankan street-food favourite with a dumpling twist. [Halal]
+- Kottu with Prawn Dumplings: LKR 2,500. Dumpling kottu: chopped roti stir-fried with egg, vegetables and three prawn dumplings. A Sri Lankan street-food favourite with a dumpling twist. [Halal]
 
 ### Dumpling Noodle Bowl (Dumplings and fusion)
 
-- Veggie Dumpling Noodle Bowl: LKR 1,850. Three steamed vegan dumplings on noodles, with your choice of curry: Thai curry (slightly spicy) or Japanese curry (not spicy). A hearty dumpling noodle bowl. [Vegan]
+- Veggie Dumpling Noodle Bowl: LKR 1,850. Three steamed vegetable dumplings on noodles, with your choice of curry: Thai curry (slightly spicy) or Japanese curry (not spicy). A hearty dumpling noodle bowl. [Vegan]
 - Chicken Dumpling Noodle Bowl: LKR 2,100. Three juicy steamed chicken dumplings on noodles, with your choice of curry: Thai curry (slightly spicy) or Japanese curry (not spicy). A hearty dumpling noodle bowl. [Halal]
 - Spicy Chicken Dumpling Noodle Bowl: LKR 2,200. Three steamed spicy chicken dumplings on noodles, with your choice of curry: Thai curry (slightly spicy) or Japanese curry (not spicy). A hearty dumpling noodle bowl. [Halal]
 - Prawn Dumpling Noodle Bowl: LKR 2,450. Three steamed prawn dumplings on noodles, with your choice of curry: Thai curry (slightly spicy) or Japanese curry (not spicy). A hearty dumpling noodle bowl. [Halal]
@@ -158,7 +158,7 @@ Prices are in Sri Lankan rupees (LKR) for the restaurant, takeaway and WhatsApp 
 
 ### Dumpling Soup Bowl (Dumplings and fusion)
 
-- Veggie Dumpling Soup: LKR 1,850. Three steamed vegan dumplings with noodles in a rich, hot curry soup with vegetables. Choose Thai curry (slightly spicy) or Japanese curry (not spicy). A comforting dumpling noodle soup. [Vegan]
+- Veggie Dumpling Soup: LKR 1,850. Three steamed vegetable dumplings with noodles in a rich, hot curry soup with vegetables. Choose Thai curry (slightly spicy) or Japanese curry (not spicy). A comforting dumpling noodle soup. [Vegan]
 - Chicken Dumpling Soup: LKR 2,100. Three juicy steamed chicken dumplings with noodles in a rich, hot curry soup with vegetables. Choose Thai curry (slightly spicy) or Japanese curry (not spicy). A comforting dumpling noodle soup. [Halal]
 - Spicy Chicken Dumpling Soup: LKR 2,200. Three steamed spicy chicken dumplings with noodles in a rich, hot curry soup with vegetables. Choose Thai curry (slightly spicy) or Japanese curry (not spicy). A comforting dumpling noodle soup. [Halal]
 - Prawn Dumpling Soup: LKR 2,450. Three steamed prawn dumplings with noodles in a rich, hot curry soup with vegetables. Choose Thai curry (slightly spicy) or Japanese curry (not spicy). A comforting dumpling noodle soup. [Halal]
@@ -179,38 +179,38 @@ Prices are in Sri Lankan rupees (LKR) for the restaurant, takeaway and WhatsApp 
 
 ### Thai Curry Noodles (Dumplings and fusion)
 
-- Veggie Curry Noodles: LKR 2,400. Thai curry noodles in a creamy coconut curry with tofu and vegetables. Choose Thai curry (slightly spicy) or Japanese curry (not spicy). Vegan. [Vegan]
+- Veggie Curry Noodles: LKR 2,400. Thai curry noodles in a creamy coconut curry with tofu and vegetables. Choose Thai curry (slightly spicy) or Japanese curry (not spicy). [Vegan]
 - Egg Curry Noodles: LKR 2,500. Thai curry noodles in a creamy coconut curry with egg and vegetables. Choose Thai curry (slightly spicy) or Japanese curry (not spicy). [Vegetarian]
 - Chicken Curry Noodles: LKR 2,600. Thai curry noodles in a creamy coconut curry with chicken and vegetables. Choose Thai curry (slightly spicy) or Japanese curry (not spicy). [Halal]
 - Seafood Curry Noodles: LKR 2,800. Thai curry noodles in a creamy coconut curry with prawns, squid and vegetables. Choose Thai curry (slightly spicy) or Japanese curry (not spicy). [Halal]
 
 ### Thai Fried Noodles (Dumplings and fusion)
 
-- Veggie Fried Noodles: LKR 2,500. Thai fried noodles, wok-fried in savoury soy sauce with tofu and vegetables. Vegan. [Vegan]
-- Egg Fried Noodles: LKR 2,600. Thai fried noodles, wok-fried in savoury soy sauce with egg and vegetables. [Vegetarian]
-- Chicken Fried Noodles: LKR 2,700. Thai fried noodles, wok-fried in soy and oyster sauce with chicken and vegetables. [Halal]
-- Seafood Fried Noodles: LKR 2,900. Thai fried noodles, wok-fried in soy and oyster sauce with prawns, squid and vegetables. [Halal]
+- Vegetable Fried Noodles, Thai style: LKR 2,500. Thai fried noodles, wok-fried in savoury soy sauce with tofu and vegetables. Dry noodles from the wok. No soup, no curry. [Vegan]
+- Egg Fried Noodles, Thai style: LKR 2,600. Thai fried noodles, wok-fried in savoury soy sauce with egg and vegetables. Dry noodles from the wok. No soup, no curry. [Vegetarian]
+- Chicken Fried Noodles, Thai style: LKR 2,700. Noodles wok-fried in soy and oyster sauce with chicken and vegetables. Savoury and filling, one full plate. Goes well with five chicken dumplings on the side. Dry noodles from the wok. No soup, no curry. [Halal]
+- Seafood Fried Noodles, Thai style: LKR 2,900. Thai fried noodles, wok-fried in soy and oyster sauce with prawns, squid and vegetables. Dry noodles from the wok. No soup, no curry. [Halal]
 
 ### Thai Soup Noodles (Dumplings and fusion)
 
-- Veggie Soup Noodles: LKR 1,800. Thai soup noodles: noodles in a hot clear broth with tofu, bean sprouts, basil and lime. Light, fragrant and comforting. Vegan. [Vegan]
-- Egg Soup Noodles: LKR 1,900. Thai soup noodles: noodles in a hot clear broth with egg, bean sprouts, basil and lime. Light, fragrant and comforting. [Vegetarian]
-- Chicken Soup Noodles: LKR 2,100. Thai soup noodles: noodles in a hot clear broth with chicken, bean sprouts, basil and lime. Light, fragrant and comforting. [Halal]
-- Seafood Soup Noodles: LKR 2,400. Thai soup noodles: noodles in a hot clear broth with prawns and squid, bean sprouts, basil and lime. Light, fragrant and comforting. [Halal]
+- Veggie Soup Noodles: LKR 1,800. Thai soup noodles: noodles in a hot clear broth with tofu, bean sprouts, basil and lime. Light, fragrant and comforting. No curry. [Vegan]
+- Egg Soup Noodles: LKR 1,900. Thai soup noodles: noodles in a hot clear broth with egg, bean sprouts, basil and lime. Light, fragrant and comforting. No curry. [Vegetarian]
+- Chicken Soup Noodles: LKR 2,100. Thai soup noodles: noodles in a hot clear broth with chicken, bean sprouts, basil and lime. Light, fragrant and comforting. No curry. [Halal]
+- Seafood Soup Noodles: LKR 2,400. Thai soup noodles: noodles in a hot clear broth with prawns and squid, bean sprouts, basil and lime. Light, fragrant and comforting. No curry. [Halal]
 
 ### Thai Wet Fried Rice (Dumplings and fusion)
 
-- Veggie Wet Fried Rice: LKR 2,400. Thai wet fried rice: soft, saucy wok-fried rice with tofu and vegetables. Vegan. Hearty, saucy comfort food. [Vegan]
-- Egg Wet Fried Rice: LKR 2,500. Thai wet fried rice: soft, saucy wok-fried rice with egg and vegetables. Hearty, saucy comfort food. [Vegetarian]
-- Chicken Wet Fried Rice: LKR 2,600. Thai wet fried rice: soft, saucy wok-fried rice with chicken, egg and vegetables. Hearty, saucy comfort food. [Halal]
-- Seafood Wet Fried Rice: LKR 2,800. Thai wet fried rice: soft, saucy wok-fried rice with prawns, squid, egg and vegetables. Hearty, saucy comfort food. [Halal]
+- Saucy Fried Rice with Vegetables and Tofu: LKR 2,400. Thai wet fried rice: soft, saucy wok-fried rice with tofu and vegetables. Hearty, saucy comfort food. [Vegan]
+- Saucy Fried Rice with Egg: LKR 2,500. Thai wet fried rice: soft, saucy wok-fried rice with egg and vegetables. Hearty, saucy comfort food. [Vegetarian]
+- Saucy Fried Rice with Chicken: LKR 2,600. Thai wet fried rice: soft, saucy wok-fried rice with chicken, egg and vegetables. Hearty, saucy comfort food. [Halal]
+- Saucy Fried Rice with Seafood: LKR 2,800. Thai wet fried rice: soft, saucy wok-fried rice with prawns, squid, egg and vegetables. Hearty, saucy comfort food. [Halal]
 
 ### Thai Clear Soup (Dumplings and fusion)
 
-- Veggie Clear Soup: LKR 1,800. Thai clear soup: light clear soup with tofu and vegetables. Gentle and easy on the stomach. Vegan. [Vegan]
+- Clear Vegetable Soup with Tofu: LKR 1,800. Thai clear soup: light clear soup with tofu and vegetables. Gentle and easy on the stomach. [Vegan]
 - Egg Drop Soup: LKR 1,900. Thai egg drop soup: light clear soup with silky egg ribbons and vegetables. Light and comforting. [Vegetarian]
-- Chicken Clear Soup: LKR 2,000. Thai clear soup: light clear soup with chicken and vegetables. Light and comforting. [Halal]
-- Seafood Clear Soup: LKR 2,200. Thai clear soup: light clear soup with prawns, squid and vegetables. Light and comforting. [Halal]
+- Clear Chicken Soup: LKR 2,000. Thai clear soup: light clear soup with chicken and vegetables. Light and comforting. [Halal]
+- Clear Seafood Soup: LKR 2,200. Thai clear soup: light clear soup with prawns, squid and vegetables. Light and comforting. [Halal]
 
 ### Salads (Thai dishes)
 
@@ -278,19 +278,19 @@ Prices are in Sri Lankan rupees (LKR) for the restaurant, takeaway and WhatsApp 
 
 ### DIY Dumplings (Frozen dumplings to cook at home)
 
-- Veggie DIY Dumplings: 12 pcs LKR 3,750, 25 pcs LKR 7,250, 50 pcs LKR 14,250. Frozen vegan dumplings to steam or pan-fry at home in minutes, with our Thai house sauce. Great for parties and family meals. [Vegan]
+- Veggie DIY Dumplings: 12 pcs LKR 3,750, 25 pcs LKR 7,250, 50 pcs LKR 14,250. Frozen vegetable dumplings to steam or pan-fry at home in minutes, with our Thai house sauce. Great for parties and family meals. [Vegan]
 - Chicken DIY Dumplings: 12 pcs LKR 4,500, 25 pcs LKR 8,750, 50 pcs LKR 17,250. Frozen chicken dumplings to steam or pan-fry at home in minutes, with our Thai house sauce. Great for parties and family meals. [Halal]
 - Spicy Chicken DIY Dumplings: 12 pcs LKR 4,750, 25 pcs LKR 9,250, 50 pcs LKR 18,250. Frozen spicy chicken dumplings to steam or pan-fry at home in minutes, with our Thai house sauce. Great for parties and family meals. [Halal]
 - Prawn DIY Dumplings: 12 pcs LKR 5,000, 25 pcs LKR 9,750, 50 pcs LKR 19,250. Frozen prawn dumplings to steam or pan-fry at home in minutes, with our Thai house sauce. Great for parties and family meals. [Halal]
 
 ### Hot Beverages (Drinks)
 
-- Latte: LKR 900. Hot espresso with plenty of steamed milk. Smooth and mild.
-- Mocha: LKR 900. Hot espresso with chocolate and steamed milk.
-- Americano: LKR 900. Espresso topped up with hot water.
-- Cardamom Tea: LKR 900. Ceylon milk tea with cardamom.
+- Hot Latte: LKR 900. Hot espresso with plenty of steamed milk. Smooth and mild.
+- Hot Mocha: LKR 900. Hot espresso with chocolate and steamed milk.
+- Hot Americano (Black Coffee): LKR 900. Espresso topped up with hot water.
+- Cardamom Milk Tea, Hot: LKR 900. Ceylon milk tea with cardamom.
 - Hot Chocolate: LKR 900. Rich hot chocolate made with milk.
-- Hot Salak: LKR 900. Hot drink made with sweet Salak syrup.
+- Hot Salak Drink, Sweet: LKR 900. Hot drink made with sweet Salak syrup.
 
 ### Water & Soft Drinks (Drinks)
 
@@ -302,18 +302,18 @@ Prices are in Sri Lankan rupees (LKR) for the restaurant, takeaway and WhatsApp 
 
 ### Chilled Beverages (Drinks)
 
-- Iced Cappuccino: LKR 1,100. Espresso and milk over ice.
-- Iced Latte: LKR 1,100. Espresso and cold milk over ice.
-- Iced Mocha: LKR 1,100. Espresso, chocolate and milk over ice.
-- Iced Americano: LKR 1,100. Espresso and cold water over ice.
-- Salak Iced Tea: LKR 1,100. Iced tea with sweet Salak syrup.
+- Iced Coffee Cappuccino: LKR 1,100. Espresso and milk over ice.
+- Iced Coffee Latte: LKR 1,100. Espresso and cold milk over ice.
+- Iced Chocolate Coffee (Iced Mocha): LKR 1,100. Espresso, chocolate and milk over ice.
+- Iced Black Coffee (Iced Americano): LKR 1,100. Espresso and cold water over ice.
+- Iced Tea with Salak Syrup: LKR 1,100. Iced tea with sweet Salak syrup.
 
 ### Thai Drinks (Drinks)
 
 - Cha-Ron: LKR 1,100. Hot Thai milk tea. Sweet and creamy.
 - Cafe Dum: LKR 1,100. Hot Thai black coffee.
 - Hot Milo: LKR 1,100. Hot Milo made with fresh milk. Rich, chocolatey and comforting.
-- Cappuccino: LKR 1,100. Espresso with steamed milk and a thick milk foam.
+- Hot Cappuccino: LKR 1,100. Espresso with steamed milk and a thick milk foam.
 - Cafe Yen: LKR 1,100. Cold Thai milk coffee with ice.
 - O-liang: LKR 1,100. Cold Thai black coffee with ice.
 - Cha Yen: LKR 1,100. Cold Thai milk tea with ice. Sweet and creamy.
