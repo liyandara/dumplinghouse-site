@@ -86,6 +86,34 @@
   "Instagram": "https://www.instagram.com/dumplinghouse.lk/",
   "Facebook": "https://www.facebook.com/dumplinghouse.lk/"
  },
+ "sisterKitchens": {
+  "Fit & Fresh, Negombo": {
+   "What it is": "A kitchen for salads, rice bowls and Thai curry bowls, ordered on Uber Eats",
+   "Address": "Arpico Supercenter Exit, Galison Mawatha, Negombo, Sri Lanka",
+   "Phone": "+94 71 543 2432",
+   "Salads": "Chicken, tuna, egg or veggie, on lettuce, cabbage, cucumber, tomato, carrot and sweetcorn, with dressing",
+   "Rice bowls": "Chicken, egg and vegetables; tuna, egg and vegetables; tofu and vegetables. Not spicy",
+   "Curry bowls": "Red or green Thai curry with coconut milk and chicken, with rice or noodles. Spicy",
+   "Paid extras": "Grilled chicken cubes, tuna, boiled egg, white rice",
+   "Halal": "Yes, the food is halal",
+   "Prices and hours": "On Uber Eats",
+   "Order": "https://www.ubereats.com/lk/store/fit-%26-fresh/HFvqa334XmuA2mfU6DrL_g",
+   "Page": "https://dumplinghouse.lk/fit-and-fresh-negombo.html"
+  },
+  "The Siam House Kitchen, Negombo": {
+   "What it is": "A Thai kitchen for delivery and takeaway. It has no tables",
+   "Address": "Arpico Supercenter Exit, Galison Mawatha, Negombo, Sri Lanka",
+   "Phone": "+94 71 543 2432",
+   "Hours": "Every day, 09:00 to 23:00",
+   "Chef": "Chef Ju (Wikanda Maisaprow), from Thailand",
+   "Known for": "Pad Thai, Pad See Ew, Khao Soi, Tom Yum, Tom Kha, Pad Krapow, Thai fried rice, Kanom Jeeb dumplings, and green, red, yellow and Masaman curries",
+   "Mild and hot": "Pad See Ew is not spicy. Yellow and Masaman curries are mild. Pad Krapow is hot. Masaman contains peanuts",
+   "Halal": "Yes, the food is halal",
+   "Delivery": "Free in Negombo on WhatsApp, hotels included. On Uber Eats, the app shows coverage and cost",
+   "Order": "https://www.ubereats.com/lk/store/the-siam-house-kitchen/c-G3DZWLUhu96xFD3Stu_w",
+   "Menu, prices and page": "https://thaifoodnegombo.blogspot.com/"
+  }
+ },
  "priceNote": "Prices are in Sri Lankan rupees (LKR) for the restaurant, takeaway and WhatsApp orders. Uber Eats has its own prices and a shorter list of dishes: check the Uber Eats page for those.",
  "dishCount": 130,
  "sections": [

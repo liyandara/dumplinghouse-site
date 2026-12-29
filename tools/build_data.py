@@ -95,6 +95,35 @@ QA = [
     ("Is the food halal?", "Yes. Our chicken is halal, and there is no pork or beef on our menu. Halal dishes are marked in the menu below."),
     ("Do you have vegan food?", f"Yes, {len(VEGAN)} vegan dishes: {', '.join(VEGAN)}. Sauces and curry pastes in other dishes can contain fish or shrimp, so ask us about any dish without the vegan mark."),
 ]
+# The two sister kitchens. Uber Eats prices change on their own, so none are given here.
+SISTERS = {
+    "Fit & Fresh, Negombo": [
+        ("What it is", "A kitchen for salads, rice bowls and Thai curry bowls, ordered on Uber Eats"),
+        ("Address", "Arpico Supercenter Exit, Galison Mawatha, Negombo, Sri Lanka"),
+        ("Phone", "+94 71 543 2432"),
+        ("Salads", "Chicken, tuna, egg or veggie, on lettuce, cabbage, cucumber, tomato, carrot and sweetcorn, with dressing"),
+        ("Rice bowls", "Chicken, egg and vegetables; tuna, egg and vegetables; tofu and vegetables. Not spicy"),
+        ("Curry bowls", "Red or green Thai curry with coconut milk and chicken, with rice or noodles. Spicy"),
+        ("Paid extras", "Grilled chicken cubes, tuna, boiled egg, white rice"),
+        ("Halal", "Yes, the food is halal"),
+        ("Prices and hours", "On Uber Eats"),
+        ("Order", UBER["Fit & Fresh"]),
+        ("Page", SITE + "fit-and-fresh-negombo.html"),
+    ],
+    "The Siam House Kitchen, Negombo": [
+        ("What it is", "A Thai kitchen for delivery and takeaway. It has no tables"),
+        ("Address", "Arpico Supercenter Exit, Galison Mawatha, Negombo, Sri Lanka"),
+        ("Phone", "+94 71 543 2432"),
+        ("Hours", "Every day, 09:00 to 23:00"),
+        ("Chef", "Chef Ju (Wikanda Maisaprow), from Thailand"),
+        ("Known for", "Pad Thai, Pad See Ew, Khao Soi, Tom Yum, Tom Kha, Pad Krapow, Thai fried rice, Kanom Jeeb dumplings, and green, red, yellow and Masaman curries"),
+        ("Mild and hot", "Pad See Ew is not spicy. Yellow and Masaman curries are mild. Pad Krapow is hot. Masaman contains peanuts"),
+        ("Halal", "Yes, the food is halal"),
+        ("Delivery", "Free in Negombo on WhatsApp, hotels included. On Uber Eats, the app shows coverage and cost"),
+        ("Order", UBER["The Siam House Kitchen"]),
+        ("Menu, prices and page", "https://thaifoodnegombo.blogspot.com/"),
+    ],
+}
 LINKS = [("Website and menu", SITE), ("Order on WhatsApp", WA)]
 LINKS += [(f"Order {n} on Uber Eats", u) for n, u in UBER.items()]
 LINKS += [("Common questions", SITE + "questions.html"), ("Menu as PDF", SITE + "menu.pdf"),
@@ -112,7 +141,7 @@ for loc in re.findall(r"<loc>(.*?)</loc>", (ROOT / "sitemap.xml").read_text()):
 # Keep the old date when nothing else changed, so --check is stable.
 data = {
     "name": "The Dumpling House menu", "updated": None, "url": SITE + "data.html",
-    "restaurant": {k: v for k, v in FACTS}, "questions": [{"question": k, "answer": v} for k, v in QA], "links": {k: v for k, v in LINKS},
+    "restaurant": {k: v for k, v in FACTS}, "questions": [{"question": k, "answer": v} for k, v in QA], "links": {k: v for k, v in LINKS}, "sisterKitchens": {n: dict(v) for n, v in SISTERS.items()},
     "priceNote": PRICE_NOTE, "dishCount": count, "sections": sections,
 }
 today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5, minutes=30))).date().isoformat()
@@ -139,6 +168,8 @@ L = ["# The Dumpling House, Negombo, Sri Lanka", "",
      f"Updated {nice}. This file says the same as the public pages of {SITE}", "", "## Facts", ""]
 L += [f"- {k}: {v}" for k, v in FACTS]
 L += ["", "## Questions people ask", ""] + [f"- {k} {v}" for k, v in QA]
+for n, v in SISTERS.items():
+    L += ["", f"## {n}", ""] + [f"- {k}: {x}" for k, x in v]
 L += ["", "## Order and contact", ""] + [f"- [{k}]({v})" for k, v in LINKS]
 L += ["", "## Data", "", f"- [All facts and the full menu on one page]({SITE}data.html)", f"- [Menu as JSON]({SITE}menu.json): {count} dishes with sizes, prices and photos"]
 L += ["", "## Guides", ""] + [f"- [{t}]({u})" for t, u in pages]
@@ -195,6 +226,8 @@ H = [f"""<!DOCTYPE html>
 <h2>The restaurant</h2><table class="f"><tbody>"""]
 H += [f"<tr><th scope=\"row\">{E(k)}</th><td>{cell(v)}</td></tr>" for k, v in FACTS]
 H += ["</tbody></table>", "<h2>Questions people ask</h2>"] + [f"<h3>{E(k)}</h3><p>{E(v)}</p>" for k, v in QA]
+for n, v in SISTERS.items():
+    H += [f'<h2>{E(n)}</h2><table class="f"><tbody>'] + [f'<tr><th scope="row">{E(k)}</th><td>{cell(x)}</td></tr>' for k, x in v] + ["</tbody></table>"]
 H += ["<h2>Order and contact</h2><ul>"] + [f'<li><a href="{E(u)}">{E(t)}</a></li>' for t, u in LINKS]
 H += ["</ul>", '<h2>Data files</h2><ul><li><a href="/menu.json">menu.json</a>: every dish with sizes, prices and photo links</li><li><a href="/llms.txt">llms.txt</a>: the same facts as plain text</li></ul>']
 H += [f"<h2>Menu and prices</h2><p>{count} dishes and drinks. {E(PRICE_NOTE)}</p>"]
