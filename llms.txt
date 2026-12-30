@@ -154,7 +154,7 @@ Prices are in Sri Lankan rupees (LKR) for the restaurant, takeaway and WhatsApp 
 - Chicken Dumpling Noodle Bowl: LKR 2,100. Three juicy steamed chicken dumplings on noodles, with your choice of curry: Thai curry (slightly spicy) or Japanese curry (not spicy). A hearty dumpling noodle bowl. [Halal]
 - Spicy Chicken Dumpling Noodle Bowl: LKR 2,200. Three steamed spicy chicken dumplings on noodles, with your choice of curry: Thai curry (slightly spicy) or Japanese curry (not spicy). A hearty dumpling noodle bowl. [Halal]
 - Prawn Dumpling Noodle Bowl: LKR 2,450. Three steamed prawn dumplings on noodles, with your choice of curry: Thai curry (slightly spicy) or Japanese curry (not spicy). A hearty dumpling noodle bowl. [Halal]
-- Teriyaki Dumpling Noodle Bowl: LKR 2,150. Noodles tossed in sweet teriyaki sauce with three chicken dumplings, sesame and vegetables. A Japanese-style dumpling noodle bowl. [Halal]
+- Teriyaki Chicken Dumpling Noodle Bowl: LKR 2,150. Noodles tossed in sweet teriyaki sauce with three chicken dumplings, sesame and vegetables. A Japanese-style dumpling noodle bowl. [Halal]
 - Yakisoba Dumpling Noodle Bowl: LKR 2,150. Wok-fried noodles with vegetables, topped with three chicken dumplings. A Japanese-style dumpling noodle bowl. [Halal]
 
 ### Dumpling Soup Bowl (Dumplings and fusion)
