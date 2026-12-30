@@ -1,6 +1,6 @@
 {
  "name": "The Dumpling House menu",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "url": "https://dumplinghouse.lk/data.html",
  "restaurant": {
   "Name": "The Dumpling House",
@@ -71,7 +71,7 @@
   },
   {
    "question": "Do you have vegan food?",
-   "answer": "Yes, 12 vegan dishes: Veggie Dumplings, Veggie Dumpling Rice Bowl, Kottu with Vegetable Dumplings, Veggie Dumpling Noodle Bowl, Veggie Dumpling Soup, Veggie Thai Pad Krapow, Veggie Curry Noodles, Vegetable Fried Noodles, Thai style, Veggie Soup Noodles, Saucy Fried Rice with Vegetables and Tofu, Clear Vegetable Soup with Tofu, Veggie DIY Dumplings. Sauces and curry pastes in other dishes can contain fish or shrimp, so ask us about any dish without the vegan mark."
+   "answer": "Yes, 11 vegan dishes: Veggie Dumplings, Veggie Dumpling Rice Bowl, Kottu with Vegetable Dumplings, Veggie Dumpling Noodle Bowl, Veggie Dumpling Soup, Veggie Curry Noodles, Vegetable Fried Noodles, Thai style, Veggie Soup Noodles, Saucy Fried Rice with Vegetables and Tofu, Clear Vegetable Soup with Tofu, Veggie DIY Dumplings. Sauces and curry pastes in other dishes can contain fish or shrimp, so ask us about any dish without the vegan mark."
   }
  ],
  "links": {
@@ -635,7 +635,7 @@
     {
      "id": "veggie-thai-pad-krapow",
      "name": "Veggie Thai Pad Krapow",
-     "description": "Thai Pad Krapow: tofu and vegetables stir-fried with holy basil, garlic and chilli, served with rice. A spicy Thai street-food classic. Vegan.",
+     "description": "Thai Pad Krapow: tofu and vegetables stir-fried with holy basil, garlic and chilli, served with rice and a fried egg. A spicy Thai street-food classic.",
      "prices": [
       {
        "size": "One size",
@@ -644,7 +644,7 @@
       }
      ],
      "labels": [
-      "vegan"
+      "vegetarian"
      ],
      "image": "https://dumplinghouse.lk/assets/veggie-thai-pad-krapow.webp"
     },
@@ -706,7 +706,7 @@
     {
      "id": "chicken-rice-porridge",
      "name": "Chicken Rice Porridge",
-     "description": "Thai jok (rice porridge): soft, comforting rice porridge with chicken, ginger and spring onion. Warming and filling.",
+     "description": "Thai jok (rice porridge): soft, comforting rice porridge with chicken, egg, ginger and spring onion. Warming and filling.",
      "prices": [
       {
        "size": "One size",
@@ -722,7 +722,7 @@
     {
      "id": "seafood-rice-porridge",
      "name": "Seafood Rice Porridge",
-     "description": "Thai jok (rice porridge): soft, comforting rice porridge with prawns, squid, ginger and spring onion. Warming and filling.",
+     "description": "Thai jok (rice porridge): soft, comforting rice porridge with prawns, squid, egg, ginger and spring onion. Warming and filling.",
      "prices": [
       {
        "size": "One size",
@@ -2177,7 +2177,7 @@
     {
      "id": "iced-cappuccino",
      "name": "Iced Coffee Cappuccino",
-     "description": "Espresso and milk over ice.",
+     "description": "Espresso and cold milk over ice, with milk foam on top.",
      "prices": [
       {
        "size": "One size",
@@ -2191,7 +2191,7 @@
     {
      "id": "iced-latte",
      "name": "Iced Coffee Latte",
-     "description": "Espresso and cold milk over ice.",
+     "description": "Espresso with plenty of cold milk over ice. Smooth and mild.",
      "prices": [
       {
        "size": "One size",

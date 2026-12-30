@@ -2,7 +2,7 @@
 
 > Dumpling and Thai restaurant near Colombo Airport. Gyoza dumplings, dumpling kottu, dumpling porridge and Thai food by Chef Ju from Thailand.
 
-Updated 30 December 2026. This file says the same as the public pages of https://dumplinghouse.lk/
+Updated 31 December 2026. This file says the same as the public pages of https://dumplinghouse.lk/
 
 ## Facts
 
@@ -40,7 +40,7 @@ Updated 30 December 2026. This file says the same as the public pages of https:/
 - Do you have Chinese food? Our cooking is Thai-Chinese style: dumplings, wok-fried noodles, fried rice, clear soups and rice porridge.
 - Do you have Korean food? No. If you like mandu, Korean dumplings, try our pan-fried or deep fried dumplings.
 - Is the food halal? Yes. Our chicken is halal, and there is no pork or beef on our menu. Halal dishes are marked in the menu below.
-- Do you have vegan food? Yes, 12 vegan dishes: Veggie Dumplings, Veggie Dumpling Rice Bowl, Kottu with Vegetable Dumplings, Veggie Dumpling Noodle Bowl, Veggie Dumpling Soup, Veggie Thai Pad Krapow, Veggie Curry Noodles, Vegetable Fried Noodles, Thai style, Veggie Soup Noodles, Saucy Fried Rice with Vegetables and Tofu, Clear Vegetable Soup with Tofu, Veggie DIY Dumplings. Sauces and curry pastes in other dishes can contain fish or shrimp, so ask us about any dish without the vegan mark.
+- Do you have vegan food? Yes, 11 vegan dishes: Veggie Dumplings, Veggie Dumpling Rice Bowl, Kottu with Vegetable Dumplings, Veggie Dumpling Noodle Bowl, Veggie Dumpling Soup, Veggie Curry Noodles, Vegetable Fried Noodles, Thai style, Veggie Soup Noodles, Saucy Fried Rice with Vegetables and Tofu, Clear Vegetable Soup with Tofu, Veggie DIY Dumplings. Sauces and curry pastes in other dishes can contain fish or shrimp, so ask us about any dish without the vegan mark.
 
 ## Fit & Fresh, Negombo
 
@@ -166,15 +166,15 @@ Prices are in Sri Lankan rupees (LKR) for the restaurant, takeaway and WhatsApp 
 
 ### Thai Pad Krapow (Dumplings and fusion)
 
-- Veggie Thai Pad Krapow: LKR 2,400. Thai Pad Krapow: tofu and vegetables stir-fried with holy basil, garlic and chilli, served with rice. A spicy Thai street-food classic. Vegan. [Vegan]
+- Veggie Thai Pad Krapow: LKR 2,400. Thai Pad Krapow: tofu and vegetables stir-fried with holy basil, garlic and chilli, served with rice and a fried egg. A spicy Thai street-food classic. [Vegetarian]
 - Egg Thai Pad Krapow: LKR 2,500. Thai Pad Krapow: egg stir-fried with holy basil, garlic and chilli, served with rice and a crispy fried egg. A spicy Thai street-food classic. [Vegetarian]
 - Thai Basil Chicken with Rice (Pad Krapow Gai): LKR 2,600. Minced chicken fried with holy basil, garlic and chilli. Served with rice and a fried egg. [Halal]
 - Thai Basil Seafood with Rice (Pad Krapow Talay): LKR 2,800. Prawns and squid fried with holy basil, garlic and chilli. Served with rice and a fried egg. [Halal]
 
 ### Thai Jok (Dumplings and fusion)
 
-- Chicken Rice Porridge: LKR 2,600. Thai jok (rice porridge): soft, comforting rice porridge with chicken, ginger and spring onion. Warming and filling. [Halal]
-- Seafood Rice Porridge: LKR 2,800. Thai jok (rice porridge): soft, comforting rice porridge with prawns, squid, ginger and spring onion. Warming and filling. [Halal]
+- Chicken Rice Porridge: LKR 2,600. Thai jok (rice porridge): soft, comforting rice porridge with chicken, egg, ginger and spring onion. Warming and filling. [Halal]
+- Seafood Rice Porridge: LKR 2,800. Thai jok (rice porridge): soft, comforting rice porridge with prawns, squid, egg, ginger and spring onion. Warming and filling. [Halal]
 - Chicken Dumpling Porridge: LKR 2,600. Thai jok (rice porridge) with three chicken dumplings, ginger and spring onion. Soft, warming and filling. [Halal]
 - Seafood Dumpling Porridge: LKR 2,800. Thai jok (rice porridge) with three prawn dumplings, ginger and spring onion. Soft, warming and filling. [Halal]
 
@@ -303,8 +303,8 @@ Prices are in Sri Lankan rupees (LKR) for the restaurant, takeaway and WhatsApp 
 
 ### Chilled Beverages (Drinks)
 
-- Iced Coffee Cappuccino: LKR 1,100. Espresso and milk over ice.
-- Iced Coffee Latte: LKR 1,100. Espresso and cold milk over ice.
+- Iced Coffee Cappuccino: LKR 1,100. Espresso and cold milk over ice, with milk foam on top.
+- Iced Coffee Latte: LKR 1,100. Espresso with plenty of cold milk over ice. Smooth and mild.
 - Iced Chocolate Coffee (Iced Mocha): LKR 1,100. Espresso, chocolate and milk over ice.
 - Iced Black Coffee (Iced Americano): LKR 1,100. Espresso and cold water over ice.
 - Iced Tea with Salak Syrup: LKR 1,100. Iced tea with sweet Salak syrup.
