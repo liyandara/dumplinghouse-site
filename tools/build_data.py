@@ -178,14 +178,10 @@ for s in sections:
     L += [f"- {d['name']}: {sizes(d)}. {d['description']}" + (f" [{labels(d)}]" if d["labels"] else "") for d in s["dishes"]]
 llms = "\n".join(L) + "\n"
 
+# No Dataset markup: it is for research data and Google then asks for a licence.
 ld = {"@context": "https://schema.org", "@graph": [
     {"@type": "WebPage", "@id": SITE + "data.html", "url": SITE + "data.html", "name": "Facts and menu data: The Dumpling House, Negombo",
-     "inLanguage": "en", "dateModified": today, "about": {"@id": SITE + "#restaurant"}, "mainEntity": {"@id": SITE + "data.html#menu-data"}},
-    {"@type": "Dataset", "@id": SITE + "data.html#menu-data", "name": "The Dumpling House menu and prices",
-     "description": f"All {count} dishes and drinks at The Dumpling House in Negombo, Sri Lanka, with sizes, descriptions and prices in Sri Lankan rupees.",
-     "url": SITE + "data.html", "dateModified": today, "isAccessibleForFree": True, "creator": {"@type": "Organization", "name": "The Dumpling House", "url": SITE},
-     "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": SITE + "menu.json"},
-                      {"@type": "DataDownload", "encodingFormat": "text/plain", "contentUrl": SITE + "llms.txt"}]},
+     "inLanguage": "en", "dateModified": today, "about": {"@id": SITE + "#restaurant"}, "mainEntity": {"@id": SITE + "#restaurant"}},
     {"@type": "Restaurant", "@id": SITE + "#restaurant", "name": LD["name"], "url": SITE, "image": LD["image"], "telephone": LD["telephone"],
      "email": LD["email"], "address": a, "hasMap": LD["hasMap"], "sameAs": LD["sameAs"], "openingHoursSpecification": LD["openingHoursSpecification"],
      "servesCuisine": LD["servesCuisine"], "acceptsReservations": True, "hasMenu": SITE},
