@@ -2177,7 +2177,7 @@
     {
      "id": "iced-cappuccino",
      "name": "Iced Coffee Cappuccino",
-     "description": "Espresso and cold milk over ice, with milk foam on top.",
+     "description": "Espresso and milk over ice, topped with milk foam.",
      "prices": [
       {
        "size": "One size",
@@ -2191,7 +2191,7 @@
     {
      "id": "iced-latte",
      "name": "Iced Coffee Latte",
-     "description": "Espresso with plenty of cold milk over ice. Smooth and mild.",
+     "description": "Espresso with plenty of cold milk over ice. Smooth and milky.",
      "prices": [
       {
        "size": "One size",
