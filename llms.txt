@@ -303,8 +303,8 @@ Prices are in Sri Lankan rupees (LKR) for the restaurant, takeaway and WhatsApp 
 
 ### Chilled Beverages (Drinks)
 
-- Iced Coffee Cappuccino: LKR 1,100. Espresso and cold milk over ice, with milk foam on top.
-- Iced Coffee Latte: LKR 1,100. Espresso with plenty of cold milk over ice. Smooth and mild.
+- Iced Coffee Cappuccino: LKR 1,100. Espresso and milk over ice, topped with milk foam.
+- Iced Coffee Latte: LKR 1,100. Espresso with plenty of cold milk over ice. Smooth and milky.
 - Iced Chocolate Coffee (Iced Mocha): LKR 1,100. Espresso, chocolate and milk over ice.
 - Iced Black Coffee (Iced Americano): LKR 1,100. Espresso and cold water over ice.
 - Iced Tea with Salak Syrup: LKR 1,100. Iced tea with sweet Salak syrup.
