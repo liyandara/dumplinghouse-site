@@ -1056,12 +1056,12 @@
   {
    "menu": "Dumplings and fusion",
    "section": "Thai Clear Soup",
-   "about": "Light, clear Thai soups. Gentle and easy on the stomach.",
+   "about": "Light, clear Thai soups. Simple and comforting.",
    "dishes": [
     {
      "id": "veggie-clear-soup",
      "name": "Clear Vegetable Soup with Tofu",
-     "description": "Thai clear soup: light clear soup with tofu and vegetables. Gentle and easy on the stomach.",
+     "description": "Thai clear soup: light clear soup with tofu and vegetables. Light and comforting.",
      "prices": [
       {
        "size": "One size",
@@ -1514,8 +1514,8 @@
     },
     {
      "id": "khao-pad-pla-krapong",
-     "name": "Khao Pad Pla Krapong",
-     "description": "Khao Pad Pla Krapong: Thai fried rice with mackerel and egg, served with cucumber and lime.",
+     "name": "Fish Fried Rice with Mackerel (Khao Pad Pla)",
+     "description": "Thai fried rice with mackerel and egg. Served with cucumber and lime.",
      "prices": [
       {
        "size": "One size",
